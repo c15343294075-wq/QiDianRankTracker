@@ -1,5 +1,5 @@
 {
- "date": "2026-10-13",
+ "date": "2026-12-30",
  "category_heat": [
   {
    "name": "全部",
@@ -44,6 +44,12 @@
    "heat": 3000
   },
   {
+   "name": "军事",
+   "count": 30,
+   "metric_total": 0,
+   "heat": 3000
+  },
+  {
    "name": "历史",
    "count": 30,
    "metric_total": 0,
@@ -80,16 +86,10 @@
    "heat": 3000
   },
   {
-   "name": "军事",
-   "count": 25,
-   "metric_total": 0,
-   "heat": 2500
-  },
-  {
    "name": "体育",
-   "count": 21,
+   "count": 24,
    "metric_total": 0,
-   "heat": 2100
+   "heat": 2400
   }
  ],
  "keyword_heat": [
@@ -99,88 +99,99 @@
   },
   {
    "keyword": "系统",
-   "count": 41
-  },
-  {
-   "keyword": "重生",
-   "count": 22
+   "count": 35
   },
   {
    "keyword": "修仙",
-   "count": 17
+   "count": 20
   },
   {
    "keyword": "诸天",
    "count": 15
   },
   {
-   "keyword": "历史",
-   "count": 8
+   "keyword": "重生",
+   "count": 14
   },
   {
-   "keyword": "副本",
+   "keyword": "万界",
+   "count": 10
+  },
+  {
+   "keyword": "种田",
+   "count": 9
+  },
+  {
+   "keyword": "网游",
+   "count": 9
+  },
+  {
+   "keyword": "诡异",
    "count": 7
+  },
+  {
+   "keyword": "末世",
+   "count": 7
+  },
+  {
+   "keyword": "科技",
+   "count": 6
   },
   {
    "keyword": "大明",
    "count": 6
-  },
-  {
-   "keyword": "诡异",
-   "count": 6
-  },
-  {
-   "keyword": "无敌",
-   "count": 5
-  },
-  {
-   "keyword": "科技",
-   "count": 5
-  },
-  {
-   "keyword": "天才",
-   "count": 5
   }
  ],
  "author_power": [
   {
-   "author": "风屿海",
+   "author": "锐新",
+   "books": 3,
+   "top10": 2,
+   "bestRank": 1,
+   "titles": [
+    "从深海战场无人战争开始赢",
+    "航母舰载机救援反潜反舰战",
+    "原来将军是机甲！"
+   ]
+  },
+  {
+   "author": "成木一",
    "books": 2,
    "top10": 2,
-   "bestRank": 8,
+   "bestRank": 1,
    "titles": [
-    "我的青春，恰似一条野狗",
-    "古武游戏入侵：这天下是我的"
+    "大唐西域三十六部",
+    "黑色的鱼肚白"
    ]
   },
   {
-   "author": "梅市酒孙",
+   "author": "妙脆jiao",
+   "books": 2,
+   "top10": 2,
+   "bestRank": 1,
+   "titles": [
+    "绿茵队魂我能看见球队灵体",
+    "C罗破千球后解锁超级系统！"
+   ]
+  },
+  {
+   "author": "我为成名",
+   "books": 2,
+   "top10": 2,
+   "bestRank": 6,
+   "titles": [
+    "余温：十年",
+    "安帮"
+   ]
+  },
+  {
+   "author": "暖暖的童话街",
    "books": 2,
    "top10": 1,
-   "bestRank": 7,
+   "bestRank": 9,
    "titles": [
-    "穿越杀了高衙内，我让贞娘当皇后",
-    "七步上栏，笼边野兽"
-   ]
-  },
-  {
-   "author": "作家吴能恩",
-   "books": 2,
-   "top10": 1,
-   "bestRank": 8,
-   "titles": [
-    "大潮起处",
-    "粤地尘缘"
-   ]
-  },
-  {
-   "author": "摸鱼海绵宝宝",
-   "books": 2,
-   "top10": 0,
-   "bestRank": 12,
-   "titles": [
-    "NBA重生03：这个新秀有点强",
-    "重生之我靠天赋打穿NBA"
+    "北满暗河",
+    "蓝军教官"
    ]
   }
  ],
@@ -1192,6 +1203,27 @@
     }
    ],
    "total_books": 436
+  },
+  {
+   "date": "2026-12-30",
+   "top3": [
+    {
+     "title": "半岛：我真没想招惹女前辈们阿",
+     "author": "冬天今天也没更新",
+     "metric": null
+    },
+    {
+     "title": "玄鉴：大日无影",
+     "author": "唯唯诺诺的梦",
+     "metric": null
+    },
+    {
+     "title": "再见爱人，与你重逢在1993",
+     "author": "天天从小就很可爱",
+     "metric": null
+    }
+   ],
+   "total_books": 444
   }
  ]
 }

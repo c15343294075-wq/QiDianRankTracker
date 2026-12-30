@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-30T16:07:42",
- "boards_ok": 20,
+ "updated_at": "2026-12-30T16:24:45",
+ "boards_ok": 19,
  "boards_total": 21,
- "total_books": 5030,
- "total_categories": 190,
- "duration_sec": 475.4,
- "finished_at": "2026-12-30T16:07:39",
+ "total_books": 4612,
+ "total_categories": 175,
+ "duration_sec": 257.3,
+ "finished_at": "2026-12-30T16:24:43",
  "ai_engine": "rule"
 }

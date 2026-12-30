@@ -1,0 +1,4685 @@
+{
+ "date": "2026-12-30",
+ "slug": "pubnewbook",
+ "board": {
+  "slug": "pubnewbook",
+  "name": "公众作者新书榜",
+  "channel": "male",
+  "group": "newbook",
+  "group_label": "新书孵化盘",
+  "metric": "推荐票"
+ },
+ "total_books": 413,
+ "trends": {
+  "全部": {
+   "new_books": [
+    {
+     "rank": 1,
+     "title": "半岛：我真没想招惹女前辈们阿",
+     "author": "冬天今天也没更新",
+     "subCategory": "娱乐明星"
+    },
+    {
+     "rank": 2,
+     "title": "玄鉴：大日无影",
+     "author": "唯唯诺诺的梦",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 3,
+     "title": "再见爱人，与你重逢在1993",
+     "author": "天天从小就很可爱",
+     "subCategory": "都市生活"
+    },
+    {
+     "rank": 4,
+     "title": "不是吧，你怎么真成雾都大律师了",
+     "author": "会魔法的硬币",
+     "subCategory": "神秘幻想"
+    },
+    {
+     "rank": 5,
+     "title": "南宋：我成了蟋蟀宰相的门生",
+     "author": "三流广告人",
+     "subCategory": "两宋元明"
+    },
+    {
+     "rank": 6,
+     "title": "类战锤宇宙：开局一颗垃圾星",
+     "author": "都铎治安官",
+     "subCategory": "星际文明"
+    },
+    {
+     "rank": 7,
+     "title": "霹雳：祸皇新箓，紫耀再兴",
+     "author": "月月鸟收米",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 8,
+     "title": "暗金面具之修真世界",
+     "author": "芝芝脆薯饼",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 9,
+     "title": "无限恐怖之风灵月影",
+     "author": "仙草小蛋糕",
+     "subCategory": "无限"
+    },
+    {
+     "rank": 10,
+     "title": "斗二：霍雨浩开局获得系统",
+     "author": "冰冰真不冰",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 11,
+     "title": "异世召唤：天命帝星",
+     "author": "落雨映凡尘",
+     "subCategory": "架空历史"
+    },
+    {
+     "rank": 12,
+     "title": "盘龙：模拟超脱",
+     "author": "苏安寺中一闲人",
+     "subCategory": "剑与魔法"
+    },
+    {
+     "rank": 13,
+     "title": "从凡人开始的诸天万界",
+     "author": "泉水喵",
+     "subCategory": "诸天"
+    },
+    {
+     "rank": 14,
+     "title": "待凤",
+     "author": "冬夜聴雪",
+     "subCategory": "秦汉三国"
+    },
+    {
+     "rank": 15,
+     "title": "斗罗：当唐舞麟遇见霍雨瞳",
+     "author": "作家QXq8bk",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 16,
+     "title": "骨王：从遇见阿尔泰尔开始",
+     "author": "忘记带脑子了",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 17,
+     "title": "西游：开局就被嫦娥诬告",
+     "author": "转职体育生",
+     "subCategory": "古典仙侠"
+    },
+    {
+     "rank": 18,
+     "title": "谁家骑士开局只有根小木棍呀",
+     "author": "汉堡沃恩",
+     "subCategory": "剑与魔法"
+    },
+    {
+     "rank": 19,
+     "title": "我抢了大姚的状元签",
+     "author": "风亿耶",
+     "subCategory": "篮球运动"
+    },
+    {
+     "rank": 20,
+     "title": "重生后的一百种赚钱方法",
+     "author": "多鑫如我楚公子",
+     "subCategory": "都市异能"
+    },
+    {
+     "rank": 21,
+     "title": "半岛的冬日频率",
+     "author": "长年不在线",
+     "subCategory": "都市生活"
+    },
+    {
+     "rank": 22,
+     "title": "古神大人的真实游戏",
+     "author": "忘川烟雨寒",
+     "subCategory": "原生幻想"
+    },
+    {
+     "rank": 23,
+     "title": "我在异世争霸之召唤群雄",
+     "author": "明月清风p2",
+     "subCategory": "架空历史"
+    },
+    {
+     "rank": 24,
+     "title": "修仙路上修仙果",
+     "author": "山君羽",
+     "subCategory": "修真文明"
+    },
+    {
+     "rank": 25,
+     "title": "半岛：男儿身的我成了兔的第十人",
+     "author": "安有劲不尤金",
+     "subCategory": "娱乐明星"
+    },
+    {
+     "rank": 26,
+     "title": "诡秘：我成了梅丽莎的未婚夫",
+     "author": "照澈天渊",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 27,
+     "title": "左眼看股",
+     "author": "祝一平",
+     "subCategory": "都市生活"
+    },
+    {
+     "rank": 28,
+     "title": "无限恐怖之末法道士",
+     "author": "好嗨的猫",
+     "subCategory": "无限"
+    },
+    {
+     "rank": 29,
+     "title": "LOL：什么叫线杀型上单啊",
+     "author": "卸载葡萄",
+     "subCategory": "电子竞技"
+    },
+    {
+     "rank": 30,
+     "title": "让你当龙，没让你机械飞升！",
+     "author": "花与野",
+     "subCategory": "原生幻想"
+    }
+   ],
+   "new_count": 30,
+   "dropped_books": [
+    {
+     "title": "战锤：火蜥蜴的锻造之王",
+     "subCategory": "衍生同人"
+    },
+    {
+     "title": "幻想未来，AI觉明",
+     "subCategory": "未来世界"
+    },
+    {
+     "title": "华山不做路人",
+     "subCategory": "武侠同人"
+    },
+    {
+     "title": "回到过去从拯救三无少女开始",
+     "subCategory": "原生幻想"
+    },
+    {
+     "title": "1867：来自新伊甸的神秘学家",
+     "subCategory": "神秘幻想"
+    },
+    {
+     "title": "凡人：我娶南宫婉，你娶陈巧倩",
+     "subCategory": "幻想修仙"
+    },
+    {
+     "title": "卖圣",
+     "subCategory": "无限"
+    },
+    {
+     "title": "遗忘档案：高武世界的守夜人",
+     "subCategory": "都市异能"
+    },
+    {
+     "title": "货架上的邪神",
+     "subCategory": "原生幻想"
+    },
+    {
+     "title": "九逆者",
+     "subCategory": "异世大陆"
+    }
+   ],
+   "dropped_count": 30,
+   "top_movers": [],
+   "metric_growth": [],
+   "first_day": false,
+   "summary": "【公众作者新书榜·全部】30 本新上榜；30 本掉榜。"
+  },
+  "玄幻": {
+   "new_books": [
+    {
+     "rank": 1,
+     "title": "暗金面具之修真世界",
+     "author": "芝芝脆薯饼",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 2,
+     "title": "石毅：我本重瞳",
+     "author": "墨香鹤影",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 3,
+     "title": "就一分钟元婴，别指望我拼命",
+     "author": "孤独的梦啊",
+     "subCategory": "异世大陆"
+    },
+    {
+     "rank": 4,
+     "title": "仁爱帝君",
+     "author": "枯心疯子",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 5,
+     "title": "斗破苍穹之灵族崛起",
+     "author": "梦幻尊者",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 6,
+     "title": "修魔证道大帝",
+     "author": "永记与你",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 7,
+     "title": "一梦踏仙",
+     "author": "一梦寻仙",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 8,
+     "title": "斗罗：武魂天梦冰蚕，魔尊永生",
+     "author": "斗真人",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 9,
+     "title": "天际：人皇归位",
+     "author": "释天行",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 10,
+     "title": "高武：念力？我有一手御剑术！",
+     "author": "陈之了",
+     "subCategory": "高武世界"
+    },
+    {
+     "rank": 11,
+     "title": "诡道仙箓",
+     "author": "梦断南谯",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 12,
+     "title": "太爷，我去一趟上古",
+     "author": "荒渔",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 13,
+     "title": "神葬",
+     "author": "缘春鸾",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 14,
+     "title": "天寒朝阳",
+     "author": "树干12",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 15,
+     "title": "寰奠",
+     "author": "风不予陌",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 16,
+     "title": "七仙魂传",
+     "author": "三月雾霾",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 17,
+     "title": "第九人格",
+     "author": "羽淼Yumill",
+     "subCategory": "异世大陆"
+    },
+    {
+     "rank": 18,
+     "title": "大魏武圣，从候补差役开始",
+     "author": "文十二郎",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 19,
+     "title": "逆命玄玉",
+     "author": "妖you6",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 20,
+     "title": "诡道仙君",
+     "author": "诩鲲",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 21,
+     "title": "窃命诡仙",
+     "author": "影子yo",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 22,
+     "title": "终劫者：诡灵之源",
+     "author": "东风鹰击",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 23,
+     "title": "斗罗：全员性转版？这简直是天堂",
+     "author": "kk开播了",
+     "subCategory": "异世大陆"
+    },
+    {
+     "rank": 24,
+     "title": "化身形骸暴徒，从捡骨头开始",
+     "author": "锄头生锈",
+     "subCategory": "异世大陆"
+    },
+    {
+     "rank": 25,
+     "title": "我给人间正道",
+     "author": "小猫喝醋",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 26,
+     "title": "承神",
+     "author": "不爱飞",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 27,
+     "title": "三分利",
+     "author": "利根耳",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 28,
+     "title": "从小仙族走出的修士",
+     "author": "秦墨南枝",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "rank": 29,
+     "title": "苟在异世道观，却被墨门请下山",
+     "author": "乌龙茶配蜜三刀",
+     "subCategory": "异世大陆"
+    },
+    {
+     "rank": 30,
+     "title": "第二世，我在圣元捅破天",
+     "author": "风吹走的石石头",
+     "subCategory": "东方玄幻"
+    }
+   ],
+   "new_count": 30,
+   "dropped_books": [
+    {
+     "title": "九逆者",
+     "subCategory": "异世大陆"
+    },
+    {
+     "title": "夭寿娶水某",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "title": "虚假之眼",
+     "subCategory": "异世大陆"
+    },
+    {
+     "title": "龙王传说之柔骨兔就是劲大",
+     "subCategory": "异世大陆"
+    },
+    {
+     "title": "此去问仙两万里",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "title": "我的武道面板无限洗炼",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "title": "死人也能收徒？",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "title": "诡秘之主：克莱恩的同级生",
+     "subCategory": "异世大陆"
+    },
+    {
+     "title": "一剑悟长生",
+     "subCategory": "东方玄幻"
+    },
+    {
+     "title": "咒术回战之神之手",
+     "subCategory": "东方玄幻"
+    }
+   ],
+   "dropped_count": 30,
+   "top_movers": [],
+   "metric_growth": [],
+   "first_day": false,
+   "summary": "【公众作者新书榜·玄幻】30 本新上榜；30 本掉榜。"
+  },
+  "奇幻": {
+   "new_books": [
+    {
+     "rank": 1,
+     "title": "不是吧，你怎么真成雾都大律师了",
+     "author": "会魔法的硬币",
+     "subCategory": "神秘幻想"
+    },
+    {
+     "rank": 2,
+     "title": "盘龙：模拟超脱",
+     "author": "苏安寺中一闲人",
+     "subCategory": "剑与魔法"
+    },
+    {
+     "rank": 3,
+     "title": "谁家骑士开局只有根小木棍呀",
+     "author": "汉堡沃恩",
+     "subCategory": "剑与魔法"
+    },
+    {
+     "rank": 4,
+     "title": "序列：猎魔人",
+     "author": "晚糖斯人",
+     "subCategory": "剑与魔法"
+    },
+    {
+     "rank": 5,
+     "title": "诡秘：史上最强战士！",
+     "author": "好幻风",
+     "subCategory": "神秘幻想"
+    },
+    {
+     "rank": 6,
+     "title": "退休勇者再就业指南",
+     "author": "金枪鱼拥有电瓶车",
+     "subCategory": "剑与魔法"
+    },
+    {
+     "rank": 7,
+     "title": "灵魂之主",
+     "author": "傲世古奇",
+     "subCategory": "史诗奇幻"
+    },
+    {
+     "rank": 8,
+     "title": "从买下猫耳奴隶开始打造领地",
+     "author": "黑白橘子",
+     "subCategory": "史诗奇幻"
+    },
+    {
+     "rank": 9,
+     "title": "什么叫我将成为神的第27个儿子",
+     "author": "咸角",
+     "subCategory": "现代魔法"
+    },
+    {
+     "rank": 10,
+     "title": "我真是哥布林",
+     "author": "体重秤坏了",
+     "subCategory": "史诗奇幻"
+    },
+    {
+     "rank": 11,
+     "title": "公路求生我的助手是老祖宗",
+     "author": "牵着金大毛",
+     "subCategory": "另类幻想"
+    },
+    {
+     "rank": 12,
+     "title": "波莫特的荣耀",
+     "author": "连山叙",
+     "subCategory": "史诗奇幻"
+    },
+    {
+     "rank": 13,
+     "title": "领主大人万万岁",
+     "author": "季君行",
+     "subCategory": "史诗奇幻"
+    },
+    {
+     "rank": 14,
+     "title": "诡秘：从暗影世界降临开始",
+     "author": "孤烟浊酒",
+     "subCategory": "史诗奇幻"
+    },
+    {
+     "rank": 15,
+     "title": "领主的恶魔强又猛",
+     "author": "AAA批发叶老板",
+     "subCategory": "史诗奇幻"
+    },
+    {
+     "rank": 16,
+     "title": "权游之西方名将召唤系统",
+     "author": "天下事在我",
+     "subCategory": "史诗奇幻"
+    },
+    {
+     "rank": 17,
+     "title": "猎魔人世界：诸王的终结",
+     "author": "王官王",
+     "subCategory": "史诗奇幻"
+    },
+    {
+     "rank": 18,
+     "title": "清明梦",
+     "author": "精神囚徒",
+     "subCategory": "神秘幻想"
+    },
+    {
+     "rank": 19,
+     "title": "我在网站上写网文",
+     "author": "帕瓦邦德康门莱",
+     "subCategory": "神秘幻想"
+    },
+    {
+     "rank": 20,
+     "title": "魔力不够肌肉来凑",
+     "author": "三水不想水",
+     "subCategory": "剑与魔法"
+    },
+    {
+     "rank": 21,
+     "title": "我在费伦有本全能指南",
+     "author": "要啥有啥乐",
+     "subCategory": "剑与魔法"
+    },
+    {
+     "rank": 22,
+     "title": "拥有魔法面板的我简直太轮椅了",
+     "author": "腊月拾三",
+     "subCategory": "现代魔法"
+    },
+    {
+     "rank": 23,
+     "title": "转生成蘑菇又怎样",
+     "author": "三十八千",
+     "subCategory": "剑与魔法"
+    },
+    {
+     "rank": 24,
+     "title": "早九晚五但是中世纪",
+     "author": "黑色雨衣男",
+     "subCategory": "剑与魔法"
+    },
+    {
+     "rank": 25,
+     "title": "异世界：被美少女抱回家",
+     "author": "使天妖",
+     "subCategory": "另类幻想"
+    },
+    {
+     "rank": 26,
+     "title": "转生成为骷髅：我靠缝合变强",
+     "author": "紫色图书管理员",
+     "subCategory": "剑与魔法"
+    },
+    {
+     "rank": 27,
+     "title": "在异世界里借钱上学",
+     "author": "很能想的贤",
+     "subCategory": "另类幻想"
+    },
+    {
+     "rank": 28,
+     "title": "从一百到零的噩梦生活",
+     "author": "笼中的老鼠",
+     "subCategory": "剑与魔法"
+    },
+    {
+     "rank": 29,
+     "title": "沉沦守护",
+     "author": "火箭神镖",
+     "subCategory": "现代魔法"
+    },
+    {
+     "rank": 30,
+     "title": "谁家穿越还带个魅魔老婆啊",
+     "author": "江鸟不会飞2号",
+     "subCategory": "剑与魔法"
+    }
+   ],
+   "new_count": 30,
+   "dropped_books": [
+    {
+     "title": "1867：来自新伊甸的神秘学家",
+     "subCategory": "神秘幻想"
+    },
+    {
+     "title": "斗罗：艾尔登之主霍雨浩",
+     "subCategory": "另类幻想"
+    },
+    {
+     "title": "九天之上",
+     "subCategory": "史诗奇幻"
+    },
+    {
+     "title": "哥布林也要速通异世界",
+     "subCategory": "剑与魔法"
+    },
+    {
+     "title": "重生之人皇荡魔",
+     "subCategory": "另类幻想"
+    },
+    {
+     "title": "不小心穿越异世界怎么办？",
+     "subCategory": "另类幻想"
+    },
+    {
+     "title": "为了结清尾款我掀翻整个王国",
+     "subCategory": "史诗奇幻"
+    },
+    {
+     "title": "鼾声入梦",
+     "subCategory": "另类幻想"
+    },
+    {
+     "title": "魔法领主：从种田到建国",
+     "subCategory": "剑与魔法"
+    },
+    {
+     "title": "开局酒泉基地我靠星门造航天帝国",
+     "subCategory": "史诗奇幻"
+    }
+   ],
+   "dropped_count": 30,
+   "top_movers": [],
+   "metric_growth": [],
+   "first_day": false,
+   "summary": "【公众作者新书榜·奇幻】30 本新上榜；30 本掉榜。"
+  },
+  "武侠": {
+   "new_books": [
+    {
+     "rank": 1,
+     "title": "穿越笑傲华山有我为师娘撑腰",
+     "author": "我就不吃辣椒",
+     "subCategory": "武侠同人"
+    },
+    {
+     "rank": 2,
+     "title": "天龙青芜",
+     "author": "月光糖",
+     "subCategory": "武侠同人"
+    },
+    {
+     "rank": 3,
+     "title": "射雕：逍遥传人拨乱反正",
+     "author": "不爱吃杨梅151",
+     "subCategory": "武侠同人"
+    },
+    {
+     "rank": 4,
+     "title": "青山行：从天龙踏遍武途",
+     "author": "陆檐",
+     "subCategory": "武侠同人"
+    },
+    {
+     "rank": 5,
+     "title": "霄云",
+     "author": "雨天收税",
+     "subCategory": "传统武侠"
+    },
+    {
+     "rank": 6,
+     "title": "穿越天龙，我竟是越女传人？",
+     "author": "吕三思",
+     "subCategory": "武侠同人"
+    },
+    {
+     "rank": 7,
+     "title": "神雕：郭杨前盟与杨龙绝恋",
+     "author": "午安五天",
+     "subCategory": "武侠同人"
+    },
+    {
+     "rank": 8,
+     "title": "九剑歌行",
+     "author": "林生洲",
+     "subCategory": "武侠幻想"
+    },
+    {
+     "rank": 9,
+     "title": "断龙：靖难江湖路",
+     "author": "风流倜傥的太子",
+     "subCategory": "传统武侠"
+    },
+    {
+     "rank": 10,
+     "title": "破镇枪",
+     "author": "长安鸣夏蝉",
+     "subCategory": "武侠幻想"
+    },
+    {
+     "rank": 11,
+     "title": "人在少林，开局获取九阳真经！",
+     "author": "惊鸿抚落雪",
+     "subCategory": "武侠幻想"
+    },
+    {
+     "rank": 12,
+     "title": "重生慕容复：燕子坞主君临江湖",
+     "author": "年年红红",
+     "subCategory": "武侠同人"
+    },
+    {
+     "rank": 13,
+     "title": "天龙：从被灵鹫宫追杀开始",
+     "author": "风起韵涌",
+     "subCategory": "武侠幻想"
+    },
+    {
+     "rank": 14,
+     "title": "傲剑：江湖",
+     "author": "神原新城",
+     "subCategory": "传统武侠"
+    },
+    {
+     "rank": 15,
+     "title": "被夺世子位后，我从边军杀回京城",
+     "author": "十倍杠杆",
+     "subCategory": "武侠幻想"
+    },
+    {
+     "rank": 16,
+     "title": "江湖旧梦录",
+     "author": "山河听客",
+     "subCategory": "武侠同人"
+    },
+    {
+     "rank": 17,
+     "title": "兰陵泣魔烬",
+     "author": "观海生",
+     "subCategory": "武侠幻想"
+    },
+    {
+     "rank": 18,
+     "title": "沈卖刀",
+     "author": "神人自有妙计",
+     "subCategory": "武侠幻想"
+    },
+    {
+     "rank": 19,
+     "title": "河山十二印",
+     "author": "南途三青",
+     "subCategory": "传统武侠"
+    },
+    {
+     "rank": 20,
+     "title": "山河照骨",
+     "author": "拓一木",
+     "subCategory": "国术无双"
+    },
+    {
+     "rank": 21,
+     "title": "倚天，从直面金毛狮王开始",
+     "author": "风陵笑生",
+     "subCategory": "武侠同人"
+    },
+    {
+     "rank": 22,
+     "title": "傀儡：剑道",
+     "author": "小志恒呀",
+     "subCategory": "武侠幻想"
+    },
+    {
+     "rank": 23,
+     "title": "剑趁年少",
+     "author": "剑指燕然",
+     "subCategory": "传统武侠"
+    },
+    {
+     "rank": 24,
+     "title": "综武，峨眉山来了群女弟子",
+     "author": "安然风渡",
+     "subCategory": "武侠同人"
+    },
+    {
+     "rank": 25,
+     "title": "南竹五侠传",
+     "author": "去疫",
+     "subCategory": "传统武侠"
+    },
+    {
+     "rank": 26,
+     "title": "武道：当铺江湖录",
+     "author": "我吃炒年糕",
+     "subCategory": "武侠幻想"
+    },
+    {
+     "rank": 27,
+     "title": "截锋录",
+     "author": "不思瑾",
+     "subCategory": "传统武侠"
+    },
+    {
+     "rank": 28,
+     "title": "大唐西域三十六部",
+     "author": "成木一",
+     "subCategory": "传统武侠"
+    },
+    {
+     "rank": 29,
+     "title": "风雪问心录",
+     "author": "河瞳木",
+     "subCategory": "武侠幻想"
+    },
+    {
+     "rank": 30,
+     "title": "我用修仙圣体练武道",
+     "author": "写本武侠小说",
+     "subCategory": "武侠幻想"
+    }
+   ],
+   "new_count": 30,
+   "dropped_books": [
+    {
+     "title": "华山不做路人",
+     "subCategory": "武侠同人"
+    },
+    {
+     "title": "苦境：说好的武侠呢？",
+     "subCategory": "武侠同人"
+    },
+    {
+     "title": "侠道情",
+     "subCategory": "传统武侠"
+    },
+    {
+     "title": "我这刀法，活人可见不到",
+     "subCategory": "武侠幻想"
+    },
+    {
+     "title": "大唐烧尸人",
+     "subCategory": "武侠同人"
+    },
+    {
+     "title": "穿越武侠，开局获得田伯光传承",
+     "subCategory": "传统武侠"
+    },
+    {
+     "title": "江湖无恙",
+     "subCategory": "传统武侠"
+    },
+    {
+     "title": "我命为劫，亦为天局",
+     "subCategory": "传统武侠"
+    },
+    {
+     "title": "神雕风云十六载",
+     "subCategory": "武侠同人"
+    },
+    {
+     "title": "朝廷鹰犬，从巡捕开始升级万物",
+     "subCategory": "武侠幻想"
+    }
+   ],
+   "dropped_count": 30,
+   "top_movers": [],
+   "metric_growth": [],
+   "first_day": false,
+   "summary": "【公众作者新书榜·武侠】30 本新上榜；30 本掉榜。"
+  },
+  "仙侠": {
+   "new_books": [
+    {
+     "rank": 1,
+     "title": "西游：开局就被嫦娥诬告",
+     "author": "转职体育生",
+     "subCategory": "古典仙侠"
+    },
+    {
+     "rank": 2,
+     "title": "修仙路上修仙果",
+     "author": "山君羽",
+     "subCategory": "修真文明"
+    },
+    {
+     "rank": 3,
+     "title": "凡人，韩立你这药不管用啊",
+     "author": "勤快的石头",
+     "subCategory": "幻想修仙"
+    },
+    {
+     "rank": 4,
+     "title": "凡人：炼假成真，从元瑶开始",
+     "author": "云画师",
+     "subCategory": "幻想修仙"
+    },
+    {
+     "rank": 5,
+     "title": "从收录神通开始得道成仙",
+     "author": "村民爱吃辣",
+     "subCategory": "幻想修仙"
+    },
+    {
+     "rank": 6,
+     "title": "五纬逆劫",
+     "author": "轩轩霞举",
+     "subCategory": "修真文明"
+    },
+    {
+     "rank": 7,
+     "title": "修仙：从自碎金丹开始重筑仙途",
+     "author": "明知山幼虎",
+     "subCategory": "幻想修仙"
+    },
+    {
+     "rank": 8,
+     "title": "凡人之魂穿玄骨，我有日月盘",
+     "author": "一帘幽梦扰清秋",
+     "subCategory": "古典仙侠"
+    },
+    {
+     "rank": 9,
+     "title": "绿灵凡仙",
+     "author": "辰功福",
+     "subCategory": "古典仙侠"
+    },
+    {
+     "rank": 10,
+     "title": "补天问仙录",
+     "author": "何陋求索",
+     "subCategory": "古典仙侠"
+    },
+    {
+     "rank": 11,
+     "title": "异界斩妖，家师孙悟空",
+     "author": "呦木子",
+     "subCategory": "修真文明"
+    },
+    {
+     "rank": 12,
+     "title": "尘世仙",
+     "author": "Ta说忘了吧",
+     "subCategory": "现代修真"
+    },
+    {
+     "rank": 13,
+     "title": "严苛的修仙几乎要了我的命",
+     "author": "院长放我出去",
+     "subCategory": "幻想修仙"
+    },
+    {
+     "rank": 14,
+     "title": "蜀山：我以现代科学证道长生",
+     "author": "言之不悦",
+     "subCategory": "古典仙侠"
+    },
+    {
+     "rank": 15,
+     "title": "浮桥：万寿无僵",
+     "author": "仇池山",
+     "subCategory": "幻想修仙"
+    },
+    {
+     "rank": 16,
+     "title": "溪山：道族耕仙志",
+     "author": "天胡意之",
+     "subCategory": "修真文明"
+    },
+    {
+     "rank": 17,
+     "title": "凡人：从收后宫得筑基丹开始",
+     "author": "天南第一智修",
+     "subCategory": "幻想修仙"
+    },
+    {
+     "rank": 18,
+     "title": "苟在节气修仙",
+     "author": "雨过匆匆",
+     "subCategory": "幻想修仙"
+    },
+    {
+     "rank": 19,
+     "title": "以身补天缺",
+     "author": "谦谦有终",
+     "subCategory": "古典仙侠"
+    },
+    {
+     "rank": 20,
+     "title": "我在修仙界当忍术祖师",
+     "author": "白不器",
+     "subCategory": "修真文明"
+    },
+    {
+     "rank": 21,
+     "title": "在西游谎称金蝉转世",
+     "author": "云海听月",
+     "subCategory": "古典仙侠"
+    },
+    {
+     "rank": 22,
+     "title": "你也要来攻略我的吗？",
+     "author": "爱熬夜的狗剩",
+     "subCategory": "幻想修仙"
+    },
+    {
+     "rank": 23,
+     "title": "两界：我的病人是心魔",
+     "author": "提笔问浮生",
+     "subCategory": "幻想修仙"
+    },
+    {
+     "rank": 24,
+     "title": "剑本无源",
+     "author": "喵喵快睡觉",
+     "subCategory": "修真文明"
+    },
+    {
+     "rank": 25,
+     "title": "渡劫失败，重生在高考前100天",
+     "author": "吟诗纵天下",
+     "subCategory": "修真文明"
+    },
+    {
+     "rank": 26,
+     "title": "仙途：本系统带你罚天",
+     "author": "小小只加菲",
+     "subCategory": "修真文明"
+    },
+    {
+     "rank": 27,
+     "title": "仙灵山海",
+     "author": "蓝雨飞雪",
+     "subCategory": "古典仙侠"
+    },
+    {
+     "rank": 28,
+     "title": "镇魔传",
+     "author": "惊鸿飞羽",
+     "subCategory": "古典仙侠"
+    },
+    {
+     "rank": 29,
+     "title": "凡人：垂钓万界",
+     "author": "苏子哇",
+     "subCategory": "修真文明"
+    },
+    {
+     "rank": 30,
+     "title": "欲登仙：丹师也修杀戮道！",
+     "author": "衍天衡",
+     "subCategory": "幻想修仙"
+    }
+   ],
+   "new_count": 30,
+   "dropped_books": [
+    {
+     "title": "凡人：我娶南宫婉，你娶陈巧倩",
+     "subCategory": "幻想修仙"
+    },
+    {
+     "title": "苍仙已死",
+     "subCategory": "幻想修仙"
+    },
+    {
+     "title": "归元问道",
+     "subCategory": "古典仙侠"
+    },
+    {
+     "title": "凡人：从农夫开始的轮回修仙",
+     "subCategory": "古典仙侠"
+    },
+    {
+     "title": "望海",
+     "subCategory": "古典仙侠"
+    },
+    {
+     "title": "仙有木兮再有枝",
+     "subCategory": "幻想修仙"
+    },
+    {
+     "title": "两界从剑修开始",
+     "subCategory": "修真文明"
+    },
+    {
+     "title": "秦获其鹿",
+     "subCategory": "古典仙侠"
+    },
+    {
+     "title": "仙尊归来之剑道独尊",
+     "subCategory": "幻想修仙"
+    },
+    {
+     "title": "我啊，就是小小的人参果",
+     "subCategory": "神话修真"
+    }
+   ],
+   "dropped_count": 30,
+   "top_movers": [],
+   "metric_growth": [],
+   "first_day": false,
+   "summary": "【公众作者新书榜·仙侠】30 本新上榜；30 本掉榜。"
+  },
+  "都市": {
+   "new_books": [
+    {
+     "rank": 1,
+     "title": "半岛：我真没想招惹女前辈们阿",
+     "author": "冬天今天也没更新",
+     "subCategory": "娱乐明星"
+    },
+    {
+     "rank": 2,
+     "title": "再见爱人，与你重逢在1993",
+     "author": "天天从小就很可爱",
+     "subCategory": "都市生活"
+    },
+    {
+     "rank": 3,
+     "title": "重生后的一百种赚钱方法",
+     "author": "多鑫如我楚公子",
+     "subCategory": "都市异能"
+    },
+    {
+     "rank": 4,
+     "title": "半岛的冬日频率",
+     "author": "长年不在线",
+     "subCategory": "都市生活"
+    },
+    {
+     "rank": 5,
+     "title": "半岛：男儿身的我成了兔的第十人",
+     "author": "安有劲不尤金",
+     "subCategory": "娱乐明星"
+    },
+    {
+     "rank": 6,
+     "title": "左眼看股",
+     "author": "祝一平",
+     "subCategory": "都市生活"
+    },
+    {
+     "rank": 7,
+     "title": "无限诡眸",
+     "author": "五月的小兔子",
+     "subCategory": "异术超能"
+    },
+    {
+     "rank": 8,
+     "title": "在半岛当up主的日常",
+     "author": "作家lcfhZU",
+     "subCategory": "娱乐明星"
+    },
+    {
+     "rank": 9,
+     "title": "半岛：我们真是纯友谊",
+     "author": "多多的兰",
+     "subCategory": "娱乐明星"
+    },
+    {
+     "rank": 10,
+     "title": "半岛：重铸三代荣光",
+     "author": "百年孤独zzz",
+     "subCategory": "娱乐明星"
+    },
+    {
+     "rank": 11,
+     "title": "魂穿后，我有个战斗狂妹",
+     "author": "Dontdie",
+     "subCategory": "异术超能"
+    },
+    {
+     "rank": 12,
+     "title": "全院妄想成真，可我是真剑仙啊！",
+     "author": "山月未眠827",
+     "subCategory": "异术超能"
+    },
+    {
+     "rank": 13,
+     "title": "商业故事论",
+     "author": "周行健",
+     "subCategory": "商战职场"
+    },
+    {
+     "rank": 14,
+     "title": "重生小渔村，我的运气值每天刷新",
+     "author": "百年老陈皮",
+     "subCategory": "都市生活"
+    },
+    {
+     "rank": 15,
+     "title": "意平的意难平",
+     "author": "一只铜豌豆",
+     "subCategory": "商战职场"
+    },
+    {
+     "rank": 16,
+     "title": "财阀模拟从AKB偶像开始",
+     "author": "我才不想太监",
+     "subCategory": "娱乐明星"
+    },
+    {
+     "rank": 17,
+     "title": "好莱坞，专捧女星的顶流导演",
+     "author": "牛人猎手",
+     "subCategory": "娱乐明星"
+    },
+    {
+     "rank": 18,
+     "title": "玩这件事",
+     "author": "青奢",
+     "subCategory": "都市生活"
+    },
+    {
+     "rank": 19,
+     "title": "我在新西兰当牧场主",
+     "author": "苍崖千尺",
+     "subCategory": "都市生活"
+    },
+    {
+     "rank": 20,
+     "title": "草原英雄之涨停猎手",
+     "author": "牛老九",
+     "subCategory": "商战职场"
+    },
+    {
+     "rank": 21,
+     "title": "我不想要五个女朋友！",
+     "author": "维维不请自来",
+     "subCategory": "都市生活"
+    },
+    {
+     "rank": 22,
+     "title": "请勿惹普通人",
+     "author": "慕华年少",
+     "subCategory": "都市异能"
+    },
+    {
+     "rank": 23,
+     "title": "荒岛求生：说好的十四天呢？",
+     "author": "半壶醉月",
+     "subCategory": "都市生活"
+    },
+    {
+     "rank": 24,
+     "title": "躺在南锣鼓巷，我不想卷",
+     "author": "0南柯一梦0",
+     "subCategory": "都市生活"
+    },
+    {
+     "rank": 25,
+     "title": "1996：畜牧之王从养殖场开始",
+     "author": "阿唐三彩",
+     "subCategory": "都市生活"
+    },
+    {
+     "rank": 26,
+     "title": "薅草锣鼓，莫回头看这山梁",
+     "author": "巴山兔子",
+     "subCategory": "都市生活"
+    },
+    {
+     "rank": 27,
+     "title": "没事的，我会一直等你",
+     "author": "莫山除",
+     "subCategory": "都市生活"
+    },
+    {
+     "rank": 28,
+     "title": "从车臣战争开始建立私人军事公司",
+     "author": "摸鱼五百载",
+     "subCategory": "都市生活"
+    },
+    {
+     "rank": 29,
+     "title": "韩娱：友情变质",
+     "author": "洋葱我加了洋葱",
+     "subCategory": "娱乐明星"
+    },
+    {
+     "rank": 30,
+     "title": "重回2008：我有万能便利贴",
+     "author": "兔子小包子",
+     "subCategory": "都市生活"
+    }
+   ],
+   "new_count": 30,
+   "dropped_books": [
+    {
+     "title": "遗忘档案：高武世界的守夜人",
+     "subCategory": "都市异能"
+    },
+    {
+     "title": "从华娱开始：我竟被天仙套牢了",
+     "subCategory": "娱乐明星"
+    },
+    {
+     "title": "半岛：从糊团接生粉开始",
+     "subCategory": "娱乐明星"
+    },
+    {
+     "title": "重生08，从1000到10亿",
+     "subCategory": "娱乐明星"
+    },
+    {
+     "title": "异能觉醒，你说我是异常？",
+     "subCategory": "都市异能"
+    },
+    {
+     "title": "重生六五，我在四合院当大佬",
+     "subCategory": "都市生活"
+    },
+    {
+     "title": "千禧：从在娱乐城当保安开始",
+     "subCategory": "商战职场"
+    },
+    {
+     "title": "四合院傻柱重生不舔了",
+     "subCategory": "都市生活"
+    },
+    {
+     "title": "公司求生：我靠宿慧，逆天成神",
+     "subCategory": "异术超能"
+    },
+    {
+     "title": "同桌是星空巨兽，我避外星人锋芒",
+     "subCategory": "都市异能"
+    }
+   ],
+   "dropped_count": 30,
+   "top_movers": [],
+   "metric_growth": [],
+   "first_day": false,
+   "summary": "【公众作者新书榜·都市】30 本新上榜；30 本掉榜。"
+  },
+  "现实": {
+   "new_books": [
+    {
+     "rank": 1,
+     "title": "百家乳，一山秋",
+     "author": "白杨树上的四脚蛇",
+     "subCategory": "时代叙事"
+    },
+    {
+     "rank": 2,
+     "title": "巴木墩",
+     "author": "瓦采拉巴",
+     "subCategory": "时代叙事"
+    },
+    {
+     "rank": 3,
+     "title": "天高几层",
+     "author": "街角浪人",
+     "subCategory": "时代叙事"
+    },
+    {
+     "rank": 4,
+     "title": "沙渡涛声",
+     "author": "小午哥",
+     "subCategory": "时代叙事"
+    },
+    {
+     "rank": 5,
+     "title": "青春野火",
+     "author": "极致至神",
+     "subCategory": "青年故事"
+    },
+    {
+     "rank": 6,
+     "title": "余温：十年",
+     "author": "我为成名",
+     "subCategory": "人间百态"
+    },
+    {
+     "rank": 7,
+     "title": "安帮",
+     "author": "我为成名",
+     "subCategory": "时代叙事"
+    },
+    {
+     "rank": 8,
+     "title": "天边一点红",
+     "author": "荷岭喻之郎",
+     "subCategory": "女性题材"
+    },
+    {
+     "rank": 9,
+     "title": "顺时儒食养",
+     "author": "夏虫语冰66",
+     "subCategory": "时代叙事"
+    },
+    {
+     "rank": 10,
+     "title": "限时帮扶",
+     "author": "梅朵的月光",
+     "subCategory": "女性题材"
+    },
+    {
+     "rank": 11,
+     "title": "枸杞红了的那些年",
+     "author": "忘川河畔欲留香",
+     "subCategory": "时代叙事"
+    },
+    {
+     "rank": 12,
+     "title": "山海掘",
+     "author": "江南九万里",
+     "subCategory": "社会悬疑"
+    },
+    {
+     "rank": 13,
+     "title": "杜平南行风雨路",
+     "author": "东方明亮gyl",
+     "subCategory": "时代叙事"
+    },
+    {
+     "rank": 14,
+     "title": "朝食杂记",
+     "author": "陆韶冲",
+     "subCategory": "人间百态"
+    },
+    {
+     "rank": 15,
+     "title": "岸在何方",
+     "author": "团囝囿囹",
+     "subCategory": "人间百态"
+    },
+    {
+     "rank": 16,
+     "title": "昌乐路捡漏",
+     "author": "双眼探花",
+     "subCategory": "青年故事"
+    },
+    {
+     "rank": 17,
+     "title": "长跑",
+     "author": "小南的南边",
+     "subCategory": "青年故事"
+    },
+    {
+     "rank": 18,
+     "title": "在时间折叠里",
+     "author": "言希于此",
+     "subCategory": "人间百态"
+    },
+    {
+     "rank": 19,
+     "title": "炼狱归途，域外称王",
+     "author": "愚人斗士",
+     "subCategory": "青年故事"
+    },
+    {
+     "rank": 20,
+     "title": "十番鸣漕",
+     "author": "长安青简客",
+     "subCategory": "时代叙事"
+    },
+    {
+     "rank": 21,
+     "title": "黑色的鱼肚白",
+     "author": "成木一",
+     "subCategory": "社会悬疑"
+    },
+    {
+     "rank": 22,
+     "title": "洪河兴仁",
+     "author": "幺微先生",
+     "subCategory": "时代叙事"
+    },
+    {
+     "rank": 23,
+     "title": "丁元英音响论道杂谈",
+     "author": "济世公",
+     "subCategory": "人间百态"
+    },
+    {
+     "rank": 24,
+     "title": "微末刀途",
+     "author": "稿换米",
+     "subCategory": "人间百态"
+    },
+    {
+     "rank": 25,
+     "title": "打工路上，我与6个女人的故事",
+     "author": "朱定宝",
+     "subCategory": "女性题材"
+    },
+    {
+     "rank": 26,
+     "title": "洛水长流",
+     "author": "北窗未眠",
+     "subCategory": "时代叙事"
+    },
+    {
+     "rank": 27,
+     "title": "来世承我亿万繁华",
+     "author": "灞上烽尘",
+     "subCategory": "人间百态"
+    },
+    {
+     "rank": 28,
+     "title": "我爸叫林建国",
+     "author": "焰火易冷",
+     "subCategory": "家庭伦理"
+    },
+    {
+     "rank": 29,
+     "title": "黄土路上",
+     "author": "伊格诺伦斯",
+     "subCategory": "时代叙事"
+    },
+    {
+     "rank": 30,
+     "title": "黑土行途",
+     "author": "辽东观山",
+     "subCategory": "时代叙事"
+    }
+   ],
+   "new_count": 30,
+   "dropped_books": [
+    {
+     "title": "斗彩园",
+     "subCategory": "时代叙事"
+    },
+    {
+     "title": "公羽陪你读经典：从老子到王阳明",
+     "subCategory": "人间百态"
+    },
+    {
+     "title": "如果时光倒流了",
+     "subCategory": "人间百态"
+    },
+    {
+     "title": "独生子女",
+     "subCategory": "时代叙事"
+    },
+    {
+     "title": "黄量一梦",
+     "subCategory": "人间百态"
+    },
+    {
+     "title": "我的青春成人礼",
+     "subCategory": "青年故事"
+    },
+    {
+     "title": "不被计算的",
+     "subCategory": "时代叙事"
+    },
+    {
+     "title": "大潮起处",
+     "subCategory": "时代叙事"
+    },
+    {
+     "title": "锁城1",
+     "subCategory": "社会悬疑"
+    },
+    {
+     "title": "我的青春，恰似一条野狗",
+     "subCategory": "青年故事"
+    }
+   ],
+   "dropped_count": 30,
+   "top_movers": [],
+   "metric_growth": [],
+   "first_day": false,
+   "summary": "【公众作者新书榜·现实】30 本新上榜；30 本掉榜。"
+  },
+  "军事": {
+   "new_books": [
+    {
+     "rank": 1,
+     "title": "亮剑军工：从废品站开始",
+     "author": "陈皮吖",
+     "subCategory": "抗战烽火"
+    },
+    {
+     "rank": 2,
+     "title": "魔改骑砍从沙漠奴隶开始",
+     "author": "咸阳不朽海",
+     "subCategory": "战争幻想"
+    },
+    {
+     "rank": 3,
+     "title": "何事建炎号中兴",
+     "author": "关外卖炭翁",
+     "subCategory": "军事战争"
+    },
+    {
+     "rank": 4,
+     "title": "亮剑：开饭即开战",
+     "author": "七斤甜度",
+     "subCategory": "抗战烽火"
+    },
+    {
+     "rank": 5,
+     "title": "夜之城：从给V当军师开始",
+     "author": "看鹤梳翎",
+     "subCategory": "战争幻想"
+    },
+    {
+     "rank": 6,
+     "title": "湘西何以悖",
+     "author": "左手昆仑右手祁连",
+     "subCategory": "谍战特工"
+    },
+    {
+     "rank": 7,
+     "title": "抗战：我靠签到打鬼子",
+     "author": "比丘山下",
+     "subCategory": "抗战烽火"
+    },
+    {
+     "rank": 8,
+     "title": "亮剑有AI我李云龙怕谁",
+     "author": "元之心田",
+     "subCategory": "抗战烽火"
+    },
+    {
+     "rank": 9,
+     "title": "北满暗河",
+     "author": "暖暖的童话街",
+     "subCategory": "谍战特工"
+    },
+    {
+     "rank": 10,
+     "title": "从深海战场无人战争开始赢",
+     "author": "锐新",
+     "subCategory": "战争幻想"
+    },
+    {
+     "rank": 11,
+     "title": "我在维兰尼亚的从军经历",
+     "author": "作家WFoUIl",
+     "subCategory": "战争幻想"
+    },
+    {
+     "rank": 12,
+     "title": "士兵突击之我才是兵王",
+     "author": "谎言里的幸福",
+     "subCategory": "军旅生涯"
+    },
+    {
+     "rank": 13,
+     "title": "边军：从一册假军功开始",
+     "author": "简单只为尝试",
+     "subCategory": "军事战争"
+    },
+    {
+     "rank": 14,
+     "title": "赤岫砺烽",
+     "author": "高振耘",
+     "subCategory": "军旅生涯"
+    },
+    {
+     "rank": 15,
+     "title": "航母舰载机救援反潜反舰战",
+     "author": "锐新",
+     "subCategory": "战争幻想"
+    },
+    {
+     "rank": 16,
+     "title": "鄱阳湖冷枪少年",
+     "author": "木易YYJ",
+     "subCategory": "抗战烽火"
+    },
+    {
+     "rank": 17,
+     "title": "临江暗码",
+     "author": "阿砚本砚",
+     "subCategory": "谍战特工"
+    },
+    {
+     "rank": 18,
+     "title": "蓝军教官",
+     "author": "暖暖的童话街",
+     "subCategory": "军旅生涯"
+    },
+    {
+     "rank": 19,
+     "title": "烈火熔炉",
+     "author": "深蓝10",
+     "subCategory": "抗战烽火"
+    },
+    {
+     "rank": 20,
+     "title": "茅山五子",
+     "author": "懋谷",
+     "subCategory": "抗战烽火"
+    },
+    {
+     "rank": 21,
+     "title": "军火商城从炸坦克开始",
+     "author": "发疯的白野猪",
+     "subCategory": "战争幻想"
+    },
+    {
+     "rank": 22,
+     "title": "我在2026年地球时空狙杀万界",
+     "author": "昨夜荼蘼",
+     "subCategory": "战争幻想"
+    },
+    {
+     "rank": 23,
+     "title": "未完成的比赛",
+     "author": "一客入新城",
+     "subCategory": "军事战争"
+    },
+    {
+     "rank": 24,
+     "title": "淞沪90天",
+     "author": "丁体国",
+     "subCategory": "抗战烽火"
+    },
+    {
+     "rank": 25,
+     "title": "祁连山的新军号",
+     "author": "作家陈志国",
+     "subCategory": "军事战争"
+    },
+    {
+     "rank": 26,
+     "title": "烽烟活图",
+     "author": "独行飞雪",
+     "subCategory": "抗战烽火"
+    },
+    {
+     "rank": 27,
+     "title": "铁血三晋",
+     "author": "梦网中人",
+     "subCategory": "抗战烽火"
+    },
+    {
+     "rank": 28,
+     "title": "铁道飞虎",
+     "author": "作家2w36SK",
+     "subCategory": "抗战烽火"
+    },
+    {
+     "rank": 29,
+     "title": "非对称火力",
+     "author": "可变限流阀",
+     "subCategory": "军事战争"
+    },
+    {
+     "rank": 30,
+     "title": "二战：从少年兵到特种兵",
+     "author": "一白渡",
+     "subCategory": "军事战争"
+    }
+   ],
+   "new_count": 30,
+   "dropped_books": [
+    {
+     "title": "亮剑：量大管够",
+     "subCategory": "抗战烽火"
+    },
+    {
+     "title": "谍啸于垂天之云",
+     "subCategory": "谍战特工"
+    },
+    {
+     "title": "虫洞归宁",
+     "subCategory": "战争幻想"
+    },
+    {
+     "title": "上海滩1930：六指入局",
+     "subCategory": "谍战特工"
+    },
+    {
+     "title": "亮剑：三分钟我就能学会",
+     "subCategory": "抗战烽火"
+    },
+    {
+     "title": "俄乌佣兵：我的第六感杀穿战场",
+     "subCategory": "战争幻想"
+    },
+    {
+     "title": "谍综：从王天风堂弟开始",
+     "subCategory": "谍战特工"
+    },
+    {
+     "title": "灰烬佣兵团",
+     "subCategory": "战争幻想"
+    },
+    {
+     "title": "1930年开始：我的抗战",
+     "subCategory": "抗战烽火"
+    },
+    {
+     "title": "东庙之脊",
+     "subCategory": "抗战烽火"
+    }
+   ],
+   "dropped_count": 25,
+   "top_movers": [],
+   "metric_growth": [],
+   "first_day": false,
+   "summary": "【公众作者新书榜·军事】30 本新上榜；25 本掉榜。"
+  },
+  "历史": {
+   "new_books": [
+    {
+     "rank": 1,
+     "title": "南宋：我成了蟋蟀宰相的门生",
+     "author": "三流广告人",
+     "subCategory": "两宋元明"
+    },
+    {
+     "rank": 2,
+     "title": "异世召唤：天命帝星",
+     "author": "落雨映凡尘",
+     "subCategory": "架空历史"
+    },
+    {
+     "rank": 3,
+     "title": "待凤",
+     "author": "冬夜聴雪",
+     "subCategory": "秦汉三国"
+    },
+    {
+     "rank": 4,
+     "title": "我在异世争霸之召唤群雄",
+     "author": "明月清风p2",
+     "subCategory": "架空历史"
+    },
+    {
+     "rank": 5,
+     "title": "第四天灾：从1991莫斯科开始",
+     "author": "爱吃萝卜的小鹿",
+     "subCategory": "外国历史"
+    },
+    {
+     "rank": 6,
+     "title": "大明首辅的自我修养",
+     "author": "二画十",
+     "subCategory": "两宋元明"
+    },
+    {
+     "rank": 7,
+     "title": "汉末：背锅县丞，从施粥开始救汉",
+     "author": "千伤无级别",
+     "subCategory": "秦汉三国"
+    },
+    {
+     "rank": 8,
+     "title": "太平谋：布衣改山河",
+     "author": "溪清子",
+     "subCategory": "架空历史"
+    },
+    {
+     "rank": 9,
+     "title": "烈马长枪",
+     "author": "大盘荆芥",
+     "subCategory": "五代十国"
+    },
+    {
+     "rank": 10,
+     "title": "天宝残梦",
+     "author": "拾梦老叟",
+     "subCategory": "架空历史"
+    },
+    {
+     "rank": 11,
+     "title": "明末：从辽东开始",
+     "author": "休息的山",
+     "subCategory": "两宋元明"
+    },
+    {
+     "rank": 12,
+     "title": "血墨长安",
+     "author": "闲居慢生活",
+     "subCategory": "两晋隋唐"
+    },
+    {
+     "rank": 13,
+     "title": "法兰西1792：从军需官开始",
+     "author": "青山空复",
+     "subCategory": "外国历史"
+    },
+    {
+     "rank": 14,
+     "title": "晚唐风口期",
+     "author": "隐魂印s",
+     "subCategory": "两晋隋唐"
+    },
+    {
+     "rank": 15,
+     "title": "这还是水浒传吗？",
+     "author": "鸡屁股蘸酱",
+     "subCategory": "两宋元明"
+    },
+    {
+     "rank": 16,
+     "title": "德意志1878：我不当末代德皇",
+     "author": "月见旧章",
+     "subCategory": "外国历史"
+    },
+    {
+     "rank": 17,
+     "title": "大雍仵作，我能听见尸体说话",
+     "author": "梁安慕雪",
+     "subCategory": "架空历史"
+    },
+    {
+     "rank": 18,
+     "title": "从部落种田到万族联盟",
+     "author": "丁叮盯钉",
+     "subCategory": "架空历史"
+    },
+    {
+     "rank": 19,
+     "title": "满朝皆疑，公主押我定岭南",
+     "author": "书魔与法海",
+     "subCategory": "架空历史"
+    },
+    {
+     "rank": 20,
+     "title": "刚穿越就叫我抓鬼",
+     "author": "橙色的纸飞机",
+     "subCategory": "架空历史"
+    },
+    {
+     "rank": 21,
+     "title": "曹操大传",
+     "author": "墨禾子耶峣",
+     "subCategory": "秦汉三国"
+    },
+    {
+     "rank": 22,
+     "title": "大明：我嘉靖，敕封万官建仙朝",
+     "author": "废柴的弟弟",
+     "subCategory": "两宋元明"
+    },
+    {
+     "rank": 23,
+     "title": "罗马：极道百夫长",
+     "author": "真的稳定更新",
+     "subCategory": "外国历史"
+    },
+    {
+     "rank": 24,
+     "title": "穿越南北朝：谢家嫡女是我妻",
+     "author": "十椿",
+     "subCategory": "两晋隋唐"
+    },
+    {
+     "rank": 25,
+     "title": "梁山粮草官",
+     "author": "南窗闻角",
+     "subCategory": "两宋元明"
+    },
+    {
+     "rank": 26,
+     "title": "振关东",
+     "author": "武陵小村夫",
+     "subCategory": "架空历史"
+    },
+    {
+     "rank": 27,
+     "title": "持械入南宋：南亚争锋",
+     "author": "路易大大",
+     "subCategory": "两宋元明"
+    },
+    {
+     "rank": 28,
+     "title": "风正一帆悬",
+     "author": "九勺盐",
+     "subCategory": "两宋元明"
+    },
+    {
+     "rank": 29,
+     "title": "知拙行",
+     "author": "作家02D1FE",
+     "subCategory": "架空历史"
+    },
+    {
+     "rank": 30,
+     "title": "大汉：从获得项羽头发开始起家",
+     "author": "一梦一夜白",
+     "subCategory": "秦汉三国"
+    }
+   ],
+   "new_count": 30,
+   "dropped_books": [
+    {
+     "title": "民国：从硝烟中走来",
+     "subCategory": "架空历史"
+    },
+    {
+     "title": "岐阜如梦",
+     "subCategory": "外国历史"
+    },
+    {
+     "title": "中世纪：抢个城堡当领主",
+     "subCategory": "外国历史"
+    },
+    {
+     "title": "大唐边军的逆袭人生",
+     "subCategory": "两晋隋唐"
+    },
+    {
+     "title": "战国：我竟然是秦汉开国义父？",
+     "subCategory": "上古先秦"
+    },
+    {
+     "title": "绍宋之我真不是信王啊",
+     "subCategory": "两宋元明"
+    },
+    {
+     "title": "大明青溪册",
+     "subCategory": "两宋元明"
+    },
+    {
+     "title": "北望志",
+     "subCategory": "五代十国"
+    },
+    {
+     "title": "三国：我，赵韪之子，迎刘备入蜀",
+     "subCategory": "秦汉三国"
+    },
+    {
+     "title": "唐末止戈行",
+     "subCategory": "两晋隋唐"
+    }
+   ],
+   "dropped_count": 30,
+   "top_movers": [],
+   "metric_growth": [],
+   "first_day": false,
+   "summary": "【公众作者新书榜·历史】30 本新上榜；30 本掉榜。"
+  },
+  "游戏": {
+   "new_books": [
+    {
+     "rank": 1,
+     "title": "LOL：什么叫线杀型上单啊",
+     "author": "卸载葡萄",
+     "subCategory": "电子竞技"
+    },
+    {
+     "rank": 2,
+     "title": "超神机械师同人：超神魔法师",
+     "author": "四号原子",
+     "subCategory": "游戏异界"
+    },
+    {
+     "rank": 3,
+     "title": "蜀山飞仙：万水归元",
+     "author": "封可言可不言",
+     "subCategory": "虚拟网游"
+    },
+    {
+     "rank": 4,
+     "title": "艾泽拉斯：这个天裔只讲物理",
+     "author": "锈币",
+     "subCategory": "游戏异界"
+    },
+    {
+     "rank": 5,
+     "title": "LOL：什么叫吓哭型中单",
+     "author": "苍蓝星与烈焰",
+     "subCategory": "电子竞技"
+    },
+    {
+     "rank": 6,
+     "title": "射击游戏：渊龙遮天",
+     "author": "绝代忧郁公子",
+     "subCategory": "电子竞技"
+    },
+    {
+     "rank": 7,
+     "title": "坏了，真让他把全息网游玩明白了",
+     "author": "这回真不切",
+     "subCategory": "虚拟网游"
+    },
+    {
+     "rank": 8,
+     "title": "你的魅魔也可以信仰圣光吗？",
+     "author": "露从明夜白",
+     "subCategory": "游戏异界"
+    },
+    {
+     "rank": 9,
+     "title": "开服前三天，我死过一次",
+     "author": "作家0kslxO",
+     "subCategory": "虚拟网游"
+    },
+    {
+     "rank": 10,
+     "title": "全民领主：我的兵种是禁忌天使",
+     "author": "我是魔君",
+     "subCategory": "游戏异界"
+    },
+    {
+     "rank": 11,
+     "title": "今儿造奇观了吗？",
+     "author": "致郁系的喵",
+     "subCategory": "游戏异界"
+    },
+    {
+     "rank": 12,
+     "title": "网游：神话大唐，我执掌人道气运",
+     "author": "十指不沾键盘",
+     "subCategory": "游戏异界"
+    },
+    {
+     "rank": 13,
+     "title": "我能下线去玩家世界",
+     "author": "未知的鱼",
+     "subCategory": "游戏异界"
+    },
+    {
+     "rank": 14,
+     "title": "PEL狂人养成日记",
+     "author": "杨无敌杨无敌",
+     "subCategory": "电子竞技"
+    },
+    {
+     "rank": 15,
+     "title": "从领主开始吞噬诸天",
+     "author": "今天吃肉",
+     "subCategory": "游戏异界"
+    },
+    {
+     "rank": 16,
+     "title": "网游转生：命运创造",
+     "author": "夜游旅人",
+     "subCategory": "游戏异界"
+    },
+    {
+     "rank": 17,
+     "title": "网游之侠隐图鉴",
+     "author": "云白鬼",
+     "subCategory": "虚拟网游"
+    },
+    {
+     "rank": 18,
+     "title": "一瞬永燃",
+     "author": "式萤",
+     "subCategory": "电子竞技"
+    },
+    {
+     "rank": 19,
+     "title": "穿越传奇从百倍极品爆率开始",
+     "author": "语文59分",
+     "subCategory": "游戏系统"
+    },
+    {
+     "rank": 20,
+     "title": "恶灵游乐园",
+     "author": "究极薯条大王",
+     "subCategory": "游戏异界"
+    },
+    {
+     "rank": 21,
+     "title": "从边缘行者开始的各种奇怪人设",
+     "author": "小张竞然",
+     "subCategory": "游戏系统"
+    },
+    {
+     "rank": 22,
+     "title": "影之刃：我独自玩mod",
+     "author": "晕碳抽抽过去了",
+     "subCategory": "游戏异界"
+    },
+    {
+     "rank": 23,
+     "title": "我成黑户，豆包是我金手指",
+     "author": "凇砚",
+     "subCategory": "游戏异界"
+    },
+    {
+     "rank": 24,
+     "title": "洛洛历险记之猛虎狂枭",
+     "author": "肖心依依",
+     "subCategory": "电子竞技"
+    },
+    {
+     "rank": 25,
+     "title": "三国冰河从S1开始镇杀列国",
+     "author": "小仙女的狐狸",
+     "subCategory": "游戏异界"
+    },
+    {
+     "rank": 26,
+     "title": "飞飞",
+     "author": "乐礼词呈",
+     "subCategory": "虚拟网游"
+    },
+    {
+     "rank": 27,
+     "title": "穿越成逆水寒主角，但主角已黑化",
+     "author": "好多尘尘尘尘",
+     "subCategory": "游戏异界"
+    },
+    {
+     "rank": 28,
+     "title": "网游之暗影剑客",
+     "author": "一只柯西",
+     "subCategory": "虚拟网游"
+    },
+    {
+     "rank": 29,
+     "title": "网游：神级渔夫",
+     "author": "小韭皇",
+     "subCategory": "游戏异界"
+    },
+    {
+     "rank": 30,
+     "title": "这也能叫副本游戏？",
+     "author": "飞奔的车厘子",
+     "subCategory": "游戏异界"
+    }
+   ],
+   "new_count": 30,
+   "dropped_books": [
+    {
+     "title": "LOL降临：我带姜橙橙踏进圣堂",
+     "subCategory": "游戏异界"
+    },
+    {
+     "title": "幽冥天下：重生2007网游开服",
+     "subCategory": "虚拟网游"
+    },
+    {
+     "title": "魔兽：从炸井开始",
+     "subCategory": "游戏异界"
+    },
+    {
+     "title": "LOL：我也要执教符文大陆么？",
+     "subCategory": "游戏异界"
+    },
+    {
+     "title": "英雄纪元之领主降临",
+     "subCategory": "虚拟网游"
+    },
+    {
+     "title": "灰烬双界",
+     "subCategory": "游戏异界"
+    },
+    {
+     "title": "热血传奇之全职高手",
+     "subCategory": "游戏异界"
+    },
+    {
+     "title": "这梦境也太真实了",
+     "subCategory": "游戏异界"
+    },
+    {
+     "title": "星露谷乌托邦",
+     "subCategory": "游戏异界"
+    },
+    {
+     "title": "全球夜游，开局激活逮捕系统",
+     "subCategory": "游戏异界"
+    }
+   ],
+   "dropped_count": 30,
+   "top_movers": [],
+   "metric_growth": [],
+   "first_day": false,
+   "summary": "【公众作者新书榜·游戏】30 本新上榜；30 本掉榜。"
+  },
+  "体育": {
+   "new_books": [
+    {
+     "rank": 1,
+     "title": "我抢了大姚的状元签",
+     "author": "风亿耶",
+     "subCategory": "篮球运动"
+    },
+    {
+     "rank": 2,
+     "title": "NBA：我与大姚创造奇迹",
+     "author": "零壹可乐",
+     "subCategory": "篮球运动"
+    },
+    {
+     "rank": 3,
+     "title": "NBA：他偷走了我的人生",
+     "author": "油渣膘鸡",
+     "subCategory": "篮球运动"
+    },
+    {
+     "rank": 4,
+     "title": "NBA开局互动卡戴珊，美娱地震",
+     "author": "祖辈的足迹",
+     "subCategory": "篮球运动"
+    },
+    {
+     "rank": 5,
+     "title": "越刷越强的我，刷成GOAT了？",
+     "author": "首阳山下可采薇",
+     "subCategory": "篮球运动"
+    },
+    {
+     "rank": 6,
+     "title": "高智能方程式：影子之外",
+     "author": "格里芬寺",
+     "subCategory": "体育赛事"
+    },
+    {
+     "rank": 7,
+     "title": "战术板上的东方奇迹",
+     "author": "我爱吃肉嘻嘻",
+     "subCategory": "足球运动"
+    },
+    {
+     "rank": 8,
+     "title": "足球：从四兄弟开始",
+     "author": "喜欢狗脑壳的哇塞",
+     "subCategory": "足球运动"
+    },
+    {
+     "rank": 9,
+     "title": "全民台球：从继承球馆开始",
+     "author": "别砍桔子树",
+     "subCategory": "体育赛事"
+    },
+    {
+     "rank": 10,
+     "title": "绿茵队魂我能看见球队灵体",
+     "author": "妙脆jiao",
+     "subCategory": "足球运动"
+    },
+    {
+     "rank": 11,
+     "title": "2005：专捡弃将的教练",
+     "author": "世间缘分可鉴",
+     "subCategory": "足球运动"
+    },
+    {
+     "rank": 12,
+     "title": "梦幻脚步，从融合奥拉朱旺开始",
+     "author": "南海野鹤",
+     "subCategory": "篮球运动"
+    },
+    {
+     "rank": 13,
+     "title": "NBA：从十八岁詹姆斯模板开始",
+     "author": "破晓东方红",
+     "subCategory": "篮球运动"
+    },
+    {
+     "rank": 14,
+     "title": "堂堂欧洲金童，在日本高中踢球？",
+     "author": "时雨灵泽",
+     "subCategory": "足球运动"
+    },
+    {
+     "rank": 15,
+     "title": "回国后，我杀穿了高中篮坛",
+     "author": "爱喝苹果冰美式",
+     "subCategory": "篮球运动"
+    },
+    {
+     "rank": 16,
+     "title": "极速灵枢",
+     "author": "寒浸铁甲",
+     "subCategory": "体育赛事"
+    },
+    {
+     "rank": 17,
+     "title": "嘴炮系统偷遍欧洲豪门",
+     "author": "周瑜瑜瑜瑜",
+     "subCategory": "足球运动"
+    },
+    {
+     "rank": 18,
+     "title": "乒乓大魔王：开局一拍碎气旋！",
+     "author": "山海观雾丶",
+     "subCategory": "体育赛事"
+    },
+    {
+     "rank": 19,
+     "title": "不留我：我踢到世界第一",
+     "author": "陆烬山",
+     "subCategory": "足球运动"
+    },
+    {
+     "rank": 20,
+     "title": "重生，从美高开始打起！",
+     "author": "野生臭干",
+     "subCategory": "篮球运动"
+    },
+    {
+     "rank": 21,
+     "title": "C罗破千球后解锁超级系统！",
+     "author": "妙脆jiao",
+     "subCategory": "足球运动"
+    },
+    {
+     "rank": 22,
+     "title": "艺术体操：我的女友们有不同模板",
+     "author": "偏难蛏",
+     "subCategory": "体育赛事"
+    },
+    {
+     "rank": 23,
+     "title": "蔷薇棒球世代",
+     "author": "影武泽",
+     "subCategory": "体育赛事"
+    },
+    {
+     "rank": 24,
+     "title": "绿茵神躯",
+     "author": "早起爱喝咖啡",
+     "subCategory": "足球运动"
+    }
+   ],
+   "new_count": 24,
+   "dropped_books": [
+    {
+     "title": "足坛：我实力超强却不敢用全力",
+     "subCategory": "足球运动"
+    },
+    {
+     "title": "被红牛开除后带中国车企杀回F1",
+     "subCategory": "体育赛事"
+    },
+    {
+     "title": "NBA：我只会得分",
+     "subCategory": "篮球运动"
+    },
+    {
+     "title": "足坛唯一球神",
+     "subCategory": "足球运动"
+    },
+    {
+     "title": "足球整蛊大师：靠刮刮乐拿金球",
+     "subCategory": "足球运动"
+    },
+    {
+     "title": "足球：从买入瓦尔迪开始",
+     "subCategory": "足球运动"
+    },
+    {
+     "title": "七步上栏，笼边野兽",
+     "subCategory": "体育赛事"
+    },
+    {
+     "title": "足球：湘超开始成为巨星",
+     "subCategory": "足球运动"
+    },
+    {
+     "title": "科比：这一世，请叫我徐咏",
+     "subCategory": "篮球运动"
+    },
+    {
+     "title": "后卫突击：MVP从藤校后卫做起",
+     "subCategory": "篮球运动"
+    }
+   ],
+   "dropped_count": 21,
+   "top_movers": [],
+   "metric_growth": [],
+   "first_day": false,
+   "summary": "【公众作者新书榜·体育】24 本新上榜；21 本掉榜。"
+  },
+  "科幻": {
+   "new_books": [
+    {
+     "rank": 1,
+     "title": "类战锤宇宙：开局一颗垃圾星",
+     "author": "都铎治安官",
+     "subCategory": "星际文明"
+    },
+    {
+     "rank": 2,
+     "title": "我在末世诸天猎美",
+     "author": "坡子街第一教育家",
+     "subCategory": "末世危机"
+    },
+    {
+     "rank": 3,
+     "title": "血月末世：我觉醒了亡灵序列",
+     "author": "想吃点米粉",
+     "subCategory": "末世危机"
+    },
+    {
+     "rank": 4,
+     "title": "人间裂隙",
+     "author": "没有牙的老虎",
+     "subCategory": "末世危机"
+    },
+    {
+     "rank": 5,
+     "title": "构造家",
+     "author": "吾名草",
+     "subCategory": "未来世界"
+    },
+    {
+     "rank": 6,
+     "title": "曙光的一百种名字",
+     "author": "不见未",
+     "subCategory": "未来世界"
+    },
+    {
+     "rank": 7,
+     "title": "降临：逆星纪元",
+     "author": "念慈不辞",
+     "subCategory": "末世危机"
+    },
+    {
+     "rank": 8,
+     "title": "我和AI有个约会",
+     "author": "跟着依依吃肉肉",
+     "subCategory": "星际文明"
+    },
+    {
+     "rank": 9,
+     "title": "行尸走肉之将夜",
+     "author": "南安否",
+     "subCategory": "末世危机"
+    },
+    {
+     "rank": 10,
+     "title": "暗物质超能纪元",
+     "author": "爱哲学的大猫",
+     "subCategory": "星际文明"
+    },
+    {
+     "rank": 11,
+     "title": "我在雾海世界打造移动城市",
+     "author": "贪吃鲲",
+     "subCategory": "末世危机"
+    },
+    {
+     "rank": 12,
+     "title": "我才是里世界之神",
+     "author": "玊予子",
+     "subCategory": "进化变异"
+    },
+    {
+     "rank": 13,
+     "title": "崇宁重宝双穿越长篇",
+     "author": "作家pAgguU",
+     "subCategory": "时空穿梭"
+    },
+    {
+     "rank": 14,
+     "title": "月背无声",
+     "author": "时帧帧",
+     "subCategory": "未来世界"
+    },
+    {
+     "rank": 15,
+     "title": "海洋时代：我在末日方舟装备异兽",
+     "author": "一只咕咕狐",
+     "subCategory": "末世危机"
+    },
+    {
+     "rank": 16,
+     "title": "废土：从成为诡异开始不吃牛肉",
+     "author": "咱家有酒",
+     "subCategory": "未来世界"
+    },
+    {
+     "rank": 17,
+     "title": "代码纪元之原初",
+     "author": "落泊行者",
+     "subCategory": "进化变异"
+    },
+    {
+     "rank": 18,
+     "title": "从末路撤离开始纵横星海",
+     "author": "西无鱼",
+     "subCategory": "末世危机"
+    },
+    {
+     "rank": 19,
+     "title": "星海群星湮灭",
+     "author": "秋之渡",
+     "subCategory": "末世危机"
+    },
+    {
+     "rank": 20,
+     "title": "逐光诸天",
+     "author": "鹤小龙",
+     "subCategory": "时空穿梭"
+    },
+    {
+     "rank": 21,
+     "title": "原来将军是机甲！",
+     "author": "锐新",
+     "subCategory": "古武机甲"
+    },
+    {
+     "rank": 22,
+     "title": "黑行者",
+     "author": "昔日混君",
+     "subCategory": "末世危机"
+    },
+    {
+     "rank": 23,
+     "title": "我从废墟归来",
+     "author": "吹落星如雨的风",
+     "subCategory": "进化变异"
+    },
+    {
+     "rank": 24,
+     "title": "噬穹之下",
+     "author": "砸人的苹果",
+     "subCategory": "星际文明"
+    },
+    {
+     "rank": 25,
+     "title": "武者与战争",
+     "author": "时代的产物",
+     "subCategory": "古武机甲"
+    },
+    {
+     "rank": 26,
+     "title": "末日：我小白板反猎超凡！",
+     "author": "五个小皮球",
+     "subCategory": "末世危机"
+    },
+    {
+     "rank": 27,
+     "title": "磁暴后我在废土带娃",
+     "author": "大人中",
+     "subCategory": "未来世界"
+    },
+    {
+     "rank": 28,
+     "title": "双星——星际联合历传",
+     "author": "57物",
+     "subCategory": "星际文明"
+    },
+    {
+     "rank": 29,
+     "title": "言灵：从古物店店主开始",
+     "author": "浪子鬼道",
+     "subCategory": "星际文明"
+    },
+    {
+     "rank": 30,
+     "title": "废土避难所：我神级修复师",
+     "author": "凉歌知我意",
+     "subCategory": "末世危机"
+    }
+   ],
+   "new_count": 30,
+   "dropped_books": [
+    {
+     "title": "幻想未来，AI觉明",
+     "subCategory": "未来世界"
+    },
+    {
+     "title": "倒悬纪元",
+     "subCategory": "未来世界"
+    },
+    {
+     "title": "群星立志传",
+     "subCategory": "星际文明"
+    },
+    {
+     "title": "七日惊梦：破界者",
+     "subCategory": "时空穿梭"
+    },
+    {
+     "title": "万墟之王",
+     "subCategory": "末世危机"
+    },
+    {
+     "title": "苟在虫灾末世操控全民进化",
+     "subCategory": "进化变异"
+    },
+    {
+     "title": "我的女儿是敌族圣女",
+     "subCategory": "星际文明"
+    },
+    {
+     "title": "月的背",
+     "subCategory": "进化变异"
+    },
+    {
+     "title": "极寒废土：从维修工到废土传说",
+     "subCategory": "末世危机"
+    },
+    {
+     "title": "末世公路：开局一只雕我横推诡异",
+     "subCategory": "末世危机"
+    }
+   ],
+   "dropped_count": 30,
+   "top_movers": [],
+   "metric_growth": [],
+   "first_day": false,
+   "summary": "【公众作者新书榜·科幻】30 本新上榜；30 本掉榜。"
+  },
+  "诸天无限": {
+   "new_books": [
+    {
+     "rank": 1,
+     "title": "无限恐怖之风灵月影",
+     "author": "仙草小蛋糕",
+     "subCategory": "无限"
+    },
+    {
+     "rank": 2,
+     "title": "从凡人开始的诸天万界",
+     "author": "泉水喵",
+     "subCategory": "诸天"
+    },
+    {
+     "rank": 3,
+     "title": "无限恐怖之末法道士",
+     "author": "好嗨的猫",
+     "subCategory": "无限"
+    },
+    {
+     "rank": 4,
+     "title": "无限流：我给德智体美劳加点",
+     "author": "太虚山上猴",
+     "subCategory": "无限"
+    },
+    {
+     "rank": 5,
+     "title": "诸天：我的设定每天都在增加！",
+     "author": "时代齿轮",
+     "subCategory": "综漫"
+    },
+    {
+     "rank": 6,
+     "title": "从海贼开始的次元冒险团",
+     "author": "清云出月",
+     "subCategory": "综漫"
+    },
+    {
+     "rank": 7,
+     "title": "同穿：根本没有这样的世界",
+     "author": "云笺寄客",
+     "subCategory": "诸天"
+    },
+    {
+     "rank": 8,
+     "title": "本真君穿梭诸天修仙！",
+     "author": "景明飞燕",
+     "subCategory": "诸天"
+    },
+    {
+     "rank": 9,
+     "title": "维特鲁姆混血也想征服世界",
+     "author": "是月月鸟啊",
+     "subCategory": "诸天"
+    },
+    {
+     "rank": 10,
+     "title": "彼岸收集器：普通人的彼岸之道",
+     "author": "365万还到何时",
+     "subCategory": "诸天"
+    },
+    {
+     "rank": 11,
+     "title": "末日无限求生，但是游戏推广专员",
+     "author": "当许世间第一流",
+     "subCategory": "无限"
+    },
+    {
+     "rank": 12,
+     "title": "韩立从倚天开始",
+     "author": "兰亭月影",
+     "subCategory": "诸天"
+    },
+    {
+     "rank": 13,
+     "title": "我的脑子里住了一个神",
+     "author": "想不出起啥名",
+     "subCategory": "诸天"
+    },
+    {
+     "rank": 14,
+     "title": "诸天万界有限公司",
+     "author": "星河与浪漫",
+     "subCategory": "诸天"
+    },
+    {
+     "rank": 15,
+     "title": "从蛟魔王开始穿越诸天",
+     "author": "作家bQgQ6h",
+     "subCategory": "诸天"
+    },
+    {
+     "rank": 16,
+     "title": "漫威：让神盾局再次伟大",
+     "author": "黑狩一",
+     "subCategory": "综漫"
+    },
+    {
+     "rank": 17,
+     "title": "替天行道，难道我会是反派？",
+     "author": "椒麻味的屁",
+     "subCategory": "诸天"
+    },
+    {
+     "rank": 18,
+     "title": "假如我进入生死游戏直接赢",
+     "author": "启动后背隐藏资金",
+     "subCategory": "无限"
+    },
+    {
+     "rank": 19,
+     "title": "阎浮黑旗",
+     "author": "九化一撇",
+     "subCategory": "诸天"
+    },
+    {
+     "rank": 20,
+     "title": "美漫：我能复刻强者基因",
+     "author": "真的很潇洒",
+     "subCategory": "诸天"
+    },
+    {
+     "rank": 21,
+     "title": "贫民玩家：从零通关无限秩序",
+     "author": "洛城洛神",
+     "subCategory": "无限"
+    },
+    {
+     "rank": 22,
+     "title": "港综：我十三妹表哥，运势无敌！",
+     "author": "心中所句",
+     "subCategory": "诸天"
+    },
+    {
+     "rank": 23,
+     "title": "诸天：我开启连城诀大宝藏时代",
+     "author": "牯城",
+     "subCategory": "诸天"
+    },
+    {
+     "rank": 24,
+     "title": "获得诸天穿梭系统",
+     "author": "LIN白起",
+     "subCategory": "诸天"
+    },
+    {
+     "rank": 25,
+     "title": "关于我成为终极蜘蛛侠这件事",
+     "author": "Hao愿",
+     "subCategory": "综漫"
+    },
+    {
+     "rank": 26,
+     "title": "港综，这超级卧底怎么一身阴味儿",
+     "author": "大兵9527",
+     "subCategory": "诸天"
+    },
+    {
+     "rank": 27,
+     "title": "诸天仙道：从凡人修仙传开始",
+     "author": "三丝盐",
+     "subCategory": "诸天"
+    },
+    {
+     "rank": 28,
+     "title": "无耻之徒：加拉格家的大哥",
+     "author": "表面的菌",
+     "subCategory": "诸天"
+    },
+    {
+     "rank": 29,
+     "title": "无限：使徒行者",
+     "author": "祭策",
+     "subCategory": "无限"
+    },
+    {
+     "rank": 30,
+     "title": "无限流：机制怪里的数值怪",
+     "author": "豆腐炖冻豆腐",
+     "subCategory": "无限"
+    }
+   ],
+   "new_count": 30,
+   "dropped_books": [
+    {
+     "title": "卖圣",
+     "subCategory": "无限"
+    },
+    {
+     "title": "同时穿越，但99个自己都是女孩",
+     "subCategory": "诸天"
+    },
+    {
+     "title": "黄天道主从即将被斩杀农家子开始",
+     "subCategory": "诸天"
+    },
+    {
+     "title": "穿越圣墟！我贯穿了整个三部曲",
+     "subCategory": "诸天"
+    },
+    {
+     "title": "轮回乐园：天选",
+     "subCategory": "无限"
+    },
+    {
+     "title": "诸天同穿：怎么全都是非人！",
+     "subCategory": "诸天"
+    },
+    {
+     "title": "拥有超能力的我玩转诸天",
+     "subCategory": "无限"
+    },
+    {
+     "title": "同时穿越：诸天收徒，万倍返还！",
+     "subCategory": "无限"
+    },
+    {
+     "title": "漫威：我的金手指是研究槽",
+     "subCategory": "综漫"
+    },
+    {
+     "title": "我在星铁开拓诸天",
+     "subCategory": "诸天"
+    }
+   ],
+   "dropped_count": 30,
+   "top_movers": [],
+   "metric_growth": [],
+   "first_day": false,
+   "summary": "【公众作者新书榜·诸天无限】30 本新上榜；30 本掉榜。"
+  },
+  "悬疑灵异": {
+   "new_books": [
+    {
+     "rank": 1,
+     "title": "开局一个道观：我靠捉鬼升级",
+     "author": "长安望雨",
+     "subCategory": "灵异民俗"
+    },
+    {
+     "rank": 2,
+     "title": "不要开门不要开门不要开门",
+     "author": "陈码砖",
+     "subCategory": "侦探推理"
+    },
+    {
+     "rank": 3,
+     "title": "巷口的白玫瑰",
+     "author": "ChillK",
+     "subCategory": "侦探推理"
+    },
+    {
+     "rank": 4,
+     "title": "寻找神明之处",
+     "author": "野鸽Tian",
+     "subCategory": "灵异民俗"
+    },
+    {
+     "rank": 5,
+     "title": "中元守灯人",
+     "author": "空格不空心",
+     "subCategory": "诡异神秘"
+    },
+    {
+     "rank": 6,
+     "title": "贫道就是土地公",
+     "author": "顽石卧秋山",
+     "subCategory": "灵异民俗"
+    },
+    {
+     "rank": 7,
+     "title": "地府有家快递站",
+     "author": "王树海",
+     "subCategory": "诡异神秘"
+    },
+    {
+     "rank": 8,
+     "title": "冒牌警察：逆行南江而上",
+     "author": "期风a",
+     "subCategory": "侦探推理"
+    },
+    {
+     "rank": 9,
+     "title": "恐怖植僵：我有潘妮和糯米天师？",
+     "author": "共同小鲤",
+     "subCategory": "诡异神秘"
+    },
+    {
+     "rank": 10,
+     "title": "档案科三年，全警队都求我回去",
+     "author": "雨了八扯",
+     "subCategory": "侦探推理"
+    },
+    {
+     "rank": 11,
+     "title": "民俗，我能看见鬼",
+     "author": "爱吹牛的五花肉",
+     "subCategory": "灵异民俗"
+    },
+    {
+     "rank": 12,
+     "title": "死亡转生系统",
+     "author": "黑洞的秘密",
+     "subCategory": "规则怪谈"
+    },
+    {
+     "rank": 13,
+     "title": "非正常灵异求生手册",
+     "author": "煎蛋的人",
+     "subCategory": "灵异民俗"
+    },
+    {
+     "rank": 14,
+     "title": "入梦请睁眼",
+     "author": "喝咖啡的俊俊君",
+     "subCategory": "灵异民俗"
+    },
+    {
+     "rank": 15,
+     "title": "人间诡事录",
+     "author": "开萨芬",
+     "subCategory": "惊悚微恐"
+    },
+    {
+     "rank": 16,
+     "title": "上海疑案录之翡翠佛",
+     "author": "若御",
+     "subCategory": "侦探推理"
+    },
+    {
+     "rank": 17,
+     "title": "浊世阴行",
+     "author": "等一只好猫",
+     "subCategory": "灵异民俗"
+    },
+    {
+     "rank": 18,
+     "title": "红月：在碎肉中重生",
+     "author": "糖醋丸子最好吃",
+     "subCategory": "诡异神秘"
+    },
+    {
+     "rank": 19,
+     "title": "诡异：从爆破凶楼开始暴富",
+     "author": "黯厌",
+     "subCategory": "规则怪谈"
+    },
+    {
+     "rank": 20,
+     "title": "所有失物都有主人",
+     "author": "无奈的普通人",
+     "subCategory": "诡异神秘"
+    },
+    {
+     "rank": 21,
+     "title": "消失的13119号公交",
+     "author": "寒夜风萧一水寒",
+     "subCategory": "灵异民俗"
+    },
+    {
+     "rank": 22,
+     "title": "异生之起源",
+     "author": "六道乌鸦",
+     "subCategory": "诡异神秘"
+    },
+    {
+     "rank": 23,
+     "title": "诡异复苏：我在鬼市开银行",
+     "author": "楚天意哥哥",
+     "subCategory": "诡异神秘"
+    },
+    {
+     "rank": 24,
+     "title": "诸诡之名",
+     "author": "幸运还是厄运",
+     "subCategory": "规则怪谈"
+    },
+    {
+     "rank": 25,
+     "title": "探险家的日记簿",
+     "author": "花绮玲",
+     "subCategory": "规则怪谈"
+    },
+    {
+     "rank": 26,
+     "title": "诡秘游戏：我可以缔造规则",
+     "author": "一个臭写二次元的",
+     "subCategory": "诡异神秘"
+    },
+    {
+     "rank": 27,
+     "title": "七色之途",
+     "author": "摇了个椅子",
+     "subCategory": "诡异神秘"
+    },
+    {
+     "rank": 28,
+     "title": "超凡序列：我靠肥鲸吞怪谈权柄！",
+     "author": "鱼鱼不得治",
+     "subCategory": "诡异神秘"
+    },
+    {
+     "rank": 29,
+     "title": "开局鬼剧院，你让我怎么活？",
+     "author": "雪花怪诞",
+     "subCategory": "规则怪谈"
+    },
+    {
+     "rank": 30,
+     "title": "前世烬，今生逢",
+     "author": "夏娶静",
+     "subCategory": "惊悚微恐"
+    }
+   ],
+   "new_count": 30,
+   "dropped_books": [
+    {
+     "title": "白事规矩：我靠镇俗续命",
+     "subCategory": "灵异民俗"
+    },
+    {
+     "title": "她从雨夜归来",
+     "subCategory": "诡异神秘"
+    },
+    {
+     "title": "盗墓奇兵：扎格拉玛之遗",
+     "subCategory": "灵异民俗"
+    },
+    {
+     "title": "第十二次醒来",
+     "subCategory": "规则怪谈"
+    },
+    {
+     "title": "我见执念成祟",
+     "subCategory": "诡异神秘"
+    },
+    {
+     "title": "规则怪谈：我给诡异走流程",
+     "subCategory": "规则怪谈"
+    },
+    {
+     "title": "神秘复苏之真武荡魔",
+     "subCategory": "诡异神秘"
+    },
+    {
+     "title": "名祭",
+     "subCategory": "诡异神秘"
+    },
+    {
+     "title": "刑侦卷宗里的天才少年",
+     "subCategory": "侦探推理"
+    },
+    {
+     "title": "这只鬼贼有素养",
+     "subCategory": "诡异神秘"
+    }
+   ],
+   "dropped_count": 30,
+   "top_movers": [],
+   "metric_growth": [],
+   "first_day": false,
+   "summary": "【公众作者新书榜·悬疑灵异】30 本新上榜；30 本掉榜。"
+  },
+  "轻小说": {
+   "new_books": [
+    {
+     "rank": 1,
+     "title": "玄鉴：大日无影",
+     "author": "唯唯诺诺的梦",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 2,
+     "title": "霹雳：祸皇新箓，紫耀再兴",
+     "author": "月月鸟收米",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 3,
+     "title": "斗二：霍雨浩开局获得系统",
+     "author": "冰冰真不冰",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 4,
+     "title": "斗罗：当唐舞麟遇见霍雨瞳",
+     "author": "作家QXq8bk",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 5,
+     "title": "骨王：从遇见阿尔泰尔开始",
+     "author": "忘记带脑子了",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 6,
+     "title": "古神大人的真实游戏",
+     "author": "忘川烟雨寒",
+     "subCategory": "原生幻想"
+    },
+    {
+     "rank": 7,
+     "title": "诡秘：我成了梅丽莎的未婚夫",
+     "author": "照澈天渊",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 8,
+     "title": "让你当龙，没让你机械飞升！",
+     "author": "花与野",
+     "subCategory": "原生幻想"
+    },
+    {
+     "rank": 9,
+     "title": "龙族：我与夏弥五五开",
+     "author": "西风不破",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 10,
+     "title": "龙王传说：斗罗大陆将由我接管",
+     "author": "反手给你一巴掌",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 11,
+     "title": "咒回：五条悟的咒术现代化道路",
+     "author": "滑冰的哈士奇",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 12,
+     "title": "龙族：赛尔号归来的路明非",
+     "author": "倒霉生",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 13,
+     "title": "骨王：我给飞飞评了个铜牌",
+     "author": "全是巧合",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 14,
+     "title": "满级开局，贫乏神世界的幽默先生",
+     "author": "愿开心每一天",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 15,
+     "title": "绝区零：方块来客",
+     "author": "扬尘某",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 16,
+     "title": "宝可梦：超凡火龙",
+     "author": "阿升的小妈",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 17,
+     "title": "型月：镜之魔术师",
+     "author": "无色花茶",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 18,
+     "title": "龙族：我有一只大肥鱼",
+     "author": "天才闺女米米",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 19,
+     "title": "斗罗：开局蓝色大肥鱼，当世无敌",
+     "author": "月亮掉线中",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 20,
+     "title": "斗罗绝世：破灭之主",
+     "author": "语欲清幽",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 21,
+     "title": "我在宝可梦的世界里肉身成圣",
+     "author": "现已三更",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 22,
+     "title": "龙族：开局直接拐走夏弥",
+     "author": "洋葱炒白菜",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 23,
+     "title": "坂道的失重",
+     "author": "北海道天气热",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 24,
+     "title": "柯南，开局被病娇有希子带回家",
+     "author": "欢乐每日",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 25,
+     "title": "我家娘子来自大明",
+     "author": "三点半的鱼",
+     "subCategory": "恋爱日常"
+    },
+    {
+     "rank": 26,
+     "title": "斗破：云岚首徒，开局八奇技",
+     "author": "别抓我在宿舍用锅",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 27,
+     "title": "宝可梦：退休冠军的饲育屋那些事",
+     "author": "小廖要睡觉",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 28,
+     "title": "李大树修行日记",
+     "author": "他开始张狂起来了",
+     "subCategory": "搞笑吐槽"
+    },
+    {
+     "rank": 29,
+     "title": "原神：从拜师萍姥姥开始修仙百艺",
+     "author": "啥子角色吗",
+     "subCategory": "衍生同人"
+    },
+    {
+     "rank": 30,
+     "title": "什么叫我将成为神的第27个儿子",
+     "author": "咸角",
+     "subCategory": "原生幻想"
+    }
+   ],
+   "new_count": 30,
+   "dropped_books": [
+    {
+     "title": "战锤：火蜥蜴的锻造之王",
+     "subCategory": "衍生同人"
+    },
+    {
+     "title": "回到过去从拯救三无少女开始",
+     "subCategory": "原生幻想"
+    },
+    {
+     "title": "货架上的邪神",
+     "subCategory": "原生幻想"
+    },
+    {
+     "title": "万古神帝之我叫阎无神",
+     "subCategory": "衍生同人"
+    },
+    {
+     "title": "龙族：普通人的逆袭",
+     "subCategory": "衍生同人"
+    },
+    {
+     "title": "吞噬星空：从金词条开始成为最强",
+     "subCategory": "衍生同人"
+    },
+    {
+     "title": "哈利波特之我的女友马尔福",
+     "subCategory": "衍生同人"
+    },
+    {
+     "title": "都市夜战：但是魔法少男",
+     "subCategory": "衍生同人"
+    },
+    {
+     "title": "同穿：自己很废物只好抱大腿",
+     "subCategory": "衍生同人"
+    },
+    {
+     "title": "战锤：从野狗词条开始颠覆银河",
+     "subCategory": "衍生同人"
+    }
+   ],
+   "dropped_count": 30,
+   "top_movers": [],
+   "metric_growth": [],
+   "first_day": false,
+   "summary": "【公众作者新书榜·轻小说】30 本新上榜；30 本掉榜。"
+  }
+ },
+ "category_heat": [
+  {
+   "name": "全部",
+   "count": 30,
+   "metric_total": 0,
+   "heat": 3000
+  },
+  {
+   "name": "玄幻",
+   "count": 30,
+   "metric_total": 0,
+   "heat": 3000
+  },
+  {
+   "name": "奇幻",
+   "count": 30,
+   "metric_total": 0,
+   "heat": 3000
+  },
+  {
+   "name": "武侠",
+   "count": 30,
+   "metric_total": 0,
+   "heat": 3000
+  },
+  {
+   "name": "仙侠",
+   "count": 30,
+   "metric_total": 0,
+   "heat": 3000
+  },
+  {
+   "name": "都市",
+   "count": 30,
+   "metric_total": 0,
+   "heat": 3000
+  },
+  {
+   "name": "现实",
+   "count": 30,
+   "metric_total": 0,
+   "heat": 3000
+  },
+  {
+   "name": "军事",
+   "count": 30,
+   "metric_total": 0,
+   "heat": 3000
+  },
+  {
+   "name": "历史",
+   "count": 30,
+   "metric_total": 0,
+   "heat": 3000
+  },
+  {
+   "name": "游戏",
+   "count": 30,
+   "metric_total": 0,
+   "heat": 3000
+  },
+  {
+   "name": "科幻",
+   "count": 30,
+   "metric_total": 0,
+   "heat": 3000
+  },
+  {
+   "name": "诸天无限",
+   "count": 30,
+   "metric_total": 0,
+   "heat": 3000
+  },
+  {
+   "name": "悬疑灵异",
+   "count": 30,
+   "metric_total": 0,
+   "heat": 3000
+  },
+  {
+   "name": "轻小说",
+   "count": 30,
+   "metric_total": 0,
+   "heat": 3000
+  },
+  {
+   "name": "体育",
+   "count": 24,
+   "metric_total": 0,
+   "heat": 2400
+  }
+ ],
+ "keyword_heat": [
+  {
+   "keyword": "穿越",
+   "count": 84
+  },
+  {
+   "keyword": "系统",
+   "count": 35
+  },
+  {
+   "keyword": "修仙",
+   "count": 20
+  },
+  {
+   "keyword": "诸天",
+   "count": 15
+  },
+  {
+   "keyword": "重生",
+   "count": 14
+  },
+  {
+   "keyword": "万界",
+   "count": 10
+  },
+  {
+   "keyword": "种田",
+   "count": 9
+  },
+  {
+   "keyword": "网游",
+   "count": 9
+  },
+  {
+   "keyword": "诡异",
+   "count": 7
+  },
+  {
+   "keyword": "末世",
+   "count": 7
+  },
+  {
+   "keyword": "科技",
+   "count": 6
+  },
+  {
+   "keyword": "大明",
+   "count": 6
+  }
+ ],
+ "author_power": [
+  {
+   "author": "锐新",
+   "books": 3,
+   "top10": 2,
+   "bestRank": 1,
+   "titles": [
+    "从深海战场无人战争开始赢",
+    "航母舰载机救援反潜反舰战",
+    "原来将军是机甲！"
+   ]
+  },
+  {
+   "author": "成木一",
+   "books": 2,
+   "top10": 2,
+   "bestRank": 1,
+   "titles": [
+    "大唐西域三十六部",
+    "黑色的鱼肚白"
+   ]
+  },
+  {
+   "author": "妙脆jiao",
+   "books": 2,
+   "top10": 2,
+   "bestRank": 1,
+   "titles": [
+    "绿茵队魂我能看见球队灵体",
+    "C罗破千球后解锁超级系统！"
+   ]
+  },
+  {
+   "author": "我为成名",
+   "books": 2,
+   "top10": 2,
+   "bestRank": 6,
+   "titles": [
+    "余温：十年",
+    "安帮"
+   ]
+  },
+  {
+   "author": "暖暖的童话街",
+   "books": 2,
+   "top10": 1,
+   "bestRank": 9,
+   "titles": [
+    "北满暗河",
+    "蓝军教官"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-08-19",
+   "top3": [
+    {
+     "title": "新刀剑笑苍天",
+     "author": "好一个小强",
+     "metric": null
+    },
+    {
+     "title": "玄鉴：从回交并乌开始证道并火",
+     "author": "山下有户人家",
+     "metric": null
+    },
+    {
+     "title": "权游从霍格沃兹到君临",
+     "author": "作家2K7wtY",
+     "metric": null
+    }
+   ],
+   "total_books": 444
+  },
+  {
+   "date": "2026-08-21",
+   "top3": [
+    {
+     "title": "新刀剑笑苍天",
+     "author": "好一个小强",
+     "metric": null
+    },
+    {
+     "title": "凡人修仙之开局我有三个分身",
+     "author": "东方玉李",
+     "metric": null
+    },
+    {
+     "title": "玄鉴：剑仙之子李火旺",
+     "author": "双手抠鼻",
+     "metric": null
+    }
+   ],
+   "total_books": 444
+  },
+  {
+   "date": "2026-08-22",
+   "top3": [
+    {
+     "title": "新刀剑笑苍天",
+     "author": "好一个小强",
+     "metric": null
+    },
+    {
+     "title": "玄鉴，穿成玄谙的我一定要活下去",
+     "author": "花九思",
+     "metric": null
+    },
+    {
+     "title": "玄鉴：剑仙之子李火旺",
+     "author": "双手抠鼻",
+     "metric": null
+    }
+   ],
+   "total_books": 445
+  },
+  {
+   "date": "2026-08-23",
+   "top3": [
+    {
+     "title": "玄鉴，穿成玄谙的我一定要活下去",
+     "author": "花九思",
+     "metric": null
+    },
+    {
+     "title": "新刀剑笑苍天",
+     "author": "好一个小强",
+     "metric": null
+    },
+    {
+     "title": "玄鉴：剑仙之子李火旺",
+     "author": "双手抠鼻",
+     "metric": null
+    }
+   ],
+   "total_books": 446
+  },
+  {
+   "date": "2026-08-25",
+   "top3": [
+    {
+     "title": "仙人，民国和长生",
+     "author": "我爱吃小熊软糖",
+     "metric": null
+    },
+    {
+     "title": "神秘复苏：没有灵异的时代",
+     "author": "天元地泽",
+     "metric": null
+    },
+    {
+     "title": "半岛：从身无分文的代表开始",
+     "author": "吃饭居士",
+     "metric": null
+    }
+   ],
+   "total_books": 434
+  },
+  {
+   "date": "2026-08-26",
+   "top3": [
+    {
+     "title": "仙人，民国和长生",
+     "author": "我爱吃小熊软糖",
+     "metric": null
+    },
+    {
+     "title": "神秘复苏：没有灵异的时代",
+     "author": "天元地泽",
+     "metric": null
+    },
+    {
+     "title": "玄鉴，穿成玄谙的我一定要活下去",
+     "author": "花九思",
+     "metric": null
+    }
+   ],
+   "total_books": 440
+  },
+  {
+   "date": "2026-08-27",
+   "top3": [
+    {
+     "title": "仙人，民国和长生",
+     "author": "我爱吃小熊软糖",
+     "metric": null
+    },
+    {
+     "title": "神秘复苏：没有灵异的时代",
+     "author": "天元地泽",
+     "metric": null
+    },
+    {
+     "title": "玄鉴，穿成玄谙的我一定要活下去",
+     "author": "花九思",
+     "metric": null
+    }
+   ],
+   "total_books": 443
+  },
+  {
+   "date": "2026-08-28",
+   "top3": [
+    {
+     "title": "仙人，民国和长生",
+     "author": "我爱吃小熊软糖",
+     "metric": null
+    },
+    {
+     "title": "玄鉴，穿成玄谙的我一定要活下去",
+     "author": "花九思",
+     "metric": null
+    },
+    {
+     "title": "最后的参数",
+     "author": "丁从容",
+     "metric": null
+    }
+   ],
+   "total_books": 447
+  },
+  {
+   "date": "2026-08-29",
+   "top3": [
+    {
+     "title": "仙人，民国和长生",
+     "author": "我爱吃小熊软糖",
+     "metric": null
+    },
+    {
+     "title": "玄鉴，穿成玄谙的我一定要活下去",
+     "author": "花九思",
+     "metric": null
+    },
+    {
+     "title": "最后的参数",
+     "author": "丁从容",
+     "metric": null
+    }
+   ],
+   "total_books": 446
+  },
+  {
+   "date": "2026-08-30",
+   "top3": [
+    {
+     "title": "玄鉴，穿成玄谙的我一定要活下去",
+     "author": "花九思",
+     "metric": null
+    },
+    {
+     "title": "仙人，民国和长生",
+     "author": "我爱吃小熊软糖",
+     "metric": null
+    },
+    {
+     "title": "烽火照神州",
+     "author": "梁墉",
+     "metric": null
+    }
+   ],
+   "total_books": 356
+  },
+  {
+   "date": "2026-08-31",
+   "top3": [
+    {
+     "title": "玄鉴，穿成玄谙的我一定要活下去",
+     "author": "花九思",
+     "metric": null
+    },
+    {
+     "title": "玄鉴：玉阙仙途",
+     "author": "周了道",
+     "metric": null
+    },
+    {
+     "title": "权游：从私生子到龙王",
+     "author": "原子梦",
+     "metric": null
+    }
+   ],
+   "total_books": 365
+  },
+  {
+   "date": "2026-09-01",
+   "top3": [
+    {
+     "title": "烽火照神州",
+     "author": "梁墉",
+     "metric": null
+    },
+    {
+     "title": "朕也要上大学吗？",
+     "author": "戏呈不吃醋",
+     "metric": null
+    },
+    {
+     "title": "玄鉴：玉阙仙途",
+     "author": "周了道",
+     "metric": null
+    }
+   ],
+   "total_books": 436
+  },
+  {
+   "date": "2026-09-02",
+   "top3": [
+    {
+     "title": "烽火照神州",
+     "author": "梁墉",
+     "metric": null
+    },
+    {
+     "title": "火影：天才宇智波，但开局仙人体",
+     "author": "宇智波番长",
+     "metric": null
+    },
+    {
+     "title": "朕也要上大学吗？",
+     "author": "戏呈不吃醋",
+     "metric": null
+    }
+   ],
+   "total_books": 439
+  },
+  {
+   "date": "2026-09-03",
+   "top3": [
+    {
+     "title": "烽火照神州",
+     "author": "梁墉",
+     "metric": null
+    },
+    {
+     "title": "朕也要上大学吗？",
+     "author": "戏呈不吃醋",
+     "metric": null
+    },
+    {
+     "title": "火影：天才宇智波，但开局仙人体",
+     "author": "宇智波番长",
+     "metric": null
+    }
+   ],
+   "total_books": 150
+  },
+  {
+   "date": "2026-09-04",
+   "top3": [
+    {
+     "title": "烽火照神州",
+     "author": "梁墉",
+     "metric": null
+    },
+    {
+     "title": "朕也要上大学吗？",
+     "author": "戏呈不吃醋",
+     "metric": null
+    },
+    {
+     "title": "鸿运加身：至高神的自陨计划",
+     "author": "梦无醒",
+     "metric": null
+    }
+   ],
+   "total_books": 448
+  },
+  {
+   "date": "2026-09-05",
+   "top3": [
+    {
+     "title": "烽火照神州",
+     "author": "梁墉",
+     "metric": null
+    },
+    {
+     "title": "鸿运加身：至高神的自陨计划",
+     "author": "梦无醒",
+     "metric": null
+    },
+    {
+     "title": "朕也要上大学吗？",
+     "author": "戏呈不吃醋",
+     "metric": null
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-06",
+   "top3": [
+    {
+     "title": "烽火照神州",
+     "author": "梁墉",
+     "metric": null
+    },
+    {
+     "title": "从战士途径开始的异世界冒险之旅",
+     "author": "豹豹胖胖呼呼哒",
+     "metric": null
+    },
+    {
+     "title": "我以十世葬星河",
+     "author": "代号零凌凌漆",
+     "metric": null
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-07",
+   "top3": [
+    {
+     "title": "鸿运加身：至高神的自陨计划",
+     "author": "清汤大牢梦",
+     "metric": null
+    },
+    {
+     "title": "邪神大人请自重！",
+     "author": "佳柒7",
+     "metric": null
+    },
+    {
+     "title": "唐太宗李世民",
+     "author": "紫气东来青城居士",
+     "metric": null
+    }
+   ],
+   "total_books": 362
+  },
+  {
+   "date": "2026-09-08",
+   "top3": [
+    {
+     "title": "烽火照神州",
+     "author": "梁墉",
+     "metric": null
+    },
+    {
+     "title": "鸿运加身：至高神的自陨计划",
+     "author": "清汤大牢梦",
+     "metric": null
+    },
+    {
+     "title": "人在中世纪，我耄耋也要哈气成神",
+     "author": "玻埃希亚公爵",
+     "metric": null
+    }
+   ],
+   "total_books": 435
+  },
+  {
+   "date": "2026-09-09",
+   "top3": [
+    {
+     "title": "烽火照神州",
+     "author": "梁墉",
+     "metric": null
+    },
+    {
+     "title": "鸿运加身：至高神的自陨计划",
+     "author": "清汤大牢梦",
+     "metric": null
+    },
+    {
+     "title": "初源：力凝之环",
+     "author": "丁从容",
+     "metric": null
+    }
+   ],
+   "total_books": 321
+  },
+  {
+   "date": "2026-09-10",
+   "top3": [
+    {
+     "title": "烽火照神州",
+     "author": "梁墉",
+     "metric": null
+    },
+    {
+     "title": "初源：力凝之环",
+     "author": "丁从容",
+     "metric": null
+    },
+    {
+     "title": "鸿运加身：至高神的自陨计划",
+     "author": "清汤大牢梦",
+     "metric": null
+    }
+   ],
+   "total_books": 230
+  },
+  {
+   "date": "2026-09-12",
+   "top3": [
+    {
+     "title": "烽火照神州",
+     "author": "梁墉",
+     "metric": null
+    },
+    {
+     "title": "初源：力凝之环",
+     "author": "丁从容",
+     "metric": null
+    },
+    {
+     "title": "邪神是只虫子？我在异世界养信徒",
+     "author": "权龄",
+     "metric": null
+    }
+   ],
+   "total_books": 447
+  },
+  {
+   "date": "2026-09-13",
+   "top3": [
+    {
+     "title": "烽火照神州",
+     "author": "梁墉",
+     "metric": null
+    },
+    {
+     "title": "初源：力凝之环",
+     "author": "丁从容",
+     "metric": null
+    },
+    {
+     "title": "邪神是只虫子？我在异世界养信徒",
+     "author": "权龄",
+     "metric": null
+    }
+   ],
+   "total_books": 445
+  },
+  {
+   "date": "2026-09-14",
+   "top3": [
+    {
+     "title": "凡人：一天到账一块灵石",
+     "author": "麻辣包拿",
+     "metric": null
+    },
+    {
+     "title": "我在斗罗大陆炼丹种地",
+     "author": "落月坠星野",
+     "metric": null
+    },
+    {
+     "title": "无职转生：这一次要不留遗憾",
+     "author": "火焰长存",
+     "metric": null
+    }
+   ],
+   "total_books": 181
+  },
+  {
+   "date": "2026-09-15",
+   "top3": [
+    {
+     "title": "邪神是只虫子？我在异世界养信徒",
+     "author": "权龄",
+     "metric": null
+    },
+    {
+     "title": "烽火照神州",
+     "author": "梁墉",
+     "metric": null
+    },
+    {
+     "title": "凡人：一天到账一块灵石",
+     "author": "麻辣包拿",
+     "metric": null
+    }
+   ],
+   "total_books": 427
+  },
+  {
+   "date": "2026-09-16",
+   "top3": [
+    {
+     "title": "邪神是只虫子？我在异世界养信徒",
+     "author": "权龄",
+     "metric": null
+    },
+    {
+     "title": "烽火照神州",
+     "author": "梁墉",
+     "metric": null
+    },
+    {
+     "title": "凡人：一天到账一块灵石",
+     "author": "麻辣包拿",
+     "metric": null
+    }
+   ],
+   "total_books": 435
+  },
+  {
+   "date": "2026-09-17",
+   "top3": [
+    {
+     "title": "邪神是只虫子？我在异世界养信徒",
+     "author": "权龄",
+     "metric": null
+    },
+    {
+     "title": "烽火照神州",
+     "author": "梁墉",
+     "metric": null
+    },
+    {
+     "title": "凡人：一天到账一块灵石",
+     "author": "麻辣包拿",
+     "metric": null
+    }
+   ],
+   "total_books": 444
+  },
+  {
+   "date": "2026-09-19",
+   "top3": [
+    {
+     "title": "邪神是只虫子？我在异世界养信徒",
+     "author": "权龄",
+     "metric": null
+    },
+    {
+     "title": "凡人：一天到账一块灵石",
+     "author": "麻辣包拿",
+     "metric": null
+    },
+    {
+     "title": "初源：力凝之环",
+     "author": "丁从容",
+     "metric": null
+    }
+   ],
+   "total_books": 446
+  },
+  {
+   "date": "2026-09-21",
+   "top3": [
+    {
+     "title": "鸿运加身：至高神的自陨计划",
+     "author": "清汤大牢梦",
+     "metric": null
+    },
+    {
+     "title": "浪起1931",
+     "author": "草花书生",
+     "metric": null
+    },
+    {
+     "title": "有个随身空间",
+     "author": "冰鲜",
+     "metric": null
+    }
+   ],
+   "total_books": 377
+  },
+  {
+   "date": "2026-09-22",
+   "top3": [
+    {
+     "title": "鸿运加身：至高神的自陨计划",
+     "author": "清汤大牢梦",
+     "metric": null
+    },
+    {
+     "title": "初源：力凝之环",
+     "author": "丁从容",
+     "metric": null
+    },
+    {
+     "title": "我的适应能力没有上限",
+     "author": "爱摸鱼的叶子",
+     "metric": null
+    }
+   ],
+   "total_books": 434
+  },
+  {
+   "date": "2026-09-23",
+   "top3": [
+    {
+     "title": "初源：力凝之环",
+     "author": "丁从容",
+     "metric": null
+    },
+    {
+     "title": "鸿运加身：至高神的自陨计划",
+     "author": "清汤大牢梦",
+     "metric": null
+    },
+    {
+     "title": "废土今天也想让我加班",
+     "author": "吊打老神仙",
+     "metric": null
+    }
+   ],
+   "total_books": 438
+  },
+  {
+   "date": "2026-09-24",
+   "top3": [
+    {
+     "title": "初源：力凝之环",
+     "author": "丁从容",
+     "metric": null
+    },
+    {
+     "title": "鸿运加身：至高神的自陨计划",
+     "author": "清汤大牢梦",
+     "metric": null
+    },
+    {
+     "title": "诡秘守灯人",
+     "author": "湖畔夕阳",
+     "metric": null
+    }
+   ],
+   "total_books": 438
+  },
+  {
+   "date": "2026-09-25",
+   "top3": [
+    {
+     "title": "初源：力凝之环",
+     "author": "丁从容",
+     "metric": null
+    },
+    {
+     "title": "诡秘守灯人",
+     "author": "湖畔夕阳",
+     "metric": null
+    },
+    {
+     "title": "鸿运加身：至高神的自陨计划",
+     "author": "清汤大牢梦",
+     "metric": null
+    }
+   ],
+   "total_books": 438
+  },
+  {
+   "date": "2026-09-27",
+   "top3": [
+    {
+     "title": "诡秘守灯人",
+     "author": "湖畔夕阳",
+     "metric": null
+    },
+    {
+     "title": "初源：力凝之环",
+     "author": "丁从容",
+     "metric": null
+    },
+    {
+     "title": "憧憬成为子供向反派特工",
+     "author": "夜鹭撒冷",
+     "metric": null
+    }
+   ],
+   "total_books": 444
+  },
+  {
+   "date": "2026-09-28",
+   "top3": [
+    {
+     "title": "洪荒种田：开天第一道光",
+     "author": "滴茶",
+     "metric": null
+    },
+    {
+     "title": "憧憬成为子供向反派特工",
+     "author": "夜鹭撒冷",
+     "metric": null
+    },
+    {
+     "title": "鸿运加身：至高神的自陨计划",
+     "author": "清汤大牢梦",
+     "metric": null
+    }
+   ],
+   "total_books": 368
+  },
+  {
+   "date": "2026-09-29",
+   "top3": [
+    {
+     "title": "洪荒种田：开天第一道光",
+     "author": "滴茶",
+     "metric": null
+    },
+    {
+     "title": "憧憬成为子供向反派特工",
+     "author": "夜鹭撒冷",
+     "metric": null
+    },
+    {
+     "title": "鸿运加身：至高神的自陨计划",
+     "author": "清汤大牢梦",
+     "metric": null
+    }
+   ],
+   "total_books": 420
+  },
+  {
+   "date": "2026-10-01",
+   "top3": [
+    {
+     "title": "洪荒种田：开天第一道光",
+     "author": "滴茶",
+     "metric": null
+    },
+    {
+     "title": "师尊别客气，弟子来助你修行！",
+     "author": "猫猫伸懒腰zz",
+     "metric": null
+    },
+    {
+     "title": "鸿运加身：至高神的自陨计划",
+     "author": "清汤大牢梦",
+     "metric": null
+    }
+   ],
+   "total_books": 259
+  },
+  {
+   "date": "2026-10-02",
+   "top3": [
+    {
+     "title": "洪荒种田：开天第一道光",
+     "author": "滴茶",
+     "metric": null
+    },
+    {
+     "title": "师尊别客气，弟子来助你修行！",
+     "author": "猫猫伸懒腰zz",
+     "metric": null
+    },
+    {
+     "title": "四合院之从何大清截胡秦淮茹开始",
+     "author": "我吃葵花籽",
+     "metric": null
+    }
+   ],
+   "total_books": 441
+  },
+  {
+   "date": "2026-10-03",
+   "top3": [
+    {
+     "title": "洪荒种田：开天第一道光",
+     "author": "滴茶",
+     "metric": null
+    },
+    {
+     "title": "师尊别客气，弟子来助你修行！",
+     "author": "猫猫伸懒腰zz",
+     "metric": null
+    },
+    {
+     "title": "四合院之从何大清截胡秦淮茹开始",
+     "author": "我吃葵花籽",
+     "metric": null
+    }
+   ],
+   "total_books": 445
+  },
+  {
+   "date": "2026-10-04",
+   "top3": [
+    {
+     "title": "洪荒种田：开天第一道光",
+     "author": "滴茶",
+     "metric": null
+    },
+    {
+     "title": "师尊别客气，弟子来助你修行！",
+     "author": "猫猫伸懒腰zz",
+     "metric": null
+    },
+    {
+     "title": "四合院之从何大清截胡秦淮茹开始",
+     "author": "我吃葵花籽",
+     "metric": null
+    }
+   ],
+   "total_books": 325
+  },
+  {
+   "date": "2026-10-05",
+   "top3": [
+    {
+     "title": "掌晋风华",
+     "author": "骑着小红去旅行",
+     "metric": null
+    },
+    {
+     "title": "洪荒种田：开天第一道光",
+     "author": "滴茶",
+     "metric": null
+    },
+    {
+     "title": "半岛：从糊团接生粉开始",
+     "author": "一只ai喵",
+     "metric": null
+    }
+   ],
+   "total_books": 374
+  },
+  {
+   "date": "2026-10-06",
+   "top3": [
+    {
+     "title": "我，勇者，全网公敌",
+     "author": "秋后问斩中",
+     "metric": null
+    },
+    {
+     "title": "洪荒种田：开天第一道光",
+     "author": "滴茶",
+     "metric": null
+    },
+    {
+     "title": "掌晋风华",
+     "author": "骑着小红去旅行",
+     "metric": null
+    }
+   ],
+   "total_books": 429
+  },
+  {
+   "date": "2026-10-08",
+   "top3": [
+    {
+     "title": "我，勇者，全网公敌",
+     "author": "秋后问斩中",
+     "metric": null
+    },
+    {
+     "title": "洪荒种田：开天第一道光",
+     "author": "滴茶",
+     "metric": null
+    },
+    {
+     "title": "掌晋风华",
+     "author": "骑着小红去旅行",
+     "metric": null
+    }
+   ],
+   "total_books": 110
+  },
+  {
+   "date": "2026-10-09",
+   "top3": [
+    {
+     "title": "我，勇者，全网公敌",
+     "author": "秋后问斩中",
+     "metric": null
+    },
+    {
+     "title": "洪荒种田：开天第一道光",
+     "author": "滴茶",
+     "metric": null
+    },
+    {
+     "title": "超绝难度的地下城人气太低了",
+     "author": "亦枫雪",
+     "metric": null
+    }
+   ],
+   "total_books": 446
+  },
+  {
+   "date": "2026-10-10",
+   "top3": [
+    {
+     "title": "洪荒种田：开天第一道光",
+     "author": "滴茶",
+     "metric": null
+    },
+    {
+     "title": "我，勇者，全网公敌",
+     "author": "秋后问斩中",
+     "metric": null
+    },
+    {
+     "title": "战锤：火蜥蜴的锻造之王",
+     "author": "作家sihhZ8",
+     "metric": null
+    }
+   ],
+   "total_books": 449
+  },
+  {
+   "date": "2026-10-11",
+   "top3": [
+    {
+     "title": "洪荒种田：开天第一道光",
+     "author": "滴茶",
+     "metric": null
+    },
+    {
+     "title": "我，勇者，全网公敌",
+     "author": "秋后问斩中",
+     "metric": null
+    },
+    {
+     "title": "战锤：火蜥蜴的锻造之王",
+     "author": "作家sihhZ8",
+     "metric": null
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-10-12",
+   "top3": [
+    {
+     "title": "华山不做路人",
+     "author": "道传万千",
+     "metric": null
+    },
+    {
+     "title": "战锤：火蜥蜴的锻造之王",
+     "author": "作家sihhZ8",
+     "metric": null
+    },
+    {
+     "title": "凡人：我娶南宫婉，你娶陈巧倩",
+     "author": "榴莲拌肥肠",
+     "metric": null
+    }
+   ],
+   "total_books": 382
+  },
+  {
+   "date": "2026-10-13",
+   "top3": [
+    {
+     "title": "战锤：火蜥蜴的锻造之王",
+     "author": "作家sihhZ8",
+     "metric": null
+    },
+    {
+     "title": "幻想未来，AI觉明",
+     "author": "哲懿zy",
+     "metric": null
+    },
+    {
+     "title": "华山不做路人",
+     "author": "道传万千",
+     "metric": null
+    }
+   ],
+   "total_books": 436
+  },
+  {
+   "date": "2026-12-30",
+   "top3": [
+    {
+     "title": "半岛：我真没想招惹女前辈们阿",
+     "author": "冬天今天也没更新",
+     "metric": null
+    },
+    {
+     "title": "玄鉴：大日无影",
+     "author": "唯唯诺诺的梦",
+     "metric": null
+    },
+    {
+     "title": "再见爱人，与你重逢在1993",
+     "author": "天天从小就很可爱",
+     "metric": null
+    }
+   ],
+   "total_books": 444
+  }
+ ]
+}

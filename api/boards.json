@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T16:07:41",
+ "updated_at": "2026-12-30T16:24:45",
  "boards": [
   {
    "slug": "yuepiao",
@@ -78,7 +78,7 @@
    "group": "traffic",
    "group_label": "流量热度盘",
    "metric": "书友",
-   "date": "2026-10-13",
+   "date": "2026-12-30",
    "url": "api/newfans/latest/all.json"
   },
   {
@@ -88,7 +88,7 @@
    "group": "traffic",
    "group_label": "流量热度盘",
    "metric": "推荐票",
-   "date": "2026-10-13",
+   "date": "2026-12-30",
    "url": "api/recom/latest/all.json"
   },
   {
@@ -98,7 +98,7 @@
    "group": "traffic",
    "group_label": "流量热度盘",
    "metric": "留存",
-   "date": "2026-10-13",
+   "date": "2026-12-30",
    "url": "api/retention/latest/all.json"
   },
   {
@@ -118,7 +118,7 @@
    "group": "newbook",
    "group_label": "新书孵化盘",
    "metric": "推荐票",
-   "date": "2026-10-13",
+   "date": "2026-12-30",
    "url": "api/pubnewbook/latest/all.json"
   },
   {
