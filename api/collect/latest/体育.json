@@ -1,5 +1,5 @@
 {
- "date": "2026-10-13",
+ "date": "2026-12-30",
  "board": {
   "slug": "collect",
   "name": "收藏榜",
@@ -24,8 +24,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1033522670/150",
    "bookUrl": "https://www.qidian.com/book/1033522670/",
    "metricLabel": "收藏",
-   "metric": 540470,
-   "metricText": "540470"
+   "metric": 540299,
+   "metricText": "540299"
   },
   {
    "rank": 2,
@@ -41,8 +41,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1019401181/150",
    "bookUrl": "https://www.qidian.com/book/1019401181/",
    "metricLabel": "收藏",
-   "metric": 413551,
-   "metricText": "413551"
+   "metric": 413246,
+   "metricText": "413246"
   },
   {
    "rank": 3,
@@ -58,8 +58,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1028382562/150",
    "bookUrl": "https://www.qidian.com/book/1028382562/",
    "metricLabel": "收藏",
-   "metric": 345570,
-   "metricText": "345570"
+   "metric": 345534,
+   "metricText": "345534"
   },
   {
    "rank": 4,
@@ -75,8 +75,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1040308337/150",
    "bookUrl": "https://www.qidian.com/book/1040308337/",
    "metricLabel": "收藏",
-   "metric": 305606,
-   "metricText": "305606"
+   "metric": 313482,
+   "metricText": "313482"
   },
   {
    "rank": 5,
@@ -92,8 +92,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/134033/150",
    "bookUrl": "https://www.qidian.com/book/134033/",
    "metricLabel": "收藏",
-   "metric": 298855,
-   "metricText": "298855"
+   "metric": 299092,
+   "metricText": "299092"
   },
   {
    "rank": 6,
@@ -109,8 +109,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1029107689/150",
    "bookUrl": "https://www.qidian.com/book/1029107689/",
    "metricLabel": "收藏",
-   "metric": 289599,
-   "metricText": "289599"
+   "metric": 290101,
+   "metricText": "290101"
   },
   {
    "rank": 7,
@@ -126,8 +126,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1037170076/150",
    "bookUrl": "https://www.qidian.com/book/1037170076/",
    "metricLabel": "收藏",
-   "metric": 286987,
-   "metricText": "286987"
+   "metric": 289483,
+   "metricText": "289483"
   },
   {
    "rank": 8,
@@ -143,8 +143,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/23844/150",
    "bookUrl": "https://www.qidian.com/book/23844/",
    "metricLabel": "收藏",
-   "metric": 263464,
-   "metricText": "263464"
+   "metric": 263536,
+   "metricText": "263536"
   },
   {
    "rank": 9,
@@ -160,8 +160,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1034504180/150",
    "bookUrl": "https://www.qidian.com/book/1034504180/",
    "metricLabel": "收藏",
-   "metric": 259647,
-   "metricText": "259647"
+   "metric": 259447,
+   "metricText": "259447"
   },
   {
    "rank": 10,
@@ -177,8 +177,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1017653178/150",
    "bookUrl": "https://www.qidian.com/book/1017653178/",
    "metricLabel": "收藏",
-   "metric": 235916,
-   "metricText": "235916"
+   "metric": 236317,
+   "metricText": "236317"
   },
   {
    "rank": 11,
@@ -194,8 +194,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1032744419/150",
    "bookUrl": "https://www.qidian.com/book/1032744419/",
    "metricLabel": "收藏",
-   "metric": 232102,
-   "metricText": "232102"
+   "metric": 231924,
+   "metricText": "231924"
   },
   {
    "rank": 12,
@@ -211,8 +211,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1042436604/150",
    "bookUrl": "https://www.qidian.com/book/1042436604/",
    "metricLabel": "收藏",
-   "metric": 227282,
-   "metricText": "227282"
+   "metric": 228296,
+   "metricText": "228296"
   },
   {
    "rank": 13,
@@ -228,8 +228,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1018126660/150",
    "bookUrl": "https://www.qidian.com/book/1018126660/",
    "metricLabel": "收藏",
-   "metric": 211922,
-   "metricText": "211922"
+   "metric": 212393,
+   "metricText": "212393"
   },
   {
    "rank": 14,
@@ -245,8 +245,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/3623405/150",
    "bookUrl": "https://www.qidian.com/book/3623405/",
    "metricLabel": "收藏",
-   "metric": 161647,
-   "metricText": "161647"
+   "metric": 161794,
+   "metricText": "161794"
   },
   {
    "rank": 15,
@@ -262,8 +262,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1021652200/150",
    "bookUrl": "https://www.qidian.com/book/1021652200/",
    "metricLabel": "收藏",
-   "metric": 146952,
-   "metricText": "146952"
+   "metric": 146940,
+   "metricText": "146940"
   },
   {
    "rank": 16,
@@ -279,8 +279,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1013311315/150",
    "bookUrl": "https://www.qidian.com/book/1013311315/",
    "metricLabel": "收藏",
-   "metric": 139906,
-   "metricText": "139906"
+   "metric": 140001,
+   "metricText": "140001"
   },
   {
    "rank": 17,
@@ -296,8 +296,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1026557080/150",
    "bookUrl": "https://www.qidian.com/book/1026557080/",
    "metricLabel": "收藏",
-   "metric": 136386,
-   "metricText": "136386"
+   "metric": 136515,
+   "metricText": "136515"
   },
   {
    "rank": 18,
@@ -313,8 +313,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/2082111/150",
    "bookUrl": "https://www.qidian.com/book/2082111/",
    "metricLabel": "收藏",
-   "metric": 135100,
-   "metricText": "135100"
+   "metric": 135164,
+   "metricText": "135164"
   },
   {
    "rank": 19,
@@ -330,8 +330,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1032695440/150",
    "bookUrl": "https://www.qidian.com/book/1032695440/",
    "metricLabel": "收藏",
-   "metric": 133213,
-   "metricText": "133213"
+   "metric": 133116,
+   "metricText": "133116"
   },
   {
    "rank": 20,
@@ -347,8 +347,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1035188151/150",
    "bookUrl": "https://www.qidian.com/book/1035188151/",
    "metricLabel": "收藏",
-   "metric": 132122,
-   "metricText": "132122"
+   "metric": 132040,
+   "metricText": "132040"
   },
   {
    "rank": 1,
@@ -364,8 +364,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1021822278/150",
    "bookUrl": "https://www.qidian.com/book/1021822278/",
    "metricLabel": "收藏",
-   "metric": 130088,
-   "metricText": "130088"
+   "metric": 130667,
+   "metricText": "130667"
   },
   {
    "rank": 2,
@@ -381,8 +381,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1035843946/150",
    "bookUrl": "https://www.qidian.com/book/1035843946/",
    "metricLabel": "收藏",
-   "metric": 129657,
-   "metricText": "129657"
+   "metric": 129932,
+   "metricText": "129932"
   },
   {
    "rank": 3,
@@ -392,14 +392,14 @@
    "category": "体育",
    "subCategory": "足球运动",
    "status": "完本",
-   "intro": "新书《从断腿后获得内马尔盘带开始》已发布，还请大佬们多多支持！某人一开始是平平无奇的防守型后腰。后来他凑巧学了点组织，又...",
+   "intro": "新书《从巅峰范志毅模板开始》已发布，还请大佬们多多支持！某人一开始是平平无奇的防守型后腰。后来他凑巧学了点组织，又学了点...",
    "latestChapter": "新书已发，《从断腿后获得内马尔盘带开始》",
    "updateTime": "2026-03-16 07:04",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1036978233/150",
    "bookUrl": "https://www.qidian.com/book/1036978233/",
    "metricLabel": "收藏",
-   "metric": 125551,
-   "metricText": "125551"
+   "metric": 125579,
+   "metricText": "125579"
   },
   {
    "rank": 4,
@@ -415,8 +415,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1015227060/150",
    "bookUrl": "https://www.qidian.com/book/1015227060/",
    "metricLabel": "收藏",
-   "metric": 116628,
-   "metricText": "116628"
+   "metric": 116763,
+   "metricText": "116763"
   },
   {
    "rank": 5,
@@ -432,8 +432,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1024861112/150",
    "bookUrl": "https://www.qidian.com/book/1024861112/",
    "metricLabel": "收藏",
-   "metric": 116381,
-   "metricText": "116381"
+   "metric": 116398,
+   "metricText": "116398"
   },
   {
    "rank": 6,
@@ -449,8 +449,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1035134956/150",
    "bookUrl": "https://www.qidian.com/book/1035134956/",
    "metricLabel": "收藏",
-   "metric": 115827,
-   "metricText": "115827"
+   "metric": 116150,
+   "metricText": "116150"
   },
   {
    "rank": 7,
@@ -466,8 +466,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1010371270/150",
    "bookUrl": "https://www.qidian.com/book/1010371270/",
    "metricLabel": "收藏",
-   "metric": 112705,
-   "metricText": "112705"
+   "metric": 112874,
+   "metricText": "112874"
   },
   {
    "rank": 8,
@@ -483,8 +483,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1045817392/150",
    "bookUrl": "https://www.qidian.com/book/1045817392/",
    "metricLabel": "收藏",
-   "metric": 108989,
-   "metricText": "108989"
+   "metric": 106083,
+   "metricText": "106083"
   },
   {
    "rank": 9,
@@ -495,154 +495,166 @@
    "subCategory": "篮球运动",
    "status": "连载",
    "intro": "一个篮球运动员波澜壮阔的一生。",
-   "latestChapter": "第三十章 巨人",
-   "updateTime": "2026-10-12 23:47",
+   "latestChapter": "第七十三章 条件",
+   "updateTime": "2026-12-28 23:03",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1038802432/150",
    "bookUrl": "https://www.qidian.com/book/1038802432/",
    "metricLabel": "收藏",
-   "metric": 101712,
-   "metricText": "101712"
+   "metric": 102264,
+   "metricText": "102264"
   },
   {
    "rank": 10,
-   "bid": "1012223036",
-   "title": "篮坛第一外挂",
-   "author": "静悄悄地写",
+   "bid": "1046167790",
+   "title": "喧嚣未及之处",
+   "author": "沉默的爱",
    "category": "体育",
    "subCategory": "篮球运动",
-   "status": "完本",
-   "intro": "林易先是用Crossover在三分线弧顶晃开了防守人的重心，紧接着用山姆高德过掉了补防的阿里扎，哇靠！不看人传球，队友空...",
-   "latestChapter": "新书《山巅》已发布！",
-   "updateTime": "2024-12-09 16:11",
-   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1012223036/150",
-   "bookUrl": "https://www.qidian.com/book/1012223036/",
+   "status": "连载",
+   "intro": "徐凌意外回到2006年，成为了德州理工大学的一名新生。他天赋异禀，却鲜为人知。那时，传奇教练鲍勃·奈特的光环笼罩着整个球...",
+   "latestChapter": "第七百六十八章 费城永远阳光明媚",
+   "updateTime": "2026-12-29 15:41",
+   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1046167790/150",
+   "bookUrl": "https://www.qidian.com/book/1046167790/",
    "metricLabel": "收藏",
-   "metric": 100030,
-   "metricText": "100030"
+   "metric": 101466,
+   "metricText": "101466"
   }
  ],
  "trend": {
-  "new_books": [],
-  "new_count": 0,
-  "dropped_books": [],
-  "dropped_count": 0,
+  "new_books": [
+   {
+    "rank": 30,
+    "title": "喧嚣未及之处",
+    "author": "沉默的爱",
+    "subCategory": "篮球运动"
+   }
+  ],
+  "new_count": 1,
+  "dropped_books": [
+   {
+    "title": "篮坛第一外挂",
+    "subCategory": "篮球运动"
+   }
+  ],
+  "dropped_count": 1,
   "top_movers": [
-   {
-    "rank": 1,
-    "title": "悍腰",
-    "author": "金印",
-    "rankChange": 0,
-    "metric": 540470,
-    "metricGrowth": -1,
-    "metricLabel": "收藏",
-    "momentum": -0.0
-   },
-   {
-    "rank": 2,
-    "title": "篮球从呼吸法开始",
-    "author": "爱打球的毛毛",
-    "rankChange": 0,
-    "metric": 413551,
-    "metricGrowth": -1,
-    "metricLabel": "收藏",
-    "momentum": -0.0
-   },
-   {
-    "rank": 3,
-    "title": "NBA：开局一张三分体验卡",
-    "author": "一江秋月",
-    "rankChange": 0,
-    "metric": 345570,
-    "metricGrowth": -1,
-    "metricLabel": "收藏",
-    "momentum": -0.0
-   },
    {
     "rank": 4,
     "title": "足球：我的AI系统提供满级预判",
     "author": "松园314",
     "rankChange": 0,
-    "metric": 305606,
-    "metricGrowth": 41,
+    "metric": 313482,
+    "metricGrowth": 7876,
     "metricLabel": "收藏",
-    "momentum": 0.0
-   },
-   {
-    "rank": 5,
-    "title": "冠军教父",
-    "author": "林海听涛",
-    "rankChange": 0,
-    "metric": 298855,
-    "metricGrowth": -5,
-    "metricLabel": "收藏",
-    "momentum": -0.0
-   },
-   {
-    "rank": 6,
-    "title": "加一个，我不太会打",
-    "author": "葛洛夫街兄弟",
-    "rankChange": 0,
-    "metric": 289599,
-    "metricGrowth": 10,
-    "metricLabel": "收藏",
-    "momentum": 0.0
+    "momentum": 1.8
    },
    {
     "rank": 7,
     "title": "被巴萨甩卖国米后的那些事儿",
     "author": "臊子拌面",
     "rankChange": 0,
-    "metric": 286987,
-    "metricGrowth": 92,
+    "metric": 289483,
+    "metricGrowth": 2496,
     "metricLabel": "收藏",
-    "momentum": 0.0
+    "momentum": 0.7
    },
    {
-    "rank": 8,
-    "title": "我们是冠军",
+    "rank": 12,
+    "title": "足球：才16岁，让我退役复出？",
+    "author": "懒惰的咕噜大王",
+    "rankChange": 0,
+    "metric": 228296,
+    "metricGrowth": 1014,
+    "metricLabel": "收藏",
+    "momentum": 0.3
+   },
+   {
+    "rank": 13,
+    "title": "我真的只是想打铁",
+    "author": "静悄悄地写",
+    "rankChange": 0,
+    "metric": 212393,
+    "metricGrowth": 471,
+    "metricLabel": "收藏",
+    "momentum": 0.2
+   },
+   {
+    "rank": 5,
+    "title": "冠军教父",
     "author": "林海听涛",
     "rankChange": 0,
-    "metric": 263464,
-    "metricGrowth": 1,
+    "metric": 299092,
+    "metricGrowth": 237,
     "metricLabel": "收藏",
-    "momentum": 0.0
+    "momentum": 0.1
+   },
+   {
+    "rank": 6,
+    "title": "加一个，我不太会打",
+    "author": "葛洛夫街兄弟",
+    "rankChange": 0,
+    "metric": 290101,
+    "metricGrowth": 502,
+    "metricLabel": "收藏",
+    "momentum": 0.1
+   },
+   {
+    "rank": 10,
+    "title": "禁区之狐",
+    "author": "林海听涛",
+    "rankChange": 0,
+    "metric": 236317,
+    "metricGrowth": 401,
+    "metricLabel": "收藏",
+    "momentum": 0.1
+   },
+   {
+    "rank": 14,
+    "title": "冠军之心",
+    "author": "林海听涛",
+    "rankChange": 0,
+    "metric": 161794,
+    "metricGrowth": 147,
+    "metricLabel": "收藏",
+    "momentum": 0.1
    }
   ],
   "metric_growth": [
    {
-    "title": "被巴萨甩卖国米后的那些事儿",
-    "growth": 92
-   },
-   {
     "title": "足球：我的AI系统提供满级预判",
-    "growth": 41
+    "growth": 7876
    },
    {
-    "title": "网王之从呼吸法开始",
-    "growth": 32
+    "title": "被巴萨甩卖国米后的那些事儿",
+    "growth": 2496
    },
    {
-    "title": "禁区之狐",
-    "growth": 15
-   },
-   {
-    "title": "篮球之黄金时代",
-    "growth": 11
-   },
-   {
-    "title": "加一个，我不太会打",
-    "growth": 10
+    "title": "足球：才16岁，让我退役复出？",
+    "growth": 1014
    },
    {
     "title": "我真的是个内线",
-    "growth": 6
+    "growth": 579
    },
    {
-    "title": "打篮球太厉害了怎么办",
-    "growth": 6
+    "title": "篮球之黄金时代",
+    "growth": 552
+   },
+   {
+    "title": "加一个，我不太会打",
+    "growth": 502
+   },
+   {
+    "title": "我真的只是想打铁",
+    "growth": 471
+   },
+   {
+    "title": "禁区之狐",
+    "growth": 401
    }
   ],
   "first_day": false,
-  "summary": "【收藏榜·体育】《被巴萨甩卖国米后的那些事儿》指标 +92。"
+  "summary": "【收藏榜·体育】1 本新上榜；1 本掉榜；《足球：我的AI系统提供满级预判》动能 1.8 分领跑；《足球：我的AI系统提供满级预判》指标 +7876。"
  }
 }

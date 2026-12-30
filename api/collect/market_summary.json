@@ -1,101 +1,101 @@
 {
- "date": "2026-10-13",
+ "date": "2026-12-30",
  "category_heat": [
   {
    "name": "全部",
    "count": 30,
-   "metric_total": 236167357,
-   "heat": 236167357
+   "metric_total": 222293210,
+   "heat": 222293210
   },
   {
    "name": "玄幻",
    "count": 30,
-   "metric_total": 115498881,
-   "heat": 115498881
+   "metric_total": 117483209,
+   "heat": 117483209
   },
   {
    "name": "仙侠",
    "count": 30,
-   "metric_total": 99366951,
-   "heat": 99366951
+   "metric_total": 101503150,
+   "heat": 101503150
   },
   {
    "name": "都市",
    "count": 30,
-   "metric_total": 85448819,
-   "heat": 85448819
+   "metric_total": 74928909,
+   "heat": 74928909
   },
   {
    "name": "科幻",
    "count": 30,
-   "metric_total": 62863720,
-   "heat": 62863720
+   "metric_total": 63491298,
+   "heat": 63491298
   },
   {
    "name": "历史",
    "count": 30,
-   "metric_total": 50322265,
-   "heat": 50322265
-  },
-  {
-   "name": "轻小说",
-   "count": 30,
-   "metric_total": 31053737,
-   "heat": 31053737
+   "metric_total": 51917682,
+   "heat": 51917682
   },
   {
    "name": "悬疑灵异",
    "count": 30,
-   "metric_total": 28162931,
-   "heat": 28162931
+   "metric_total": 41948600,
+   "heat": 41948600
   },
   {
-   "name": "奇幻",
+   "name": "轻小说",
    "count": 30,
-   "metric_total": 27265873,
-   "heat": 27265873
+   "metric_total": 31336064,
+   "heat": 31336064
   },
   {
    "name": "游戏",
    "count": 30,
-   "metric_total": 26325708,
-   "heat": 26325708
+   "metric_total": 27845164,
+   "heat": 27845164
+  },
+  {
+   "name": "奇幻",
+   "count": 30,
+   "metric_total": 27552722,
+   "heat": 27552722
   },
   {
    "name": "诸天无限",
    "count": 30,
-   "metric_total": 14123398,
-   "heat": 14123398
+   "metric_total": 14206172,
+   "heat": 14206172
   },
   {
    "name": "武侠",
    "count": 30,
-   "metric_total": 12562129,
-   "heat": 12562129
+   "metric_total": 12870907,
+   "heat": 12870907
   },
   {
    "name": "军事",
    "count": 30,
-   "metric_total": 7848652,
-   "heat": 7848652
+   "metric_total": 7854805,
+   "heat": 7854805
   },
   {
    "name": "体育",
    "count": 30,
-   "metric_total": 6053865,
-   "heat": 6053865
+   "metric_total": 6066896,
+   "heat": 6066896
   },
   {
    "name": "现实",
    "count": 30,
-   "metric_total": 4852295,
-   "heat": 4852295
+   "metric_total": 4860702,
+   "heat": 4860702
   }
  ],
  "keyword_heat": [
   {
    "keyword": "穿越",
-   "count": 51
+   "count": 52
   },
   {
    "keyword": "系统",
@@ -107,11 +107,11 @@
   },
   {
    "keyword": "重生",
-   "count": 12
+   "count": 11
   },
   {
    "keyword": "历史",
-   "count": 9
+   "count": 10
   },
   {
    "keyword": "诡异",
@@ -119,7 +119,7 @@
   },
   {
    "keyword": "诸天",
-   "count": 9
+   "count": 8
   },
   {
    "keyword": "无敌",
@@ -134,18 +134,18 @@
    "count": 5
   },
   {
-   "keyword": "万界",
+   "keyword": "大明",
    "count": 5
   },
   {
-   "keyword": "大明",
-   "count": 5
+   "keyword": "热血",
+   "count": 4
   }
  ],
  "author_power": [
   {
    "author": "我吃西红柿",
-   "books": 8,
+   "books": 9,
    "top10": 5,
    "bestRank": 1,
    "titles": [
@@ -158,7 +158,7 @@
    "author": "辰东",
    "books": 7,
    "top10": 7,
-   "bestRank": 6,
+   "bestRank": 7,
    "titles": [
     "圣墟",
     "遮天",
@@ -190,7 +190,7 @@
   {
    "author": "远瞳",
    "books": 5,
-   "top10": 2,
+   "top10": 3,
    "bestRank": 8,
    "titles": [
     "深海余烬",
@@ -202,7 +202,7 @@
    "author": "纯洁滴小龙",
    "books": 4,
    "top10": 4,
-   "bestRank": 5,
+   "bestRank": 4,
    "titles": [
     "捞尸人",
     "明克街13号",
@@ -232,6 +232,17 @@
    ]
   },
   {
+   "author": "孑与2",
+   "books": 4,
+   "top10": 2,
+   "bestRank": 1,
+   "titles": [
+    "汉乡",
+    "唐人的餐桌",
+    "明天下"
+   ]
+  },
+  {
    "author": "晨星LL",
    "books": 4,
    "top10": 2,
@@ -243,36 +254,25 @@
    ]
   },
   {
-   "author": "孑与2",
+   "author": "会说话的肘子",
    "books": 4,
    "top10": 2,
-   "bestRank": 2,
+   "bestRank": 8,
    "titles": [
-    "汉乡",
-    "唐人的餐桌",
-    "明天下"
+    "夜的命名术",
+    "青山",
+    "第一序列"
    ]
   },
   {
    "author": "zhttty",
    "books": 4,
    "top10": 1,
-   "bestRank": 6,
+   "bestRank": 5,
    "titles": [
     "洪荒历",
     "侠行天下",
     "无限恐怖"
-   ]
-  },
-  {
-   "author": "会说话的肘子",
-   "books": 4,
-   "top10": 1,
-   "bestRank": 9,
-   "titles": [
-    "夜的命名术",
-    "青山",
-    "第一序列"
    ]
   },
   {
@@ -290,7 +290,7 @@
    "author": "我会修空调",
    "books": 3,
    "top10": 3,
-   "bestRank": 3,
+   "bestRank": 4,
    "titles": [
     "我的治愈系游戏",
     "我有一座冒险屋",
@@ -301,7 +301,7 @@
    "author": "封七月",
    "books": 3,
    "top10": 3,
-   "bestRank": 6,
+   "bestRank": 7,
    "titles": [
     "拜见教主大人",
     "最强boss系统",
@@ -1461,6 +1461,27 @@
      "title": "斗破苍穹",
      "author": "天蚕土豆",
      "metric": 12636973
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-12-30",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": null
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14573868
+    },
+    {
+     "title": "绍宋",
+     "author": "榴弹怕水",
+     "metric": 13862480
     }
    ],
    "total_books": 450

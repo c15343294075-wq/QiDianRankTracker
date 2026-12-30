@@ -1,5 +1,5 @@
 {
- "date": "2026-10-13",
+ "date": "2026-12-30",
  "board": {
   "slug": "collect",
   "name": "收藏榜",
@@ -12,6 +12,23 @@
  "books": [
   {
    "rank": 1,
+   "bid": "1041637443",
+   "title": "捞尸人",
+   "author": "纯洁滴小龙",
+   "category": "悬疑灵异",
+   "subCategory": "灵异民俗",
+   "status": "完本",
+   "intro": "人知鬼恐怖，鬼晓人心毒。这是一本传统灵异小说。",
+   "latestChapter": "完本感言",
+   "updateTime": "2026-08-31 01:46",
+   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1041637443/150",
+   "bookUrl": "https://www.qidian.com/book/1041637443/",
+   "metricLabel": "收藏",
+   "metric": 13526094,
+   "metricText": "13526094"
+  },
+  {
+   "rank": 2,
    "bid": "1012584111",
    "title": "神秘复苏",
    "author": "佛前献花",
@@ -19,16 +36,16 @@
    "subCategory": "惊悚微恐",
    "status": "完本",
    "intro": "“我叫杨间，当你看到这句话的时候我已经死了......”一张诡异的羊皮卷，一只窥视黑暗的眼睛，这是一个活下来的人经历的故...",
-   "latestChapter": "实体书二册开售",
-   "updateTime": "2026-04-17 18:38",
+   "latestChapter": "（限时）半价活动~~~！",
+   "updateTime": "2026-10-23 18:41",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1012584111/150",
    "bookUrl": "https://www.qidian.com/book/1012584111/",
    "metricLabel": "收藏",
-   "metric": 4406967,
-   "metricText": "4406967"
+   "metric": 4760733,
+   "metricText": "4760733"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "bid": "1026722127",
    "title": "镇妖博物馆",
    "author": "阎ZK",
@@ -36,16 +53,16 @@
    "subCategory": "诡异神秘",
    "status": "完本",
    "intro": "世之反常为妖物之性灵为精魂之不散为诡物之异常为怪司隶校尉，旧称卧虎，汉武帝所设，治巫蛊之事，捕奸滑之徒。全球范围内的灵气...",
-   "latestChapter": "新书《真君驾到》已发，欢迎大家来看看~",
-   "updateTime": "2025-06-03 10:14",
+   "latestChapter": "镇妖的真人短剧上线啦~",
+   "updateTime": "2026-10-28 22:50",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1026722127/150",
    "bookUrl": "https://www.qidian.com/book/1026722127/",
    "metricLabel": "收藏",
-   "metric": 3903874,
-   "metricText": "3903874"
+   "metric": 3906002,
+   "metricText": "3906002"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "bid": "1025901449",
    "title": "我的治愈系游戏",
    "author": "我会修空调",
@@ -58,28 +75,28 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1025901449/150",
    "bookUrl": "https://www.qidian.com/book/1025901449/",
    "metricLabel": "收藏",
-   "metric": 3555135,
-   "metricText": "3555135"
+   "metric": 3564316,
+   "metricText": "3564316"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "bid": "1012284323",
    "title": "我有一座冒险屋",
    "author": "我会修空调",
    "category": "悬疑灵异",
    "subCategory": "侦探推理",
    "status": "完本",
-   "intro": "【本作品简体实体书由次元书馆出版】陈歌继承了失踪父母留下的冒险屋，无奈生意萧条，直到整理冒险屋时意外发现的手机改变了这一...",
+   "intro": "【本作品简体实体书的再版由磨铁出版社即将出版】陈歌继承了失踪父母留下的冒险屋，无奈生意萧条，直到整理冒险屋时意外发现的手...",
    "latestChapter": "番外 你的声音",
    "updateTime": "2020-11-22 21:03",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1012284323/150",
    "bookUrl": "https://www.qidian.com/book/1012284323/",
    "metricLabel": "收藏",
-   "metric": 2154483,
-   "metricText": "2154483"
+   "metric": 2212875,
+   "metricText": "2212875"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "bid": "68223",
    "title": "盗墓笔记",
    "author": "南派三叔",
@@ -92,11 +109,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/68223/150",
    "bookUrl": "https://www.qidian.com/book/68223/",
    "metricLabel": "收藏",
-   "metric": 2008887,
-   "metricText": "2008887"
+   "metric": 2030399,
+   "metricText": "2030399"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "bid": "1016560323",
    "title": "魔临",
    "author": "纯洁滴小龙",
@@ -109,11 +126,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1016560323/150",
    "bookUrl": "https://www.qidian.com/book/1016560323/",
    "metricLabel": "收藏",
-   "metric": 1129688,
-   "metricText": "1129688"
+   "metric": 1130518,
+   "metricText": "1130518"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "bid": "1011335417",
    "title": "深夜书屋",
    "author": "纯洁滴小龙",
@@ -126,11 +143,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1011335417/150",
    "bookUrl": "https://www.qidian.com/book/1011335417/",
    "metricLabel": "收藏",
-   "metric": 1005402,
-   "metricText": "1005402"
+   "metric": 1009793,
+   "metricText": "1009793"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "bid": "53269",
    "title": "鬼吹灯（盗墓者的经历）",
    "author": "本物天下霸唱",
@@ -143,11 +160,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/53269/150",
    "bookUrl": "https://www.qidian.com/book/53269/",
    "metricLabel": "收藏",
-   "metric": 883710,
-   "metricText": "883710"
+   "metric": 895674,
+   "metricText": "895674"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "bid": "1036804203",
    "title": "怪谈游戏设计师",
    "author": "我会修空调",
@@ -160,11 +177,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1036804203/150",
    "bookUrl": "https://www.qidian.com/book/1036804203/",
    "metricLabel": "收藏",
-   "metric": 718794,
-   "metricText": "718794"
+   "metric": 720145,
+   "metricText": "720145"
   },
   {
-   "rank": 10,
+   "rank": 11,
    "bid": "1022827608",
    "title": "诡异流修仙游戏",
    "author": "我也很绝望",
@@ -172,16 +189,16 @@
    "subCategory": "规则怪谈",
    "status": "完本",
    "intro": "新书《无敌从我看见BOSS血条开始》堂堂连载，欢迎试读！……一款独特的修仙游戏开服，玩家纷纷涌入游戏。方月就是其中之一。...",
-   "latestChapter": "开新书了《无敌从我看见BOSS血条开始》堂堂连载，欢迎试读！",
-   "updateTime": "2023-02-02 16:06",
+   "latestChapter": "家人们，开新书了《老实玩游戏很无聊吧？》堂堂连载，求追读求收藏！",
+   "updateTime": "2026-12-01 00:01",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1022827608/150",
    "bookUrl": "https://www.qidian.com/book/1022827608/",
    "metricLabel": "收藏",
-   "metric": 590040,
-   "metricText": "590040"
+   "metric": 589962,
+   "metricText": "589962"
   },
   {
-   "rank": 11,
+   "rank": 12,
    "bid": "1015397821",
    "title": "我的细胞监狱",
    "author": "穿黄衣的阿肥",
@@ -194,11 +211,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1015397821/150",
    "bookUrl": "https://www.qidian.com/book/1015397821/",
    "metricLabel": "收藏",
-   "metric": 538229,
-   "metricText": "538229"
+   "metric": 545444,
+   "metricText": "545444"
   },
   {
-   "rank": 12,
+   "rank": 13,
    "bid": "1024194308",
    "title": "玩家请上车",
    "author": "海晏山",
@@ -206,16 +223,16 @@
    "subCategory": "规则怪谈",
    "status": "连载",
    "intro": "“欢迎玩家登上维度裂缝游戏专用列车，本次列车将由E级始发站开往D级站点，请玩家保证生命安全有序上车，并遵守乘车规则。”“...",
-   "latestChapter": "第3310章 多么好的运气",
-   "updateTime": "2026-10-12 23:52",
+   "latestChapter": "第3397章 游戏物品“众生之面”",
+   "updateTime": "2026-12-29 23:52",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1024194308/150",
    "bookUrl": "https://www.qidian.com/book/1024194308/",
    "metricLabel": "收藏",
-   "metric": 513796,
-   "metricText": "513796"
+   "metric": 527774,
+   "metricText": "527774"
   },
   {
-   "rank": 13,
+   "rank": 14,
    "bid": "1036400049",
    "title": "寻找无间地狱",
    "author": "林八八八",
@@ -228,11 +245,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1036400049/150",
    "bookUrl": "https://www.qidian.com/book/1036400049/",
    "metricLabel": "收藏",
-   "metric": 479402,
-   "metricText": "479402"
+   "metric": 480979,
+   "metricText": "480979"
   },
   {
-   "rank": 14,
+   "rank": 15,
    "bid": "1033015945",
    "title": "我在九叔世界做大佬",
    "author": "隐语不言",
@@ -240,16 +257,33 @@
    "subCategory": "惊悚微恐",
    "status": "连载",
    "intro": "江湖上少了一个喜欢碎颅的魔王。我对此居功甚伟。因为我被九叔逮住了。",
-   "latestChapter": "第9章：为三界有情众生争公道！",
-   "updateTime": "2026-10-12 06:00",
+   "latestChapter": "第12章 再见……（大章）",
+   "updateTime": "2026-10-16 20:52",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1033015945/150",
    "bookUrl": "https://www.qidian.com/book/1033015945/",
    "metricLabel": "收藏",
-   "metric": 475043,
-   "metricText": "475043"
+   "metric": 474149,
+   "metricText": "474149"
   },
   {
-   "rank": 15,
+   "rank": 16,
+   "bid": "1038356866",
+   "title": "噩梦使徒",
+   "author": "温柔劝睡师",
+   "category": "悬疑灵异",
+   "subCategory": "规则怪谈",
+   "status": "连载",
+   "intro": "“我市医院发生一起恶性事件，一名患者劫持医护人员，正在与警方对峙......”杨逍关闭电视机，下一秒，一通电话打了过来，...",
+   "latestChapter": "第1341章 ：结盟",
+   "updateTime": "2026-12-30 00:53",
+   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1038356866/150",
+   "bookUrl": "https://www.qidian.com/book/1038356866/",
+   "metricLabel": "收藏",
+   "metric": 468391,
+   "metricText": "468391"
+  },
+  {
+   "rank": 17,
    "bid": "1004986152",
    "title": "熟睡之后",
    "author": "吾即正道",
@@ -257,16 +291,16 @@
    "subCategory": "规则怪谈",
    "status": "连载",
    "intro": "游魂彷徨，蠕虫四散。不可见之物身边环绕，耳畔窃窃私语从何而来。可憎之物在深渊中等待。死寂无风，吹不动衣角发梢。牧苏注视着...",
-   "latestChapter": "11.牧苏当归海",
-   "updateTime": "2026-10-13 00:00",
+   "latestChapter": "61.复制郑吒大战祖国人，那一眼的风情！",
+   "updateTime": "2026-12-24 00:00",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1004986152/150",
    "bookUrl": "https://www.qidian.com/book/1004986152/",
    "metricLabel": "收藏",
-   "metric": 452993,
-   "metricText": "452993"
+   "metric": 457043,
+   "metricText": "457043"
   },
   {
-   "rank": 16,
+   "rank": 18,
    "bid": "1024222253",
    "title": "不死的我只好假扮血族",
    "author": "屠鸽者",
@@ -279,28 +313,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1024222253/150",
    "bookUrl": "https://www.qidian.com/book/1024222253/",
    "metricLabel": "收藏",
-   "metric": 440446,
-   "metricText": "440446"
+   "metric": 442595,
+   "metricText": "442595"
   },
   {
-   "rank": 17,
-   "bid": "1038356866",
-   "title": "噩梦使徒",
-   "author": "温柔劝睡师",
-   "category": "悬疑灵异",
-   "subCategory": "规则怪谈",
-   "status": "连载",
-   "intro": "“我市医院发生一起恶性事件，一名患者劫持医护人员，正在与警方对峙......”杨逍关闭电视机，下一秒，一通电话打了过来，...",
-   "latestChapter": "第1262章 ：幸存者",
-   "updateTime": "2026-10-12 00:02",
-   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1038356866/150",
-   "bookUrl": "https://www.qidian.com/book/1038356866/",
-   "metricLabel": "收藏",
-   "metric": 437323,
-   "metricText": "437323"
-  },
-  {
-   "rank": 18,
+   "rank": 19,
    "bid": "1025543103",
    "title": "噩梦惊袭",
    "author": "温柔劝睡师",
@@ -313,11 +330,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1025543103/150",
    "bookUrl": "https://www.qidian.com/book/1025543103/",
    "metricLabel": "收藏",
-   "metric": 424134,
-   "metricText": "424134"
+   "metric": 431950,
+   "metricText": "431950"
   },
   {
-   "rank": 19,
+   "rank": 20,
    "bid": "123900",
    "title": "鬼吹灯II",
    "author": "本物天下霸唱",
@@ -330,11 +347,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/123900/150",
    "bookUrl": "https://www.qidian.com/book/123900/",
    "metricLabel": "收藏",
-   "metric": 382484,
-   "metricText": "382484"
+   "metric": 383760,
+   "metricText": "383760"
   },
   {
-   "rank": 20,
+   "rank": 1,
    "bid": "1034609549",
    "title": "终末的绅士",
    "author": "穿黄衣的阿肥",
@@ -347,11 +364,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1034609549/150",
    "bookUrl": "https://www.qidian.com/book/1034609549/",
    "metricLabel": "收藏",
-   "metric": 370370,
-   "metricText": "370370"
+   "metric": 371649,
+   "metricText": "371649"
   },
   {
-   "rank": 1,
+   "rank": 2,
    "bid": "1016604776",
    "title": "颤栗高空",
    "author": "奥比椰",
@@ -364,11 +381,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1016604776/150",
    "bookUrl": "https://www.qidian.com/book/1016604776/",
    "metricLabel": "收藏",
-   "metric": 360945,
-   "metricText": "360945"
+   "metric": 360810,
+   "metricText": "360810"
   },
   {
-   "rank": 2,
+   "rank": 3,
    "bid": "1016407584",
    "title": "序列玩家",
    "author": "踏浪寻舟",
@@ -381,11 +398,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1016407584/150",
    "bookUrl": "https://www.qidian.com/book/1016407584/",
    "metricLabel": "收藏",
-   "metric": 354873,
-   "metricText": "354873"
+   "metric": 355376,
+   "metricText": "355376"
   },
   {
-   "rank": 3,
+   "rank": 4,
    "bid": "1013823270",
    "title": "全球崩坏",
    "author": "间歇性诈尸",
@@ -393,16 +410,16 @@
    "subCategory": "规则怪谈",
    "status": "连载",
    "intro": "“曾经我被遗弃在起点孤儿院门口，后来孤儿院破产了”“曾经我上过一个幼儿园，后来这家幼儿园倒闭了”“这二十年，我经历过火车...",
-   "latestChapter": "第989章 我重生了，重生到三年前",
-   "updateTime": "2026-10-04 14:21",
+   "latestChapter": "第992章 邪神颈部的延展性分析",
+   "updateTime": "2026-10-25 01:58",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1013823270/150",
    "bookUrl": "https://www.qidian.com/book/1013823270/",
    "metricLabel": "收藏",
-   "metric": 354321,
-   "metricText": "354321"
+   "metric": 354939,
+   "metricText": "354939"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "bid": "1015102783",
    "title": "黎明医生",
    "author": "机器人瓦力",
@@ -415,11 +432,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1015102783/150",
    "bookUrl": "https://www.qidian.com/book/1015102783/",
    "metricLabel": "收藏",
-   "metric": 351771,
-   "metricText": "351771"
+   "metric": 354794,
+   "metricText": "354794"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "bid": "1041917715",
    "title": "活人深处",
    "author": "穿黄衣的阿肥",
@@ -432,11 +449,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1041917715/150",
    "bookUrl": "https://www.qidian.com/book/1041917715/",
    "metricLabel": "收藏",
-   "metric": 336589,
-   "metricText": "336589"
+   "metric": 338805,
+   "metricText": "338805"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "bid": "1016758057",
    "title": "通幽大圣",
    "author": "封七月",
@@ -449,11 +466,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1016758057/150",
    "bookUrl": "https://www.qidian.com/book/1016758057/",
    "metricLabel": "收藏",
-   "metric": 335073,
-   "metricText": "335073"
+   "metric": 334948,
+   "metricText": "334948"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "bid": "1004049449",
    "title": "青叶灵异事务所",
    "author": "库奇奇",
@@ -466,28 +483,28 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1004049449/150",
    "bookUrl": "https://www.qidian.com/book/1004049449/",
    "metricLabel": "收藏",
-   "metric": 313756,
-   "metricText": "313756"
+   "metric": 315238,
+   "metricText": "315238"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "bid": "1002409852",
    "title": "诡神冢",
    "author": "焚天孔雀",
    "category": "悬疑灵异",
    "subCategory": "灵异民俗",
    "status": "完本",
-   "intro": "【新书见微博通知，或进书友群495898218】神灵真的存在吗？他们现在又去了哪里？封神榜中的姜子牙到底是什么人？500...",
+   "intro": "【三部曲之一】神灵真的存在吗？他们现在又去了哪里？封神榜中的姜子牙到底是什么人？5000年前这片大地上，到底发生了什么？...",
    "latestChapter": "原书友群胡说八道被删了，新群495898218",
    "updateTime": "2023-05-26 13:51",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1002409852/150",
    "bookUrl": "https://www.qidian.com/book/1002409852/",
    "metricLabel": "收藏",
-   "metric": 302111,
-   "metricText": "302111"
+   "metric": 302358,
+   "metricText": "302358"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "bid": "1529640",
    "title": "我当阴阳先生的那几年",
    "author": "崔走召",
@@ -500,149 +517,144 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1529640/150",
    "bookUrl": "https://www.qidian.com/book/1529640/",
    "metricLabel": "收藏",
-   "metric": 295648,
-   "metricText": "295648"
-  },
-  {
-   "rank": 10,
-   "bid": "1024535258",
-   "title": "名侦探修炼手册",
-   "author": "肥瓜",
-   "category": "悬疑灵异",
-   "subCategory": "侦探推理",
-   "status": "完本",
-   "intro": "新书《学医救不了大秦》，快去看！——————————————请谨记，永远不要去挖掘那些未被解开的谜题。因为你永远不会知道...",
-   "latestChapter": "推荐一本新书《第四类革命》，欢迎阅读。",
-   "updateTime": "2025-08-20 19:05",
-   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1024535258/150",
-   "bookUrl": "https://www.qidian.com/book/1024535258/",
-   "metricLabel": "收藏",
-   "metric": 286644,
-   "metricText": "286644"
+   "metric": 301087,
+   "metricText": "301087"
   }
  ],
  "trend": {
-  "new_books": [],
-  "new_count": 0,
-  "dropped_books": [],
-  "dropped_count": 0,
-  "top_movers": [
+  "new_books": [
    {
     "rank": 1,
-    "title": "神秘复苏",
-    "author": "佛前献花",
-    "rankChange": 0,
-    "metric": 4406967,
-    "metricGrowth": 2665,
+    "title": "捞尸人",
+    "author": "纯洁滴小龙",
+    "subCategory": "灵异民俗"
+   }
+  ],
+  "new_count": 1,
+  "dropped_books": [
+   {
+    "title": "名侦探修炼手册",
+    "subCategory": "侦探推理"
+   }
+  ],
+  "dropped_count": 1,
+  "top_movers": [
+   {
+    "rank": 16,
+    "title": "噩梦使徒",
+    "author": "温柔劝睡师",
+    "rankChange": 1,
+    "metric": 468391,
+    "metricGrowth": 31068,
     "metricLabel": "收藏",
-    "momentum": 0.0
+    "momentum": 6.1
    },
    {
     "rank": 2,
-    "title": "镇妖博物馆",
-    "author": "阎ZK",
-    "rankChange": 0,
-    "metric": 3903874,
-    "metricGrowth": 20,
+    "title": "神秘复苏",
+    "author": "佛前献花",
+    "rankChange": -1,
+    "metric": 4760733,
+    "metricGrowth": 353766,
     "metricLabel": "收藏",
-    "momentum": 0.0
-   },
-   {
-    "rank": 3,
-    "title": "我的治愈系游戏",
-    "author": "我会修空调",
-    "rankChange": 0,
-    "metric": 3555135,
-    "metricGrowth": 81,
-    "metricLabel": "收藏",
-    "momentum": 0.0
-   },
-   {
-    "rank": 4,
-    "title": "我有一座冒险屋",
-    "author": "我会修空调",
-    "rankChange": 0,
-    "metric": 2154483,
-    "metricGrowth": 670,
-    "metricLabel": "收藏",
-    "momentum": 0.0
+    "momentum": 2.4
    },
    {
     "rank": 5,
-    "title": "盗墓笔记",
-    "author": "南派三叔",
-    "rankChange": 0,
-    "metric": 2008887,
-    "metricGrowth": 268,
+    "title": "我有一座冒险屋",
+    "author": "我会修空调",
+    "rankChange": -1,
+    "metric": 2212875,
+    "metricGrowth": 58392,
     "metricLabel": "收藏",
-    "momentum": 0.0
+    "momentum": -0.1
+   },
+   {
+    "rank": 13,
+    "title": "玩家请上车",
+    "author": "海晏山",
+    "rankChange": -1,
+    "metric": 527774,
+    "metricGrowth": 13978,
+    "metricLabel": "收藏",
+    "momentum": -0.1
+   },
+   {
+    "rank": 19,
+    "title": "噩梦惊袭",
+    "author": "温柔劝睡师",
+    "rankChange": -1,
+    "metric": 431950,
+    "metricGrowth": 7816,
+    "metricLabel": "收藏",
+    "momentum": -0.7
+   },
+   {
+    "rank": 9,
+    "title": "鬼吹灯（盗墓者的经历）",
+    "author": "本物天下霸唱",
+    "rankChange": -1,
+    "metric": 895674,
+    "metricGrowth": 11964,
+    "metricLabel": "收藏",
+    "momentum": -1.0
+   },
+   {
+    "rank": 12,
+    "title": "我的细胞监狱",
+    "author": "穿黄衣的阿肥",
+    "rankChange": -1,
+    "metric": 545444,
+    "metricGrowth": 7215,
+    "metricLabel": "收藏",
+    "momentum": -1.0
    },
    {
     "rank": 6,
-    "title": "魔临",
-    "author": "纯洁滴小龙",
-    "rankChange": 0,
-    "metric": 1129688,
-    "metricGrowth": 19,
+    "title": "盗墓笔记",
+    "author": "南派三叔",
+    "rankChange": -1,
+    "metric": 2030399,
+    "metricGrowth": 21512,
     "metricLabel": "收藏",
-    "momentum": 0.0
-   },
-   {
-    "rank": 7,
-    "title": "深夜书屋",
-    "author": "纯洁滴小龙",
-    "rankChange": 0,
-    "metric": 1005402,
-    "metricGrowth": 63,
-    "metricLabel": "收藏",
-    "momentum": 0.0
-   },
-   {
-    "rank": 8,
-    "title": "鬼吹灯（盗墓者的经历）",
-    "author": "本物天下霸唱",
-    "rankChange": 0,
-    "metric": 883710,
-    "metricGrowth": 127,
-    "metricLabel": "收藏",
-    "momentum": 0.0
+    "momentum": -1.2
    }
   ],
   "metric_growth": [
    {
     "title": "神秘复苏",
-    "growth": 2665
+    "growth": 353766
    },
    {
     "title": "我有一座冒险屋",
-    "growth": 670
-   },
-   {
-    "title": "盗墓笔记",
-    "growth": 268
+    "growth": 58392
    },
    {
     "title": "噩梦使徒",
-    "growth": 169
+    "growth": 31068
+   },
+   {
+    "title": "盗墓笔记",
+    "growth": 21512
    },
    {
     "title": "玩家请上车",
-    "growth": 168
+    "growth": 13978
    },
    {
     "title": "鬼吹灯（盗墓者的经历）",
-    "growth": 127
-   },
-   {
-    "title": "我的细胞监狱",
-    "growth": 96
+    "growth": 11964
    },
    {
     "title": "我的治愈系游戏",
-    "growth": 81
+    "growth": 9181
+   },
+   {
+    "title": "噩梦惊袭",
+    "growth": 7816
    }
   ],
   "first_day": false,
-  "summary": "【收藏榜·悬疑灵异】《神秘复苏》指标 +2665。"
+  "summary": "【收藏榜·悬疑灵异】1 本新上榜；1 本掉榜；《噩梦使徒》动能 6.1 分领跑；《神秘复苏》指标 +353766。"
  }
 }

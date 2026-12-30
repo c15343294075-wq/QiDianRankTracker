@@ -1,5 +1,5 @@
 {
- "date": "2026-10-13",
+ "date": "2026-12-30",
  "category_heat": [
   {
    "name": "全部",
@@ -95,51 +95,51 @@
  "keyword_heat": [
   {
    "keyword": "穿越",
-   "count": 105
+   "count": 98
   },
   {
    "keyword": "系统",
-   "count": 29
-  },
-  {
-   "keyword": "重生",
-   "count": 23
-  },
-  {
-   "keyword": "修仙",
-   "count": 17
+   "count": 19
   },
   {
    "keyword": "诸天",
+   "count": 16
+  },
+  {
+   "keyword": "修仙",
    "count": 15
   },
   {
+   "keyword": "重生",
+   "count": 14
+  },
+  {
    "keyword": "历史",
-   "count": 13
-  },
-  {
-   "keyword": "灵异",
-   "count": 7
-  },
-  {
-   "keyword": "诡异",
-   "count": 7
+   "count": 10
   },
   {
    "keyword": "谍战",
-   "count": 6
+   "count": 10
   },
   {
-   "keyword": "三国",
-   "count": 4
+   "keyword": "科技",
+   "count": 5
+  },
+  {
+   "keyword": "诡异",
+   "count": 5
+  },
+  {
+   "keyword": "灵异",
+   "count": 5
   },
   {
    "keyword": "工业",
-   "count": 4
+   "count": 5
   },
   {
-   "keyword": "无敌",
-   "count": 4
+   "keyword": "种田",
+   "count": 5
   }
  ],
  "author_power": [
@@ -147,10 +147,10 @@
    "author": "爱潜水的乌贼",
    "books": 4,
    "top10": 4,
-   "bestRank": 2,
+   "bestRank": 4,
    "titles": [
-    "剑烛大荒",
     "诡秘之主",
+    "剑烛大荒",
     "宿命之环"
    ]
   },
@@ -158,18 +158,29 @@
    "author": "远瞳",
    "books": 4,
    "top10": 2,
-   "bestRank": 4,
+   "bestRank": 6,
    "titles": [
     "异度旅社",
-    "黎明之剑",
-    "深海余烬"
+    "深海余烬",
+    "黎明之剑"
+   ]
+  },
+  {
+   "author": "我吃西红柿",
+   "books": 4,
+   "top10": 1,
+   "bestRank": 8,
+   "titles": [
+    "沧星宗",
+    "九鼎记",
+    "吞噬星空2起源大陆"
    ]
   },
   {
    "author": "最白的乌鸦",
    "books": 3,
    "top10": 3,
-   "bestRank": 1,
+   "bestRank": 2,
    "titles": [
     "请勿高考时渡劫",
     "谁让他修仙的！",
@@ -177,21 +188,43 @@
    ]
   },
   {
-   "author": "卖报小郎君",
+   "author": "眉师娘",
+   "books": 3,
+   "top10": 3,
+   "bestRank": 3,
+   "titles": [
+    "万物希声",
+    "奔腾年代——向南向北",
+    "烬罪"
+   ]
+  },
+  {
+   "author": "雪映红梅",
+   "books": 3,
+   "top10": 3,
+   "bestRank": 3,
+   "titles": [
+    "王牌律师",
+    "投资律师重回2007",
+    "律师本色"
+   ]
+  },
+  {
+   "author": "穿黄衣的阿肥",
    "books": 3,
    "top10": 2,
-   "bestRank": 5,
+   "bestRank": 1,
    "titles": [
-    "临圣",
-    "大奉打更人",
-    "灵境行者"
+    "旧生物",
+    "活人深处",
+    "我的细胞监狱"
    ]
   },
   {
    "author": "我会修空调",
    "books": 3,
-   "top10": 1,
-   "bestRank": 2,
+   "top10": 2,
+   "bestRank": 5,
    "titles": [
     "我有一座冒险屋",
     "我的治愈系游戏",
@@ -199,10 +232,21 @@
    ]
   },
   {
+   "author": "卖报小郎君",
+   "books": 3,
+   "top10": 2,
+   "bestRank": 6,
+   "titles": [
+    "临圣",
+    "大奉打更人",
+    "灵境行者"
+   ]
+  },
+  {
    "author": "榴弹怕水",
    "books": 3,
    "top10": 1,
-   "bestRank": 7,
+   "bestRank": 1,
    "titles": [
     "廓晋",
     "绍宋",
@@ -210,93 +254,53 @@
    ]
   },
   {
+   "author": "辰东",
+   "books": 2,
+   "top10": 2,
+   "bestRank": 1,
+   "titles": [
+    "夜无疆",
+    "遮天"
+   ]
+  },
+  {
    "author": "三天两觉",
    "books": 2,
    "top10": 2,
-   "bestRank": 2,
+   "bestRank": 1,
    "titles": [
     "盖世双谐",
     "惊悚乐园"
    ]
   },
   {
-   "author": "历史系之狼",
+   "author": "松果体",
+   "books": 2,
+   "top10": 2,
+   "bestRank": 1,
+   "titles": [
+    "1931：我杀鬼子能变强",
+    "抗战之我是一个工业人"
+   ]
+  },
+  {
+   "author": "孤独麦客",
+   "books": 2,
+   "top10": 2,
+   "bestRank": 1,
+   "titles": [
+    "北望江山",
+    "晋末长剑"
+   ]
+  },
+  {
+   "author": "鹤守月满池",
    "books": 2,
    "top10": 2,
    "bestRank": 2,
    "titles": [
-    "江左伪郎",
-    "家父汉高祖"
-   ]
-  },
-  {
-   "author": "一片苏叶",
-   "books": 2,
-   "top10": 2,
-   "bestRank": 3,
-   "titles": [
-    "清光宝鉴",
-    "剑出大唐"
-   ]
-  },
-  {
-   "author": "温柔劝睡师",
-   "books": 2,
-   "top10": 2,
-   "bestRank": 3,
-   "titles": [
-    "噩梦使徒",
-    "噩梦惊袭"
-   ]
-  },
-  {
-   "author": "宴金秋",
-   "books": 2,
-   "top10": 2,
-   "bestRank": 4,
-   "titles": [
-    "重生天龙：剑出姑苏！",
-    "重生笑傲：我要当教主"
-   ]
-  },
-  {
-   "author": "眉师娘",
-   "books": 2,
-   "top10": 2,
-   "bestRank": 4,
-   "titles": [
-    "万物希声",
-    "奔腾年代——向南向北"
-   ]
-  },
-  {
-   "author": "柳岸花又明",
-   "books": 2,
-   "top10": 2,
-   "bestRank": 5,
-   "titles": [
-    "重生高考前99天",
-    "我真没想重生啊"
-   ]
-  },
-  {
-   "author": "葛洛夫街兄弟",
-   "books": 2,
-   "top10": 2,
-   "bestRank": 6,
-   "titles": [
-    "求你了，快退役吧！",
-    "登神长阶"
-   ]
-  },
-  {
-   "author": "晨星LL",
-   "books": 2,
-   "top10": 2,
-   "bestRank": 7,
-   "titles": [
-    "这游戏也太真实了",
-    "魔王大人深不可测"
+    "让仙门再次伟大",
+    "苟在初圣魔门当人材"
    ]
   }
  ],
@@ -1437,6 +1441,27 @@
   },
   {
    "date": "2026-10-13",
+   "top3": [
+    {
+     "title": "玄鉴仙族",
+     "author": "季越人",
+     "metric": null
+    },
+    {
+     "title": "请勿高考时渡劫",
+     "author": "最白的乌鸦",
+     "metric": null
+    },
+    {
+     "title": "没钱修什么仙？",
+     "author": "熊狼狗",
+     "metric": null
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-12-30",
    "top3": [
     {
      "title": "玄鉴仙族",

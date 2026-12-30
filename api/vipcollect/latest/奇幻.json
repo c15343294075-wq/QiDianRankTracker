@@ -1,5 +1,5 @@
 {
- "date": "2026-10-13",
+ "date": "2026-12-30",
  "board": {
   "slug": "vipcollect",
   "name": "VIP收藏榜",
@@ -24,8 +24,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1017141/150",
    "bookUrl": "https://www.qidian.com/book/1017141/",
    "metricLabel": "收藏",
-   "metric": 3632913,
-   "metricText": "3632913"
+   "metric": 3643966,
+   "metricText": "3643966"
   },
   {
    "rank": 2,
@@ -41,8 +41,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1032977639/150",
    "bookUrl": "https://www.qidian.com/book/1032977639/",
    "metricLabel": "收藏",
-   "metric": 3598493,
-   "metricText": "3598493"
+   "metric": 3599989,
+   "metricText": "3599989"
   },
   {
    "rank": 3,
@@ -58,8 +58,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1014180485/150",
    "bookUrl": "https://www.qidian.com/book/1014180485/",
    "metricLabel": "收藏",
-   "metric": 3131689,
-   "metricText": "3131689"
+   "metric": 3148984,
+   "metricText": "3148984"
   },
   {
    "rank": 4,
@@ -75,8 +75,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1003306811/150",
    "bookUrl": "https://www.qidian.com/book/1003306811/",
    "metricLabel": "收藏",
-   "metric": 3128776,
-   "metricText": "3128776"
+   "metric": 3148808,
+   "metricText": "3148808"
   },
   {
    "rank": 5,
@@ -92,8 +92,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1013607299/150",
    "bookUrl": "https://www.qidian.com/book/1013607299/",
    "metricLabel": "收藏",
-   "metric": 1234250,
-   "metricText": "1234250"
+   "metric": 1234203,
+   "metricText": "1234203"
   },
   {
    "rank": 6,
@@ -109,8 +109,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/173050/150",
    "bookUrl": "https://www.qidian.com/book/173050/",
    "metricLabel": "收藏",
-   "metric": 1227822,
-   "metricText": "1227822"
+   "metric": 1228228,
+   "metricText": "1228228"
   },
   {
    "rank": 7,
@@ -126,8 +126,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1436015/150",
    "bookUrl": "https://www.qidian.com/book/1436015/",
    "metricLabel": "收藏",
-   "metric": 851652,
-   "metricText": "851652"
+   "metric": 855523,
+   "metricText": "855523"
   },
   {
    "rank": 8,
@@ -143,8 +143,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1017541882/150",
    "bookUrl": "https://www.qidian.com/book/1017541882/",
    "metricLabel": "收藏",
-   "metric": 784224,
-   "metricText": "784224"
+   "metric": 784528,
+   "metricText": "784528"
   },
   {
    "rank": 9,
@@ -160,8 +160,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1039477282/150",
    "bookUrl": "https://www.qidian.com/book/1039477282/",
    "metricLabel": "收藏",
-   "metric": 719776,
-   "metricText": "719776"
+   "metric": 719532,
+   "metricText": "719532"
   },
   {
    "rank": 10,
@@ -177,8 +177,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1044050715/150",
    "bookUrl": "https://www.qidian.com/book/1044050715/",
    "metricLabel": "收藏",
-   "metric": 621739,
-   "metricText": "621739"
+   "metric": 635142,
+   "metricText": "635142"
   },
   {
    "rank": 11,
@@ -194,11 +194,28 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1020600643/150",
    "bookUrl": "https://www.qidian.com/book/1020600643/",
    "metricLabel": "收藏",
-   "metric": 589832,
-   "metricText": "589832"
+   "metric": 599057,
+   "metricText": "599057"
   },
   {
    "rank": 12,
+   "bid": "1040840487",
+   "title": "我的魔法没有上限！",
+   "author": "瑟瑟发抖梨花猫",
+   "category": "奇幻",
+   "subCategory": "剑与魔法",
+   "status": "连载",
+   "intro": "转生成异世界魔法师的泽利尔，获得了可以解锁神级天赋技能的外挂。升到二级，即可从以下天赋技能之中二选一：其一：【法术汹涌】...",
+   "latestChapter": "第六百零七章 真是令人扫兴",
+   "updateTime": "2026-12-30 00:58",
+   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1040840487/150",
+   "bookUrl": "https://www.qidian.com/book/1040840487/",
+   "metricLabel": "收藏",
+   "metric": 525799,
+   "metricText": "525799"
+  },
+  {
+   "rank": 13,
    "bid": "2984157",
    "title": "神秘之旅",
    "author": "滚开",
@@ -211,11 +228,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/2984157/150",
    "bookUrl": "https://www.qidian.com/book/2984157/",
    "metricLabel": "收藏",
-   "metric": 520396,
-   "metricText": "520396"
+   "metric": 522625,
+   "metricText": "522625"
   },
   {
-   "rank": 13,
+   "rank": 14,
    "bid": "1042786143",
    "title": "哥布林重度依赖",
    "author": "絮理",
@@ -223,16 +240,16 @@
    "subCategory": "剑与魔法",
    "status": "连载",
    "intro": "“兄弟，我们当冒险者是为了什么？”“一只哥布林的赏金是三枚银币。”“不，你误会我了伙计，我的意思是咱们干这一行的终极目标...",
-   "latestChapter": "第670章 哥布林！？",
-   "updateTime": "2026-10-12 23:52",
+   "latestChapter": "第736章 “影鸦”与微妙表情",
+   "updateTime": "2026-12-29 23:37",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1042786143/150",
    "bookUrl": "https://www.qidian.com/book/1042786143/",
    "metricLabel": "收藏",
-   "metric": 499485,
-   "metricText": "499485"
+   "metric": 515625,
+   "metricText": "515625"
   },
   {
-   "rank": 14,
+   "rank": 15,
    "bid": "1021566237",
    "title": "黑石密码",
    "author": "三脚架",
@@ -245,11 +262,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1021566237/150",
    "bookUrl": "https://www.qidian.com/book/1021566237/",
    "metricLabel": "收藏",
-   "metric": 490610,
-   "metricText": "490610"
+   "metric": 491559,
+   "metricText": "491559"
   },
   {
-   "rank": 15,
+   "rank": 16,
    "bid": "1011940368",
    "title": "洪荒历",
    "author": "zhttty",
@@ -262,11 +279,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1011940368/150",
    "bookUrl": "https://www.qidian.com/book/1011940368/",
    "metricLabel": "收藏",
-   "metric": 480918,
-   "metricText": "480918"
+   "metric": 481753,
+   "metricText": "481753"
   },
   {
-   "rank": 16,
+   "rank": 17,
    "bid": "1038281225",
    "title": "神话：灵性支配者",
    "author": "深蓝圆舞曲",
@@ -279,11 +296,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1038281225/150",
    "bookUrl": "https://www.qidian.com/book/1038281225/",
    "metricLabel": "收藏",
-   "metric": 464988,
-   "metricText": "464988"
+   "metric": 464272,
+   "metricText": "464272"
   },
   {
-   "rank": 17,
+   "rank": 18,
    "bid": "70705",
    "title": "冰火魔厨",
    "author": "唐家三少",
@@ -296,11 +313,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/70705/150",
    "bookUrl": "https://www.qidian.com/book/70705/",
    "metricLabel": "收藏",
-   "metric": 453415,
-   "metricText": "453415"
+   "metric": 454044,
+   "metricText": "454044"
   },
   {
-   "rank": 18,
+   "rank": 19,
    "bid": "1021263756",
    "title": "钢铁火药和施法者",
    "author": "尹紫电",
@@ -313,25 +330,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1021263756/150",
    "bookUrl": "https://www.qidian.com/book/1021263756/",
    "metricLabel": "收藏",
-   "metric": 431552,
-   "metricText": "431552"
-  },
-  {
-   "rank": 19,
-   "bid": "1040840487",
-   "title": "我的魔法没有上限！",
-   "author": "瑟瑟发抖梨花猫",
-   "category": "奇幻",
-   "subCategory": "剑与魔法",
-   "status": "连载",
-   "intro": "转生成异世界魔法师的泽利尔，获得了可以解锁神级天赋技能的外挂。升到二级，即可从以下天赋技能之中二选一：其一：【法术汹涌】...",
-   "latestChapter": "第五百二十九章 垂天云鲸",
-   "updateTime": "2026-10-12 23:59",
-   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1040840487/150",
-   "bookUrl": "https://www.qidian.com/book/1040840487/",
-   "metricLabel": "收藏",
-   "metric": 412969,
-   "metricText": "412969"
+   "metric": 443494,
+   "metricText": "443494"
   },
   {
    "rank": 20,
@@ -342,13 +342,13 @@
    "subCategory": "神秘幻想",
    "status": "连载",
    "intro": "蒸汽时代，理性与神秘主义并行。知道得越多，离疯狂越近，这是帷幕后的共识。李察不信这个。或者说，这条规则对他不适用。技能面...",
-   "latestChapter": "第543章 绝望的考生",
-   "updateTime": "2026-10-12 12:27",
+   "latestChapter": "第621章 蛛女与织网之变",
+   "updateTime": "2026-12-30 14:24",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1048499963/150",
    "bookUrl": "https://www.qidian.com/book/1048499963/",
    "metricLabel": "收藏",
-   "metric": 398303,
-   "metricText": "398303"
+   "metric": 414777,
+   "metricText": "414777"
   },
   {
    "rank": 1,
@@ -364,8 +364,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1013293257/150",
    "bookUrl": "https://www.qidian.com/book/1013293257/",
    "metricLabel": "收藏",
-   "metric": 380199,
-   "metricText": "380199"
+   "metric": 380759,
+   "metricText": "380759"
   },
   {
    "rank": 2,
@@ -381,8 +381,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1099648/150",
    "bookUrl": "https://www.qidian.com/book/1099648/",
    "metricLabel": "收藏",
-   "metric": 371845,
-   "metricText": "371845"
+   "metric": 371950,
+   "metricText": "371950"
   },
   {
    "rank": 3,
@@ -393,13 +393,13 @@
    "subCategory": "剑与魔法",
    "status": "完本",
    "intro": "给我无尽的知识，我便以自身为支点，撬动无尽世界。故事讲述的是一个名为格林的巫师，依靠自己的智慧和运气，学习自己独特的巫师...",
-   "latestChapter": "新书《格物志》",
-   "updateTime": "2026-05-09 18:54",
+   "latestChapter": "换了个名字《原来我是多重人格！》",
+   "updateTime": "2026-12-16 23:45",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/3268922/150",
    "bookUrl": "https://www.qidian.com/book/3268922/",
    "metricLabel": "收藏",
-   "metric": 363777,
-   "metricText": "363777"
+   "metric": 366516,
+   "metricText": "366516"
   },
   {
    "rank": 4,
@@ -415,11 +415,28 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1032536692/150",
    "bookUrl": "https://www.qidian.com/book/1032536692/",
    "metricLabel": "收藏",
-   "metric": 360969,
-   "metricText": "360969"
+   "metric": 361296,
+   "metricText": "361296"
   },
   {
    "rank": 5,
+   "bid": "1045525701",
+   "title": "谁把遗言落这了？",
+   "author": "南山予鹿",
+   "category": "奇幻",
+   "subCategory": "现代魔法",
+   "status": "连载",
+   "intro": "【伟大远征是弥天大谎！造就十二主神的‘金羊毛’…或许是上位者的脐带？】【天国的万肢母体破碎三万年了…那颗以“晨星”为名的...",
+   "latestChapter": "第五百二十四章 俞笙与方晓夏拜师；长钉与锤！",
+   "updateTime": "2026-12-29 23:58",
+   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1045525701/150",
+   "bookUrl": "https://www.qidian.com/book/1045525701/",
+   "metricLabel": "收藏",
+   "metric": 361161,
+   "metricText": "361161"
+  },
+  {
+   "rank": 6,
    "bid": "1049807",
    "title": "大魔王",
    "author": "逆苍天",
@@ -432,11 +449,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1049807/150",
    "bookUrl": "https://www.qidian.com/book/1049807/",
    "metricLabel": "收藏",
-   "metric": 341811,
-   "metricText": "341811"
+   "metric": 342072,
+   "metricText": "342072"
   },
   {
-   "rank": 6,
+   "rank": 7,
    "bid": "1024548872",
    "title": "出生就被包养的龙",
    "author": "瑞血丰年",
@@ -449,11 +466,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1024548872/150",
    "bookUrl": "https://www.qidian.com/book/1024548872/",
    "metricLabel": "收藏",
-   "metric": 340985,
-   "metricText": "340985"
+   "metric": 340567,
+   "metricText": "340567"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "bid": "1003586227",
    "title": "王国血脉",
    "author": "无主之剑",
@@ -461,16 +478,33 @@
    "subCategory": "剑与魔法",
    "status": "连载",
    "intro": "低贱卑微的乞儿，神圣尊贵的王子，举世皆敌的怪物——如果你眼前有三条道路，选择何者会比较幸福？泰尔斯没有答案。他只知道，自...",
-   "latestChapter": "第287章 棋盘与囚笼",
-   "updateTime": "2026-09-24 16:41",
+   "latestChapter": "第290章 深爱",
+   "updateTime": "2026-11-18 01:05",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1003586227/150",
    "bookUrl": "https://www.qidian.com/book/1003586227/",
    "metricLabel": "收藏",
-   "metric": 334956,
-   "metricText": "334956"
+   "metric": 336330,
+   "metricText": "336330"
   },
   {
-   "rank": 8,
+   "rank": 9,
+   "bid": "1044603424",
+   "title": "修仙的我却来到了巫师世界",
+   "author": "食草凯门鳄",
+   "category": "奇幻",
+   "subCategory": "史诗奇幻",
+   "status": "连载",
+   "intro": "杰明发现自己穿越了，金手指是修仙百科全书【大道书阁】，可为什么穿越的却是巫师世界？！星环联邦，深红王庭，虚空建筑院，逆熵...",
+   "latestChapter": "第一千一百零六章 决战（七）",
+   "updateTime": "2026-12-30 12:02",
+   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1044603424/150",
+   "bookUrl": "https://www.qidian.com/book/1044603424/",
+   "metricLabel": "收藏",
+   "metric": 327212,
+   "metricText": "327212"
+  },
+  {
+   "rank": 10,
    "bid": "1023811878",
    "title": "血税",
    "author": "大瓜熊",
@@ -483,166 +517,154 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1023811878/150",
    "bookUrl": "https://www.qidian.com/book/1023811878/",
    "metricLabel": "收藏",
-   "metric": 325464,
-   "metricText": "325464"
-  },
-  {
-   "rank": 9,
-   "bid": "1009382011",
-   "title": "霍格沃茨万事皆三",
-   "author": "桐棠",
-   "category": "奇幻",
-   "subCategory": "现代魔法",
-   "status": "完本",
-   "intro": "一、剧情：艾伦·哈里斯重生HP世界，试图改革巫师教育，打破《保密法》——最终boss不是伏地魔，是另一位原著中存在的角色...",
-   "latestChapter": "第一千五百八十六章 三分之一杯柠檬汁，再加上三分之二的可乐（大结局）",
-   "updateTime": "2021-11-11 00:00",
-   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1009382011/150",
-   "bookUrl": "https://www.qidian.com/book/1009382011/",
-   "metricLabel": "收藏",
-   "metric": 318689,
-   "metricText": "318689"
-  },
-  {
-   "rank": 10,
-   "bid": "1023215696",
-   "title": "天道方程式",
-   "author": "二目",
-   "category": "奇幻",
-   "subCategory": "史诗奇幻",
-   "status": "完本",
-   "intro": "这个世界有妖魔鬼怪、魑魅魍魉，有奇术异法，也有权谋相争，但在接受过现代教育的穿越者眼中，探索未知永远摆在第一位！（正经脸...",
-   "latestChapter": "新书《欢迎光临能力商店》发啦~",
-   "updateTime": "2025-03-05 14:37",
-   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1023215696/150",
-   "bookUrl": "https://www.qidian.com/book/1023215696/",
-   "metricLabel": "收藏",
-   "metric": 317572,
-   "metricText": "317572"
+   "metric": 325334,
+   "metricText": "325334"
   }
  ],
  "trend": {
-  "new_books": [],
-  "new_count": 0,
-  "dropped_books": [],
-  "dropped_count": 0,
-  "top_movers": [
+  "new_books": [
    {
-    "rank": 19,
-    "title": "我的魔法没有上限！",
-    "author": "瑟瑟发抖梨花猫",
-    "rankChange": 0,
-    "metric": 412969,
-    "metricGrowth": 977,
-    "metricLabel": "收藏",
-    "momentum": 0.2
+    "rank": 25,
+    "title": "谁把遗言落这了？",
+    "author": "南山予鹿",
+    "subCategory": "现代魔法"
    },
    {
-    "rank": 18,
-    "title": "钢铁火药和施法者",
-    "author": "尹紫电",
-    "rankChange": 0,
-    "metric": 431552,
-    "metricGrowth": 314,
+    "rank": 29,
+    "title": "修仙的我却来到了巫师世界",
+    "author": "食草凯门鳄",
+    "subCategory": "史诗奇幻"
+   }
+  ],
+  "new_count": 2,
+  "dropped_books": [
+   {
+    "title": "霍格沃茨万事皆三",
+    "subCategory": "现代魔法"
+   },
+   {
+    "title": "天道方程式",
+    "subCategory": "史诗奇幻"
+   }
+  ],
+  "dropped_count": 2,
+  "top_movers": [
+   {
+    "rank": 12,
+    "title": "我的魔法没有上限！",
+    "author": "瑟瑟发抖梨花猫",
+    "rankChange": 7,
+    "metric": 525799,
+    "metricGrowth": 112830,
     "metricLabel": "收藏",
-    "momentum": 0.1
+    "momentum": 23.2
    },
    {
     "rank": 20,
     "title": "我加载了神秘学面板",
     "author": "雨中有秋云",
     "rankChange": 0,
-    "metric": 398303,
-    "metricGrowth": 260,
+    "metric": 414777,
+    "metricGrowth": 16474,
     "metricLabel": "收藏",
-    "momentum": 0.1
+    "momentum": 2.7
    },
    {
-    "rank": 1,
-    "title": "盘龙",
-    "author": "我吃西红柿",
+    "rank": 10,
+    "title": "这个地下城长蘑菇了",
+    "author": "生吃菌子",
     "rankChange": 0,
-    "metric": 3632913,
-    "metricGrowth": 127,
+    "metric": 635142,
+    "metricGrowth": 13403,
     "metricLabel": "收藏",
-    "momentum": 0.0
+    "momentum": 1.5
    },
    {
-    "rank": 2,
-    "title": "高天之上",
-    "author": "阴天神隐",
+    "rank": 11,
+    "title": "诡秘地海",
+    "author": "狐尾的笔",
     "rankChange": 0,
-    "metric": 3598493,
-    "metricGrowth": 22,
+    "metric": 599057,
+    "metricGrowth": 9225,
     "metricLabel": "收藏",
-    "momentum": 0.0
-   },
-   {
-    "rank": 3,
-    "title": "天启预报",
-    "author": "风月",
-    "rankChange": 0,
-    "metric": 3131689,
-    "metricGrowth": 151,
-    "metricLabel": "收藏",
-    "momentum": 0.0
+    "momentum": 1.1
    },
    {
     "rank": 4,
     "title": "放开那个女巫",
     "author": "二目",
     "rankChange": 0,
-    "metric": 3128776,
-    "metricGrowth": 159,
+    "metric": 3148808,
+    "metricGrowth": 20032,
     "metricLabel": "收藏",
-    "momentum": 0.0
+    "momentum": 0.5
    },
    {
-    "rank": 5,
-    "title": "无限血核",
-    "author": "蛊真人",
+    "rank": 3,
+    "title": "天启预报",
+    "author": "风月",
     "rankChange": 0,
-    "metric": 1234250,
-    "metricGrowth": 4,
+    "metric": 3148984,
+    "metricGrowth": 17295,
     "metricLabel": "收藏",
-    "momentum": 0.0
+    "momentum": 0.4
+   },
+   {
+    "rank": 7,
+    "title": "酒神",
+    "author": "唐家三少",
+    "rankChange": 0,
+    "metric": 855523,
+    "metricGrowth": 3871,
+    "metricLabel": "收藏",
+    "momentum": 0.4
+   },
+   {
+    "rank": 1,
+    "title": "盘龙",
+    "author": "我吃西红柿",
+    "rankChange": 0,
+    "metric": 3643966,
+    "metricGrowth": 11053,
+    "metricLabel": "收藏",
+    "momentum": 0.2
    }
   ],
   "metric_growth": [
    {
     "title": "我的魔法没有上限！",
-    "growth": 977
-   },
-   {
-    "title": "钢铁火药和施法者",
-    "growth": 314
-   },
-   {
-    "title": "我加载了神秘学面板",
-    "growth": 260
+    "growth": 112830
    },
    {
     "title": "放开那个女巫",
-    "growth": 159
+    "growth": 20032
    },
    {
     "title": "天启预报",
-    "growth": 151
+    "growth": 17295
    },
    {
-    "title": "盘龙",
-    "growth": 127
+    "title": "我加载了神秘学面板",
+    "growth": 16474
    },
    {
-    "title": "诡秘地海",
-    "growth": 124
+    "title": "哥布林重度依赖",
+    "growth": 16140
    },
    {
     "title": "这个地下城长蘑菇了",
-    "growth": 89
+    "growth": 13403
+   },
+   {
+    "title": "钢铁火药和施法者",
+    "growth": 11942
+   },
+   {
+    "title": "盘龙",
+    "growth": 11053
    }
   ],
   "first_day": false,
-  "summary": "【VIP收藏榜·奇幻】《我的魔法没有上限！》动能 0.2 分领跑；《我的魔法没有上限！》指标 +977。"
+  "summary": "【VIP收藏榜·奇幻】2 本新上榜；2 本掉榜；《我的魔法没有上限！》动能 23.2 分领跑；《我的魔法没有上限！》指标 +112830。"
  }
 }

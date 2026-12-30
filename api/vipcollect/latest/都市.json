@@ -1,5 +1,5 @@
 {
- "date": "2026-10-13",
+ "date": "2026-12-30",
  "board": {
   "slug": "vipcollect",
   "name": "VIP收藏榜",
@@ -12,23 +12,6 @@
  "books": [
   {
    "rank": 1,
-   "bid": "1041637443",
-   "title": "捞尸人",
-   "author": "纯洁滴小龙",
-   "category": "都市",
-   "subCategory": "异术超能",
-   "status": "完本",
-   "intro": "人知鬼恐怖，鬼晓人心毒。这是一本传统灵异小说。",
-   "latestChapter": "完本感言",
-   "updateTime": "2026-08-31 01:46",
-   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1041637443/150",
-   "bookUrl": "https://www.qidian.com/book/1041637443/",
-   "metricLabel": "收藏",
-   "metric": 11996167,
-   "metricText": "11996167"
-  },
-  {
-   "rank": 2,
    "bid": "3602691",
    "title": "修真聊天群（聊天群的日常生活）",
    "author": "圣骑士的传说",
@@ -41,11 +24,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/3602691/150",
    "bookUrl": "https://www.qidian.com/book/3602691/",
    "metricLabel": "收藏",
-   "metric": 9499176,
-   "metricText": "9499176"
+   "metric": 9502397,
+   "metricText": "9502397"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "bid": "1021617576",
    "title": "夜的命名术",
    "author": "会说话的肘子",
@@ -58,11 +41,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1021617576/150",
    "bookUrl": "https://www.qidian.com/book/1021617576/",
    "metricLabel": "收藏",
-   "metric": 7315135,
-   "metricText": "7315135"
+   "metric": 7543566,
+   "metricText": "7543566"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "bid": "1025156541",
    "title": "离婚后前妻成了债主",
    "author": "啊欢",
@@ -75,11 +58,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1025156541/150",
    "bookUrl": "https://www.qidian.com/book/1025156541/",
    "metricLabel": "收藏",
-   "metric": 6296145,
-   "metricText": "6296145"
+   "metric": 6293423,
+   "metricText": "6293423"
   },
   {
-   "rank": 5,
+   "rank": 4,
    "bid": "1037068783",
    "title": "都重生了谁谈恋爱啊",
    "author": "错哪儿了",
@@ -92,8 +75,25 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1037068783/150",
    "bookUrl": "https://www.qidian.com/book/1037068783/",
    "metricLabel": "收藏",
-   "metric": 5445164,
-   "metricText": "5445164"
+   "metric": 5583193,
+   "metricText": "5583193"
+  },
+  {
+   "rank": 5,
+   "bid": "1015648531",
+   "title": "我真没想重生啊",
+   "author": "柳岸花又明",
+   "category": "都市",
+   "subCategory": "都市生活",
+   "status": "完本",
+   "intro": "万万没想到，社会精英、钻石单身汉的陈汉升居然重生了，一觉醒来变成了高三毕业生。十字路口的陈汉升也在犹豫，宝藏女孩沈幼楚和...",
+   "latestChapter": "4、十年",
+   "updateTime": "2021-12-03 17:42",
+   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1015648531/150",
+   "bookUrl": "https://www.qidian.com/book/1015648531/",
+   "metricLabel": "收藏",
+   "metric": 4064733,
+   "metricText": "4064733"
   },
   {
    "rank": 6,
@@ -109,8 +109,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1018027842/150",
    "bookUrl": "https://www.qidian.com/book/1018027842/",
    "metricLabel": "收藏",
-   "metric": 4030326,
-   "metricText": "4030326"
+   "metric": 4037666,
+   "metricText": "4037666"
   },
   {
    "rank": 7,
@@ -126,28 +126,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1027339371/150",
    "bookUrl": "https://www.qidian.com/book/1027339371/",
    "metricLabel": "收藏",
-   "metric": 3993102,
-   "metricText": "3993102"
+   "metric": 4010140,
+   "metricText": "4010140"
   },
   {
    "rank": 8,
-   "bid": "1015648531",
-   "title": "我真没想重生啊",
-   "author": "柳岸花又明",
-   "category": "都市",
-   "subCategory": "都市生活",
-   "status": "完本",
-   "intro": "万万没想到，社会精英、钻石单身汉的陈汉升居然重生了，一觉醒来变成了高三毕业生。十字路口的陈汉升也在犹豫，宝藏女孩沈幼楚和...",
-   "latestChapter": "4、十年",
-   "updateTime": "2021-12-03 17:42",
-   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1015648531/150",
-   "bookUrl": "https://www.qidian.com/book/1015648531/",
-   "metricLabel": "收藏",
-   "metric": 3992910,
-   "metricText": "3992910"
-  },
-  {
-   "rank": 9,
    "bid": "1013562540",
    "title": "第一序列",
    "author": "会说话的肘子",
@@ -160,11 +143,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1013562540/150",
    "bookUrl": "https://www.qidian.com/book/1013562540/",
    "metricLabel": "收藏",
-   "metric": 3397029,
-   "metricText": "3397029"
+   "metric": 3411216,
+   "metricText": "3411216"
   },
   {
-   "rank": 10,
+   "rank": 9,
    "bid": "1030870265",
    "title": "明克街13号",
    "author": "纯洁滴小龙",
@@ -177,8 +160,25 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1030870265/150",
    "bookUrl": "https://www.qidian.com/book/1030870265/",
    "metricLabel": "收藏",
-   "metric": 2302901,
-   "metricText": "2302901"
+   "metric": 2305756,
+   "metricText": "2305756"
+  },
+  {
+   "rank": 10,
+   "bid": "1010191960",
+   "title": "大王饶命",
+   "author": "会说话的肘子",
+   "category": "都市",
+   "subCategory": "都市生活",
+   "status": "完本",
+   "intro": "高中生吕树在一场车祸中改变人生，当灵气复苏时代来袭，他要做这时代的领跑者。物竞天择，胜者为王。……",
+   "latestChapter": "大王饶命动画第三季，今日开播！",
+   "updateTime": "2026-10-03 09:02",
+   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1010191960/150",
+   "bookUrl": "https://www.qidian.com/book/1010191960/",
+   "metricLabel": "收藏",
+   "metric": 2268015,
+   "metricText": "2268015"
   },
   {
    "rank": 11,
@@ -194,28 +194,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1012237441/150",
    "bookUrl": "https://www.qidian.com/book/1012237441/",
    "metricLabel": "收藏",
-   "metric": 2255343,
-   "metricText": "2255343"
+   "metric": 2263506,
+   "metricText": "2263506"
   },
   {
    "rank": 12,
-   "bid": "1010191960",
-   "title": "大王饶命",
-   "author": "会说话的肘子",
-   "category": "都市",
-   "subCategory": "都市生活",
-   "status": "完本",
-   "intro": "高中生吕树在一场车祸中改变人生，当灵气复苏时代来袭，他要做这时代的领跑者。物竞天择，胜者为王。……",
-   "latestChapter": "大王饶命动画第三季，今日开播！",
-   "updateTime": "2026-10-03 09:02",
-   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1010191960/150",
-   "bookUrl": "https://www.qidian.com/book/1010191960/",
-   "metricLabel": "收藏",
-   "metric": 2246716,
-   "metricText": "2246716"
-  },
-  {
-   "rank": 13,
    "bid": "1037123014",
    "title": "你当律师，把法官送进去了？",
    "author": "大风雾",
@@ -228,11 +211,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1037123014/150",
    "bookUrl": "https://www.qidian.com/book/1037123014/",
    "metricLabel": "收藏",
-   "metric": 2109750,
-   "metricText": "2109750"
+   "metric": 2108712,
+   "metricText": "2108712"
   },
   {
-   "rank": 14,
+   "rank": 13,
    "bid": "1037551048",
    "title": "逼我重生是吧",
    "author": "幼儿园一把手",
@@ -245,11 +228,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1037551048/150",
    "bookUrl": "https://www.qidian.com/book/1037551048/",
    "metricLabel": "收藏",
-   "metric": 1892551,
-   "metricText": "1892551"
+   "metric": 1900257,
+   "metricText": "1900257"
   },
   {
-   "rank": 15,
+   "rank": 14,
    "bid": "3056070",
    "title": "佣兵的战争",
    "author": "如水意",
@@ -262,11 +245,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/3056070/150",
    "bookUrl": "https://www.qidian.com/book/3056070/",
    "metricLabel": "收藏",
-   "metric": 1756084,
-   "metricText": "1756084"
+   "metric": 1759593,
+   "metricText": "1759593"
   },
   {
-   "rank": 16,
+   "rank": 15,
    "bid": "1025325411",
    "title": "稳住别浪",
    "author": "跳舞",
@@ -279,11 +262,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1025325411/150",
    "bookUrl": "https://www.qidian.com/book/1025325411/",
    "metricLabel": "收藏",
-   "metric": 1681632,
-   "metricText": "1681632"
+   "metric": 1683129,
+   "metricText": "1683129"
   },
   {
-   "rank": 17,
+   "rank": 16,
    "bid": "1038504669",
    "title": "重生高考前99天",
    "author": "柳岸花又明",
@@ -291,16 +274,16 @@
    "subCategory": "都市生活",
    "status": "连载",
    "intro": "省直公务员陈着意外重生自己高三的那一年。于是，一个木讷腼腆、和女生说话都会脸红、只知道学习的高中生；突然变得通晓人情世故...",
-   "latestChapter": "第891章、住手，你们不要再打了啦！",
-   "updateTime": "2026-10-12 14:02",
+   "latestChapter": "年底常出差，但还是想更新两章",
+   "updateTime": "2026-12-28 09:08",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1038504669/150",
    "bookUrl": "https://www.qidian.com/book/1038504669/",
    "metricLabel": "收藏",
-   "metric": 1556883,
-   "metricText": "1556883"
+   "metric": 1624822,
+   "metricText": "1624822"
   },
   {
-   "rank": 18,
+   "rank": 17,
    "bid": "1038253868",
    "title": "温暖的季风",
    "author": "夜影恋姬",
@@ -313,11 +296,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1038253868/150",
    "bookUrl": "https://www.qidian.com/book/1038253868/",
    "metricLabel": "收藏",
-   "metric": 1453464,
-   "metricText": "1453464"
+   "metric": 1473546,
+   "metricText": "1473546"
   },
   {
-   "rank": 19,
+   "rank": 18,
    "bid": "1931432",
    "title": "校花的贴身高手",
    "author": "鱼人二代",
@@ -325,16 +308,16 @@
    "subCategory": "异术超能",
    "status": "连载",
    "intro": "传奇杀手回归都市，奉旨保护校花！我是校花的贴身高手，你们最好离我远一点，不然大小姐又要吃醋了！",
-   "latestChapter": "第13324章",
-   "updateTime": "2026-10-12 22:30",
+   "latestChapter": "第13480章",
+   "updateTime": "2026-12-29 20:06",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1931432/150",
    "bookUrl": "https://www.qidian.com/book/1931432/",
    "metricLabel": "收藏",
-   "metric": 1390162,
-   "metricText": "1390162"
+   "metric": 1395257,
+   "metricText": "1395257"
   },
   {
-   "rank": 20,
+   "rank": 19,
    "bid": "1003667321",
    "title": "美食供应商",
    "author": "会做菜的猫",
@@ -347,11 +330,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1003667321/150",
    "bookUrl": "https://www.qidian.com/book/1003667321/",
    "metricLabel": "收藏",
-   "metric": 1371466,
-   "metricText": "1371466"
+   "metric": 1374095,
+   "metricText": "1374095"
   },
   {
-   "rank": 1,
+   "rank": 20,
    "bid": "1036898963",
    "title": "参加恋综，这个小鲜肉过分接地气",
    "author": "不是蒜是水仙",
@@ -364,11 +347,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1036898963/150",
    "bookUrl": "https://www.qidian.com/book/1036898963/",
    "metricLabel": "收藏",
-   "metric": 1311270,
-   "metricText": "1311270"
+   "metric": 1313444,
+   "metricText": "1313444"
   },
   {
-   "rank": 2,
+   "rank": 1,
    "bid": "1027551057",
    "title": "重生之似水流年",
    "author": "苍山月",
@@ -381,11 +364,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1027551057/150",
    "bookUrl": "https://www.qidian.com/book/1027551057/",
    "metricLabel": "收藏",
-   "metric": 1051205,
-   "metricText": "1051205"
+   "metric": 1051736,
+   "metricText": "1051736"
   },
   {
-   "rank": 3,
+   "rank": 2,
    "bid": "1037090668",
    "title": "御兽之王",
    "author": "轻泉流响",
@@ -398,8 +381,25 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1037090668/150",
    "bookUrl": "https://www.qidian.com/book/1037090668/",
    "metricLabel": "收藏",
-   "metric": 1019962,
-   "metricText": "1019962"
+   "metric": 1024482,
+   "metricText": "1024482"
+  },
+  {
+   "rank": 3,
+   "bid": "1039689097",
+   "title": "1979黄金时代",
+   "author": "睡觉会变白",
+   "category": "都市",
+   "subCategory": "都市生活",
+   "status": "完本",
+   "intro": "这还是一个有点怀旧的故事，嗯………………",
+   "latestChapter": "完本活动",
+   "updateTime": "2026-11-24 20:58",
+   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1039689097/150",
+   "bookUrl": "https://www.qidian.com/book/1039689097/",
+   "metricLabel": "收藏",
+   "metric": 995980,
+   "metricText": "995980"
   },
   {
    "rank": 4,
@@ -415,28 +415,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/174075/150",
    "bookUrl": "https://www.qidian.com/book/174075/",
    "metricLabel": "收藏",
-   "metric": 982715,
-   "metricText": "982715"
+   "metric": 984559,
+   "metricText": "984559"
   },
   {
    "rank": 5,
-   "bid": "1039689097",
-   "title": "1979黄金时代",
-   "author": "睡觉会变白",
-   "category": "都市",
-   "subCategory": "都市生活",
-   "status": "连载",
-   "intro": "这还是一个有点怀旧的故事，嗯………………",
-   "latestChapter": "第1466章 谈判",
-   "updateTime": "2026-10-10 12:12",
-   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1039689097/150",
-   "bookUrl": "https://www.qidian.com/book/1039689097/",
-   "metricLabel": "收藏",
-   "metric": 968937,
-   "metricText": "968937"
-  },
-  {
-   "rank": 6,
    "bid": "1033893441",
    "title": "国民法医",
    "author": "志鸟村",
@@ -449,45 +432,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1033893441/150",
    "bookUrl": "https://www.qidian.com/book/1033893441/",
    "metricLabel": "收藏",
-   "metric": 885143,
-   "metricText": "885143"
+   "metric": 888083,
+   "metricText": "888083"
   },
   {
-   "rank": 7,
-   "bid": "1022282526",
-   "title": "全职艺术家",
-   "author": "我最白",
-   "category": "都市",
-   "subCategory": "娱乐明星",
-   "status": "完本",
-   "intro": "“音乐、影视、绘画、书法、雕塑、文学……”“你都懂？”“略知一二。”“都会一点的意思？”“嗯，都会亿点的意思。”怀揣系统...",
-   "latestChapter": "新书《文娱：你们的皇帝回来了》",
-   "updateTime": "2025-11-12 17:03",
-   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1022282526/150",
-   "bookUrl": "https://www.qidian.com/book/1022282526/",
-   "metricLabel": "收藏",
-   "metric": 828928,
-   "metricText": "828928"
-  },
-  {
-   "rank": 8,
-   "bid": "1040790581",
-   "title": "刚准备高考，离婚逆袭系统来了",
-   "author": "七月封阳",
-   "category": "都市",
-   "subCategory": "都市生活",
-   "status": "完本",
-   "intro": "【三万五千均校园日常恋爱文】人在高三，离婚逆袭系统早到二十年。【三十八岁，你婚姻失败，站在不惑之年十字路口，想起了少年时...",
-   "latestChapter": "番外： 雪后天晴",
-   "updateTime": "2026-10-12 21:57",
-   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1040790581/150",
-   "bookUrl": "https://www.qidian.com/book/1040790581/",
-   "metricLabel": "收藏",
-   "metric": 823396,
-   "metricText": "823396"
-  },
-  {
-   "rank": 9,
+   "rank": 6,
    "bid": "1044896207",
    "title": "以神通之名",
    "author": "猪心虾仁",
@@ -495,154 +444,217 @@
    "subCategory": "都市异能",
    "status": "连载",
    "intro": "农历3230年大灾变爆发，人类从世界霸主位置跌落，神州成为人类最后的自留地。3255年，武侯陆昭正在接受调查。“按理说，...",
-   "latestChapter": "第691章黄金精神最强大的战士！（八千）",
-   "updateTime": "2026-10-13 01:14",
+   "latestChapter": "第763章 苏老二是忠臣",
+   "updateTime": "2026-12-29 23:33",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1044896207/150",
    "bookUrl": "https://www.qidian.com/book/1044896207/",
    "metricLabel": "收藏",
-   "metric": 800284,
-   "metricText": "800284"
+   "metric": 837889,
+   "metricText": "837889"
   },
   {
-   "rank": 10,
+   "rank": 7,
+   "bid": "1040790581",
+   "title": "刚准备高考，离婚逆袭系统来了",
+   "author": "七月封阳",
+   "category": "都市",
+   "subCategory": "都市生活",
+   "status": "完本",
+   "intro": "【三万五千均校园日常恋爱文】人在高三，离婚逆袭系统早到二十年。【三十八岁，你婚姻失败，站在不惑之年十字路口，想起了少年时...",
+   "latestChapter": "番外： 红檐上雪",
+   "updateTime": "2026-12-30 02:11",
+   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1040790581/150",
+   "bookUrl": "https://www.qidian.com/book/1040790581/",
+   "metricLabel": "收藏",
+   "metric": 835128,
+   "metricText": "835128"
+  },
+  {
+   "rank": 8,
+   "bid": "1022282526",
+   "title": "全职艺术家",
+   "author": "我最白",
+   "category": "都市",
+   "subCategory": "娱乐明星",
+   "status": "完本",
+   "intro": "“音乐、影视、绘画、书法、雕塑、文学……”“你都懂？”“略知一二。”“都会一点的意思？”“嗯，都会亿点的意思。”怀揣系统...",
+   "latestChapter": "新书《盛世星光》",
+   "updateTime": "2026-12-01 09:27",
+   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1022282526/150",
+   "bookUrl": "https://www.qidian.com/book/1022282526/",
+   "metricLabel": "收藏",
+   "metric": 830797,
+   "metricText": "830797"
+  },
+  {
+   "rank": 9,
    "bid": "1034727274",
    "title": "重回1982小渔村",
    "author": "米饭的米",
    "category": "都市",
    "subCategory": "都市生活",
    "status": "完本",
-   "intro": "3万5均定年代赶海文同名漫剧《重回1982小渔村》8月7号已上线红果！希望大家多多支持！【年代文日常，赶海种田，养娃，家...",
+   "intro": "新书《1980潮起潮落》已发～总订阅6300万年代赶海文同名漫剧《重回1982小渔村》8月7号已上线红果！希望大家多多支...",
    "latestChapter": "新书《1980潮起潮落》已发～",
    "updateTime": "2026-08-24 11:21",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1034727274/150",
    "bookUrl": "https://www.qidian.com/book/1034727274/",
    "metricLabel": "收藏",
-   "metric": 794873,
-   "metricText": "794873"
+   "metric": 798683,
+   "metricText": "798683"
+  },
+  {
+   "rank": 10,
+   "bid": "1024722226",
+   "title": "这个诅咒太棒了",
+   "author": "三行的书",
+   "category": "都市",
+   "subCategory": "都市生活",
+   "status": "连载",
+   "intro": "陈宇穿越到高武世界，却被“世界意志”判定为入侵者，施加了诅咒。【诅咒效果：状态反转】【修行中：劲气-1、-2、-1、-1...",
+   "latestChapter": "第一章 唯一超凡（上）",
+   "updateTime": "2022-10-21 20:24",
+   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1024722226/150",
+   "bookUrl": "https://www.qidian.com/book/1024722226/",
+   "metricLabel": "收藏",
+   "metric": 765106,
+   "metricText": "765106"
   }
  ],
  "trend": {
-  "new_books": [],
-  "new_count": 0,
-  "dropped_books": [],
-  "dropped_count": 0,
+  "new_books": [
+   {
+    "rank": 30,
+    "title": "这个诅咒太棒了",
+    "author": "三行的书",
+    "subCategory": "都市生活"
+   }
+  ],
+  "new_count": 1,
+  "dropped_books": [
+   {
+    "title": "捞尸人",
+    "subCategory": "异术超能"
+   }
+  ],
+  "dropped_count": 1,
   "top_movers": [
    {
-    "rank": 1,
-    "title": "捞尸人",
-    "author": "纯洁滴小龙",
-    "rankChange": 0,
-    "metric": 11996167,
-    "metricGrowth": 17704,
+    "rank": 5,
+    "title": "我真没想重生啊",
+    "author": "柳岸花又明",
+    "rankChange": 3,
+    "metric": 4064733,
+    "metricGrowth": 71823,
     "metricLabel": "收藏",
-    "momentum": 0.1
+    "momentum": 7.3
    },
    {
-    "rank": 17,
+    "rank": 16,
     "title": "重生高考前99天",
     "author": "柳岸花又明",
-    "rankChange": 0,
-    "metric": 1556883,
-    "metricGrowth": 1094,
+    "rankChange": 1,
+    "metric": 1624822,
+    "metricGrowth": 67939,
     "metricLabel": "收藏",
-    "momentum": 0.1
+    "momentum": 4.8
+   },
+   {
+    "rank": 10,
+    "title": "大王饶命",
+    "author": "会说话的肘子",
+    "rankChange": 2,
+    "metric": 2268015,
+    "metricGrowth": 21299,
+    "metricLabel": "收藏",
+    "momentum": 4.7
    },
    {
     "rank": 2,
-    "title": "修真聊天群（聊天群的日常生活）",
-    "author": "圣骑士的传说",
-    "rankChange": 0,
-    "metric": 9499176,
-    "metricGrowth": 58,
-    "metricLabel": "收藏",
-    "momentum": 0.0
-   },
-   {
-    "rank": 3,
     "title": "夜的命名术",
     "author": "会说话的肘子",
-    "rankChange": 0,
-    "metric": 7315135,
-    "metricGrowth": 2836,
+    "rankChange": 1,
+    "metric": 7543566,
+    "metricGrowth": 228431,
     "metricLabel": "收藏",
-    "momentum": 0.0
+    "momentum": 4.1
    },
    {
     "rank": 4,
-    "title": "离婚后前妻成了债主",
-    "author": "啊欢",
-    "rankChange": 0,
-    "metric": 6296145,
-    "metricGrowth": 16,
-    "metricLabel": "收藏",
-    "momentum": 0.0
-   },
-   {
-    "rank": 5,
     "title": "都重生了谁谈恋爱啊",
     "author": "错哪儿了",
-    "rankChange": 0,
-    "metric": 5445164,
-    "metricGrowth": 1539,
+    "rankChange": 1,
+    "metric": 5583193,
+    "metricGrowth": 138029,
     "metricLabel": "收藏",
-    "momentum": 0.0
+    "momentum": 3.8
    },
    {
-    "rank": 6,
-    "title": "万族之劫",
-    "author": "老鹰吃小鸡",
-    "rankChange": 0,
-    "metric": 4030326,
-    "metricGrowth": 83,
+    "rank": 17,
+    "title": "温暖的季风",
+    "author": "夜影恋姬",
+    "rankChange": 1,
+    "metric": 1473546,
+    "metricGrowth": 20082,
     "metricLabel": "收藏",
-    "momentum": 0.0
+    "momentum": 3.0
    },
    {
-    "rank": 7,
-    "title": "深空彼岸",
-    "author": "辰东",
-    "rankChange": 0,
-    "metric": 3993102,
-    "metricGrowth": 100,
+    "rank": 8,
+    "title": "第一序列",
+    "author": "会说话的肘子",
+    "rankChange": 1,
+    "metric": 3411216,
+    "metricGrowth": 14187,
     "metricLabel": "收藏",
-    "momentum": 0.0
+    "momentum": 2.3
+   },
+   {
+    "rank": 13,
+    "title": "逼我重生是吧",
+    "author": "幼儿园一把手",
+    "rankChange": 1,
+    "metric": 1900257,
+    "metricGrowth": 7706,
+    "metricLabel": "收藏",
+    "momentum": 2.3
    }
   ],
   "metric_growth": [
    {
-    "title": "捞尸人",
-    "growth": 17704
-   },
-   {
     "title": "夜的命名术",
-    "growth": 2836
+    "growth": 228431
    },
    {
     "title": "都重生了谁谈恋爱啊",
-    "growth": 1539
-   },
-   {
-    "title": "重生高考前99天",
-    "growth": 1094
+    "growth": 138029
    },
    {
     "title": "我真没想重生啊",
-    "growth": 1033
+    "growth": 71823
    },
    {
-    "title": "大王饶命",
-    "growth": 578
+    "title": "重生高考前99天",
+    "growth": 67939
    },
    {
     "title": "以神通之名",
-    "growth": 398
+    "growth": 37605
    },
    {
-    "title": "刚准备高考，离婚逆袭系统来了",
-    "growth": 179
+    "title": "1979黄金时代",
+    "growth": 27043
+   },
+   {
+    "title": "大王饶命",
+    "growth": 21299
+   },
+   {
+    "title": "温暖的季风",
+    "growth": 20082
    }
   ],
   "first_day": false,
-  "summary": "【VIP收藏榜·都市】《捞尸人》动能 0.1 分领跑；《捞尸人》指标 +17704。"
+  "summary": "【VIP收藏榜·都市】1 本新上榜；1 本掉榜；《我真没想重生啊》动能 7.3 分领跑；《夜的命名术》指标 +228431。"
  }
 }

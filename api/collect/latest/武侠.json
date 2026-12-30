@@ -1,5 +1,5 @@
 {
- "date": "2026-10-13",
+ "date": "2026-12-30",
  "board": {
   "slug": "collect",
   "name": "收藏榜",
@@ -24,8 +24,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1032569010/150",
    "bookUrl": "https://www.qidian.com/book/1032569010/",
    "metricLabel": "收藏",
-   "metric": 2032077,
-   "metricText": "2032077"
+   "metric": 2034930,
+   "metricText": "2034930"
   },
   {
    "rank": 2,
@@ -41,8 +41,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1321320/150",
    "bookUrl": "https://www.qidian.com/book/1321320/",
    "metricLabel": "收藏",
-   "metric": 957720,
-   "metricText": "957720"
+   "metric": 964880,
+   "metricText": "964880"
   },
   {
    "rank": 3,
@@ -58,8 +58,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1023502814/150",
    "bookUrl": "https://www.qidian.com/book/1023502814/",
    "metricLabel": "收藏",
-   "metric": 913914,
-   "metricText": "913914"
+   "metric": 914657,
+   "metricText": "914657"
   },
   {
    "rank": 4,
@@ -75,8 +75,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1031111253/150",
    "bookUrl": "https://www.qidian.com/book/1031111253/",
    "metricLabel": "收藏",
-   "metric": 623780,
-   "metricText": "623780"
+   "metric": 623943,
+   "metricText": "623943"
   },
   {
    "rank": 5,
@@ -92,8 +92,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/2389275/150",
    "bookUrl": "https://www.qidian.com/book/2389275/",
    "metricLabel": "收藏",
-   "metric": 574176,
-   "metricText": "574176"
+   "metric": 584023,
+   "metricText": "584023"
   },
   {
    "rank": 6,
@@ -109,8 +109,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1043632678/150",
    "bookUrl": "https://www.qidian.com/book/1043632678/",
    "metricLabel": "收藏",
-   "metric": 551066,
-   "metricText": "551066"
+   "metric": 553464,
+   "metricText": "553464"
   },
   {
    "rank": 7,
@@ -126,8 +126,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1010968945/150",
    "bookUrl": "https://www.qidian.com/book/1010968945/",
    "metricLabel": "收藏",
-   "metric": 548333,
-   "metricText": "548333"
+   "metric": 549886,
+   "metricText": "549886"
   },
   {
    "rank": 8,
@@ -143,8 +143,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1033576176/150",
    "bookUrl": "https://www.qidian.com/book/1033576176/",
    "metricLabel": "收藏",
-   "metric": 500301,
-   "metricText": "500301"
+   "metric": 500184,
+   "metricText": "500184"
   },
   {
    "rank": 9,
@@ -155,13 +155,13 @@
    "subCategory": "武侠幻想",
    "status": "连载",
    "intro": "江湖路上走走停停翻开年少漂泊的回忆如今走过这世间，万般留恋峰吹起了从前",
-   "latestChapter": "第一百五十二章 绝招（下）",
-   "updateTime": "2026-10-12 18:57",
+   "latestChapter": "第一百七十八章 真假绝顶（下）",
+   "updateTime": "2026-12-29 21:48",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1017371184/150",
    "bookUrl": "https://www.qidian.com/book/1017371184/",
    "metricLabel": "收藏",
-   "metric": 471079,
-   "metricText": "471079"
+   "metric": 477891,
+   "metricText": "477891"
   },
   {
    "rank": 10,
@@ -177,11 +177,28 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1003123274/150",
    "bookUrl": "https://www.qidian.com/book/1003123274/",
    "metricLabel": "收藏",
-   "metric": 468213,
-   "metricText": "468213"
+   "metric": 469850,
+   "metricText": "469850"
   },
   {
    "rank": 11,
+   "bid": "1052068699",
+   "title": "沧星宗",
+   "author": "我吃西红柿",
+   "category": "武侠",
+   "subCategory": "武侠幻想",
+   "status": "连载",
+   "intro": "武者，能以一敌百，乃至以一敌千。力可掷象，快若闪电，并且还能延长寿命！天下间无数英才投身武道，经过一代代积累，创出无数惊...",
+   "latestChapter": "欢迎收藏",
+   "updateTime": "2026-12-25 13:50",
+   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1052068699/150",
+   "bookUrl": "https://www.qidian.com/book/1052068699/",
+   "metricLabel": "收藏",
+   "metric": 422041,
+   "metricText": "422041"
+  },
+  {
+   "rank": 12,
    "bid": "1042428486",
    "title": "八小时工作制的朝廷鹰犬",
    "author": "乐事薯片黄瓜味",
@@ -189,16 +206,16 @@
    "subCategory": "武侠幻想",
    "status": "连载",
    "intro": "“是你！”步入客栈的江湖高手骇然变色，旋即面如死灰。“没想到，今日要落到你这朝廷鹰犬的手里！”李淼夹起一筷子牛肉，抿了一...",
-   "latestChapter": "番外-金刚",
-   "updateTime": "2026-08-20 22:51",
+   "latestChapter": "番外-关于“复仇”这件小事（上）——安梓杨过去篇",
+   "updateTime": "2026-12-29 00:28",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1042428486/150",
    "bookUrl": "https://www.qidian.com/book/1042428486/",
    "metricLabel": "收藏",
-   "metric": 349237,
-   "metricText": "349237"
+   "metric": 347935,
+   "metricText": "347935"
   },
   {
-   "rank": 12,
+   "rank": 13,
    "bid": "1001827159",
    "title": "侠行天下",
    "author": "zhttty",
@@ -211,11 +228,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1001827159/150",
    "bookUrl": "https://www.qidian.com/book/1001827159/",
    "metricLabel": "收藏",
-   "metric": 340766,
-   "metricText": "340766"
+   "metric": 341114,
+   "metricText": "341114"
   },
   {
-   "rank": 13,
+   "rank": 14,
    "bid": "3129273",
    "title": "逍遥派",
    "author": "白马出淤泥",
@@ -228,11 +245,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/3129273/150",
    "bookUrl": "https://www.qidian.com/book/3129273/",
    "metricLabel": "收藏",
-   "metric": 340540,
-   "metricText": "340540"
+   "metric": 340475,
+   "metricText": "340475"
   },
   {
-   "rank": 14,
+   "rank": 15,
    "bid": "3683496",
    "title": "白袍总管",
    "author": "萧舒",
@@ -245,11 +262,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/3683496/150",
    "bookUrl": "https://www.qidian.com/book/3683496/",
    "metricLabel": "收藏",
-   "metric": 336302,
-   "metricText": "336302"
+   "metric": 336553,
+   "metricText": "336553"
   },
   {
-   "rank": 15,
+   "rank": 16,
    "bid": "1031623089",
    "title": "武林神话：从迎娶江玉燕开始",
    "author": "江户川东南",
@@ -262,11 +279,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1031623089/150",
    "bookUrl": "https://www.qidian.com/book/1031623089/",
    "metricLabel": "收藏",
-   "metric": 298528,
-   "metricText": "298528"
+   "metric": 298348,
+   "metricText": "298348"
   },
   {
-   "rank": 16,
+   "rank": 17,
    "bid": "1036862774",
    "title": "武侠：开局获得一甲子内力！",
    "author": "落魄的小纯洁",
@@ -279,11 +296,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1036862774/150",
    "bookUrl": "https://www.qidian.com/book/1036862774/",
    "metricLabel": "收藏",
-   "metric": 285538,
-   "metricText": "285538"
+   "metric": 285947,
+   "metricText": "285947"
   },
   {
-   "rank": 17,
+   "rank": 18,
    "bid": "1029911179",
    "title": "我有一座气运祭坛",
    "author": "叮叮小石头",
@@ -296,11 +313,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1029911179/150",
    "bookUrl": "https://www.qidian.com/book/1029911179/",
    "metricLabel": "收藏",
-   "metric": 255001,
-   "metricText": "255001"
+   "metric": 255312,
+   "metricText": "255312"
   },
   {
-   "rank": 18,
+   "rank": 19,
    "bid": "1022057056",
    "title": "教主的退休日常",
    "author": "云山青",
@@ -313,28 +330,45 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1022057056/150",
    "bookUrl": "https://www.qidian.com/book/1022057056/",
    "metricLabel": "收藏",
-   "metric": 238277,
-   "metricText": "238277"
+   "metric": 238364,
+   "metricText": "238364"
   },
   {
-   "rank": 19,
+   "rank": 20,
    "bid": "1042506551",
    "title": "大宋为王十三年，方知是天龙",
    "author": "幽燕倦客",
    "category": "武侠",
    "subCategory": "武侠幻想",
    "status": "完本",
-   "intro": "穿越大宋神宗第八子，哲宗皇帝的弟弟，赵倜有点烦。此刻距离五路伐夏已经过去十二年，距离太皇太后高滔滔薨世不足一载。七年之后...",
-   "latestChapter": "完本感言，关于新书，感谢大家",
-   "updateTime": "2026-05-01 02:09",
+   "intro": "（新书《大宋为王十三年，方知是神雕》已发，欢迎大家光临）穿越大宋神宗第八子，哲宗皇帝的弟弟，赵倜有点烦。此刻距离五路伐夏...",
+   "latestChapter": "新书《大宋为王十三年，方知是神雕》已发",
+   "updateTime": "2026-12-15 12:41",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1042506551/150",
    "bookUrl": "https://www.qidian.com/book/1042506551/",
    "metricLabel": "收藏",
-   "metric": 233283,
-   "metricText": "233283"
+   "metric": 235743,
+   "metricText": "235743"
   },
   {
-   "rank": 20,
+   "rank": 1,
+   "bid": "1047291081",
+   "title": "灭门夜，我易筋经大圆满！",
+   "author": "落魄的小纯洁",
+   "category": "武侠",
+   "subCategory": "武侠幻想",
+   "status": "完本",
+   "intro": "方书文穿越武侠世界，饱经风霜十九年，拼尽一切努力，却无缘武功大成，只能成为周家的一个小小护院武师。却不想由此激活了护卫系...",
+   "latestChapter": "完本喽~~",
+   "updateTime": "2026-11-14 18:03",
+   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1047291081/150",
+   "bookUrl": "https://www.qidian.com/book/1047291081/",
+   "metricLabel": "收藏",
+   "metric": 233012,
+   "metricText": "233012"
+  },
+  {
+   "rank": 2,
    "bid": "1048625813",
    "title": "开局相亲女神捕，获独孤九剑",
    "author": "今日问道",
@@ -342,33 +376,33 @@
    "subCategory": "武侠幻想",
    "status": "连载",
    "intro": "怎么满江湖都是前女友了呢？顾观棋穿越到武侠世界，获得【相亲系统】。只要相亲就可以获得各种武林绝学，且直接臻至圆满之境。从...",
-   "latestChapter": "第十章 ：观棋战轩辕",
-   "updateTime": "2026-10-13 06:30",
+   "latestChapter": "本书有个同人文，大家可以看看",
+   "updateTime": "2026-10-30 14:30",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1048625813/150",
    "bookUrl": "https://www.qidian.com/book/1048625813/",
    "metricLabel": "收藏",
-   "metric": 221076,
-   "metricText": "221076"
+   "metric": 227003,
+   "metricText": "227003"
   },
   {
-   "rank": 1,
+   "rank": 3,
    "bid": "1045445836",
    "title": "人在峨眉，开局获取金色词条",
    "author": "黑白大团子",
    "category": "武侠",
    "subCategory": "传统武侠",
    "status": "完本",
-   "intro": "都说“武当好，少林棒，明教圣火焚江洋”。可在顾少安看来，只看武功和名声就要选择加入的门派，简直肤浅。拜师门派，荣辱与共，...",
-   "latestChapter": "完本感言",
-   "updateTime": "2026-09-08 00:01",
+   "intro": "新书：《人在武当，开局获取顶级被动》有兴趣的朋友可以去看看！都说“武当好，少林棒，明教圣火焚江洋”。可在顾少安看来，只看...",
+   "latestChapter": "新书《人在武当，开局获取顶级被动》",
+   "updateTime": "2026-11-09 15:47",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1045445836/150",
    "bookUrl": "https://www.qidian.com/book/1045445836/",
    "metricLabel": "收藏",
-   "metric": 214878,
-   "metricText": "214878"
+   "metric": 214341,
+   "metricText": "214341"
   },
   {
-   "rank": 2,
+   "rank": 4,
    "bid": "1026757531",
    "title": "从县令开始的签到生活",
    "author": "滴水淹城",
@@ -381,28 +415,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1026757531/150",
    "bookUrl": "https://www.qidian.com/book/1026757531/",
    "metricLabel": "收藏",
-   "metric": 213304,
-   "metricText": "213304"
+   "metric": 213306,
+   "metricText": "213306"
   },
   {
-   "rank": 3,
-   "bid": "1047291081",
-   "title": "灭门夜，我易筋经大圆满！",
-   "author": "落魄的小纯洁",
-   "category": "武侠",
-   "subCategory": "武侠幻想",
-   "status": "连载",
-   "intro": "方书文穿越武侠世界，饱经风霜十九年，拼尽一切努力，却无缘武功大成，只能成为周家的一个小小护院武师。却不想由此激活了护卫系...",
-   "latestChapter": "第五百四十章 故旧",
-   "updateTime": "2026-10-12 18:01",
-   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1047291081/150",
-   "bookUrl": "https://www.qidian.com/book/1047291081/",
-   "metricLabel": "收藏",
-   "metric": 211712,
-   "metricText": "211712"
-  },
-  {
-   "rank": 4,
+   "rank": 5,
    "bid": "1043026487",
    "title": "瞎子捉刀人：开局满级九阳神功",
    "author": "今日问道",
@@ -415,11 +432,28 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1043026487/150",
    "bookUrl": "https://www.qidian.com/book/1043026487/",
    "metricLabel": "收藏",
-   "metric": 207041,
-   "metricText": "207041"
+   "metric": 206849,
+   "metricText": "206849"
   },
   {
-   "rank": 5,
+   "rank": 6,
+   "bid": "1046497842",
+   "title": "拳之下",
+   "author": "厌三途",
+   "category": "武侠",
+   "subCategory": "国术无双",
+   "status": "连载",
+   "intro": "武功者为何？力之奋也。武侠者为何？意气之奋也。……抬脚论输赢，拳下定生死。“在下练幽明，领教了！”",
+   "latestChapter": "826、七世归一",
+   "updateTime": "2026-12-30 02:03",
+   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1046497842/150",
+   "bookUrl": "https://www.qidian.com/book/1046497842/",
+   "metricLabel": "收藏",
+   "metric": 205591,
+   "metricText": "205591"
+  },
+  {
+   "rank": 7,
    "bid": "1043285370",
    "title": "剑啸灵霄",
    "author": "流浪的蛤蟆",
@@ -432,11 +466,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1043285370/150",
    "bookUrl": "https://www.qidian.com/book/1043285370/",
    "metricLabel": "收藏",
-   "metric": 204105,
-   "metricText": "204105"
+   "metric": 203047,
+   "metricText": "203047"
   },
   {
-   "rank": 6,
+   "rank": 8,
    "bid": "20117",
    "title": "不死不灭",
    "author": "辰东",
@@ -449,11 +483,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/20117/150",
    "bookUrl": "https://www.qidian.com/book/20117/",
    "metricLabel": "收藏",
-   "metric": 201791,
-   "metricText": "201791"
+   "metric": 202546,
+   "metricText": "202546"
   },
   {
-   "rank": 7,
+   "rank": 9,
    "bid": "1038034045",
    "title": "桃李春风一杯酒",
    "author": "小楼听风云",
@@ -466,28 +500,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1038034045/150",
    "bookUrl": "https://www.qidian.com/book/1038034045/",
    "metricLabel": "收藏",
-   "metric": 197654,
-   "metricText": "197654"
+   "metric": 197552,
+   "metricText": "197552"
   },
   {
-   "rank": 8,
-   "bid": "1046497842",
-   "title": "拳之下",
-   "author": "厌三途",
-   "category": "武侠",
-   "subCategory": "国术无双",
-   "status": "连载",
-   "intro": "武功者为何？力之奋也。武侠者为何？意气之奋也。……抬脚论输赢，拳下定生死。“在下练幽明，领教了！”",
-   "latestChapter": "690、古婵，孔家",
-   "updateTime": "2026-10-12 23:58",
-   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1046497842/150",
-   "bookUrl": "https://www.qidian.com/book/1046497842/",
-   "metricLabel": "收藏",
-   "metric": 193332,
-   "metricText": "193332"
-  },
-  {
-   "rank": 9,
+   "rank": 10,
    "bid": "1031584565",
    "title": "无限辉煌图卷",
    "author": "温茶米酒",
@@ -495,154 +512,149 @@
    "subCategory": "武侠幻想",
    "status": "完本",
    "intro": "神道魔法百界族，异能武斗狂歌度。魑魅魍魉机械怪，无限天地迎面来。这里是，主神空间的全新纪元。世界聚散如群星，谁能辉煌如日...",
-   "latestChapter": "新书《噬恶演武，诸天除魔》已发",
-   "updateTime": "2025-02-19 16:18",
+   "latestChapter": "新书《行走诸天的反贼》已发",
+   "updateTime": "2026-10-26 17:13",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1031584565/150",
    "bookUrl": "https://www.qidian.com/book/1031584565/",
    "metricLabel": "收藏",
-   "metric": 191520,
-   "metricText": "191520"
-  },
-  {
-   "rank": 10,
-   "bid": "1028461675",
-   "title": "横推诸天从风云开始",
-   "author": "天帝大人",
-   "category": "武侠",
-   "subCategory": "武侠幻想",
-   "status": "完本",
-   "intro": "苏离得万界珠，穿越永生大世界。风云天下，大唐仙剑。轩辕蜀山，洪荒遮天。帝尊神墓，仙逆求魔。完美莽荒，人道至尊。……这是苏...",
-   "latestChapter": "新书《同时穿越：我在诸天证道尊》上架了！",
-   "updateTime": "2025-06-20 16:46",
-   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1028461675/150",
-   "bookUrl": "https://www.qidian.com/book/1028461675/",
-   "metricLabel": "收藏",
-   "metric": 187585,
-   "metricText": "187585"
+   "metric": 192120,
+   "metricText": "192120"
   }
  ],
  "trend": {
-  "new_books": [],
-  "new_count": 0,
-  "dropped_books": [],
-  "dropped_count": 0,
+  "new_books": [
+   {
+    "rank": 11,
+    "title": "沧星宗",
+    "author": "我吃西红柿",
+    "subCategory": "武侠幻想"
+   }
+  ],
+  "new_count": 1,
+  "dropped_books": [
+   {
+    "title": "横推诸天从风云开始",
+    "subCategory": "武侠幻想"
+   }
+  ],
+  "dropped_count": 1,
   "top_movers": [
    {
-    "rank": 20,
-    "title": "开局相亲女神捕，获独孤九剑",
-    "author": "今日问道",
+    "rank": 5,
+    "title": "死人经",
+    "author": "冰临神下",
     "rankChange": 0,
-    "metric": 221076,
-    "metricGrowth": 207,
+    "metric": 584023,
+    "metricGrowth": 9847,
     "metricLabel": "收藏",
-    "momentum": 0.1
+    "momentum": 1.2
    },
    {
-    "rank": 1,
-    "title": "武侠：开局奖励满级神功",
-    "author": "落魄的小纯洁",
+    "rank": 9,
+    "title": "盖世双谐",
+    "author": "三天两觉",
     "rankChange": 0,
-    "metric": 2032077,
-    "metricGrowth": 53,
+    "metric": 477891,
+    "metricGrowth": 6812,
     "metricLabel": "收藏",
-    "momentum": 0.0
+    "momentum": 1.1
    },
    {
     "rank": 2,
     "title": "九鼎记",
     "author": "我吃西红柿",
     "rankChange": 0,
-    "metric": 957720,
-    "metricGrowth": 71,
+    "metric": 964880,
+    "metricGrowth": 7160,
     "metricLabel": "收藏",
-    "momentum": 0.0
-   },
-   {
-    "rank": 3,
-    "title": "金刚不坏大寨主",
-    "author": "佳男",
-    "rankChange": 0,
-    "metric": 913914,
-    "metricGrowth": -7,
-    "metricLabel": "收藏",
-    "momentum": -0.0
-   },
-   {
-    "rank": 4,
-    "title": "诸天从陆小凤开始",
-    "author": "柳风折",
-    "rankChange": 0,
-    "metric": 623780,
-    "metricGrowth": 2,
-    "metricLabel": "收藏",
-    "momentum": 0.0
-   },
-   {
-    "rank": 5,
-    "title": "死人经",
-    "author": "冰临神下",
-    "rankChange": 0,
-    "metric": 574176,
-    "metricGrowth": 154,
-    "metricLabel": "收藏",
-    "momentum": 0.0
+    "momentum": 0.6
    },
    {
     "rank": 6,
     "title": "剑出大唐",
     "author": "一片苏叶",
     "rankChange": 0,
-    "metric": 551066,
-    "metricGrowth": 48,
+    "metric": 553464,
+    "metricGrowth": 2398,
     "metricLabel": "收藏",
-    "momentum": 0.0
+    "momentum": 0.3
+   },
+   {
+    "rank": 10,
+    "title": "最强boss系统",
+    "author": "封七月",
+    "rankChange": 0,
+    "metric": 469850,
+    "metricGrowth": 1637,
+    "metricLabel": "收藏",
+    "momentum": 0.3
    },
    {
     "rank": 7,
     "title": "拜见教主大人",
     "author": "封七月",
     "rankChange": 0,
-    "metric": 548333,
-    "metricGrowth": 30,
+    "metric": 549886,
+    "metricGrowth": 1553,
     "metricLabel": "收藏",
-    "momentum": 0.0
+    "momentum": 0.2
+   },
+   {
+    "rank": 1,
+    "title": "武侠：开局奖励满级神功",
+    "author": "落魄的小纯洁",
+    "rankChange": 0,
+    "metric": 2034930,
+    "metricGrowth": 2853,
+    "metricLabel": "收藏",
+    "momentum": 0.1
+   },
+   {
+    "rank": 3,
+    "title": "金刚不坏大寨主",
+    "author": "佳男",
+    "rankChange": 0,
+    "metric": 914657,
+    "metricGrowth": 743,
+    "metricLabel": "收藏",
+    "momentum": 0.1
    }
   ],
   "metric_growth": [
    {
     "title": "灭门夜，我易筋经大圆满！",
-    "growth": 466
-   },
-   {
-    "title": "开局相亲女神捕，获独孤九剑",
-    "growth": 207
-   },
-   {
-    "title": "死人经",
-    "growth": 154
+    "growth": 21300
    },
    {
     "title": "拳之下",
-    "growth": 94
+    "growth": 12259
+   },
+   {
+    "title": "死人经",
+    "growth": 9847
    },
    {
     "title": "九鼎记",
-    "growth": 71
-   },
-   {
-    "title": "武侠：开局奖励满级神功",
-    "growth": 53
-   },
-   {
-    "title": "剑出大唐",
-    "growth": 48
+    "growth": 7160
    },
    {
     "title": "盖世双谐",
-    "growth": 46
+    "growth": 6812
+   },
+   {
+    "title": "开局相亲女神捕，获独孤九剑",
+    "growth": 5927
+   },
+   {
+    "title": "武侠：开局奖励满级神功",
+    "growth": 2853
+   },
+   {
+    "title": "大宋为王十三年，方知是天龙",
+    "growth": 2460
    }
   ],
   "first_day": false,
-  "summary": "【收藏榜·武侠】《开局相亲女神捕，获独孤九剑》动能 0.1 分领跑；《灭门夜，我易筋经大圆满！》指标 +466。"
+  "summary": "【收藏榜·武侠】1 本新上榜；1 本掉榜；《死人经》动能 1.2 分领跑；《灭门夜，我易筋经大圆满！》指标 +21300。"
  }
 }

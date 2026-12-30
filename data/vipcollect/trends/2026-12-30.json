@@ -1,0 +1,3432 @@
+{
+ "date": "2026-12-30",
+ "slug": "vipcollect",
+ "board": {
+  "slug": "vipcollect",
+  "name": "VIP收藏榜",
+  "channel": "male",
+  "group": "paid",
+  "group_label": "付费价值盘",
+  "metric": "VIP收藏"
+ },
+ "total_books": 420,
+ "trends": {
+  "全部": {
+   "new_books": [],
+   "new_count": 0,
+   "dropped_books": [],
+   "dropped_count": 0,
+   "top_movers": [
+    {
+     "rank": 14,
+     "title": "亏成首富从游戏开始-《年少有为》电视剧原著",
+     "author": "青衫取醉",
+     "rankChange": 5,
+     "metric": 6558198,
+     "metricGrowth": 1262628,
+     "metricLabel": "收藏",
+     "momentum": 18.6
+    },
+    {
+     "rank": 4,
+     "title": "捞尸人",
+     "author": "纯洁滴小龙",
+     "rankChange": 1,
+     "metric": 13526094,
+     "metricGrowth": 1529927,
+     "metricLabel": "收藏",
+     "momentum": 8.1
+    },
+    {
+     "rank": 3,
+     "title": "绍宋",
+     "author": "榴弹怕水",
+     "rankChange": 1,
+     "metric": 13862480,
+     "metricGrowth": 1486066,
+     "metricLabel": "收藏",
+     "momentum": 7.8
+    },
+    {
+     "rank": 5,
+     "title": "玄鉴仙族",
+     "author": "季越人",
+     "rankChange": 1,
+     "metric": 13173158,
+     "metricGrowth": 1228243,
+     "metricLabel": "收藏",
+     "momentum": 7.3
+    },
+    {
+     "rank": 10,
+     "title": "深海余烬",
+     "author": "远瞳",
+     "rankChange": 1,
+     "metric": 9877613,
+     "metricGrowth": 402473,
+     "metricLabel": "收藏",
+     "momentum": 4.7
+    },
+    {
+     "rank": 1,
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "rankChange": 0,
+     "metric": 22648990,
+     "metricGrowth": 1190859,
+     "metricLabel": "收藏",
+     "momentum": 3.4
+    },
+    {
+     "rank": 13,
+     "title": "夜的命名术",
+     "author": "会说话的肘子",
+     "rankChange": 0,
+     "metric": 7543566,
+     "metricGrowth": 228431,
+     "metricLabel": "收藏",
+     "momentum": 2.1
+    },
+    {
+     "rank": 9,
+     "title": "大奉打更人",
+     "author": "卖报小郎君",
+     "rankChange": 0,
+     "metric": 10634047,
+     "metricGrowth": 270294,
+     "metricLabel": "收藏",
+     "momentum": 1.8
+    }
+   ],
+   "metric_growth": [
+    {
+     "title": "捞尸人",
+     "growth": 1529927
+    },
+    {
+     "title": "绍宋",
+     "growth": 1486066
+    },
+    {
+     "title": "亏成首富从游戏开始-《年少有为》电视剧原著",
+     "growth": 1262628
+    },
+    {
+     "title": "玄鉴仙族",
+     "growth": 1228243
+    },
+    {
+     "title": "诡秘之主",
+     "growth": 1190859
+    },
+    {
+     "title": "深海余烬",
+     "growth": 402473
+    },
+    {
+     "title": "神秘复苏",
+     "growth": 353766
+    },
+    {
+     "title": "大奉打更人",
+     "growth": 270294
+    }
+   ],
+   "first_day": false,
+   "summary": "【VIP收藏榜·全部】《亏成首富从游戏开始-《年少有为》电视剧原著》动能 18.6 分领跑；《捞尸人》指标 +1529927。"
+  },
+  "玄幻": {
+   "new_books": [],
+   "new_count": 0,
+   "dropped_books": [],
+   "dropped_count": 0,
+   "top_movers": [
+    {
+     "rank": 1,
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "rankChange": 0,
+     "metric": 22648990,
+     "metricGrowth": 1190859,
+     "metricLabel": "收藏",
+     "momentum": 3.4
+    },
+    {
+     "rank": 8,
+     "title": "夜无疆",
+     "author": "辰东",
+     "rankChange": 0,
+     "metric": 3801008,
+     "metricGrowth": 136869,
+     "metricLabel": "收藏",
+     "momentum": 2.5
+    },
+    {
+     "rank": 5,
+     "title": "道诡异仙",
+     "author": "狐尾的笔",
+     "rankChange": 0,
+     "metric": 6247188,
+     "metricGrowth": 188500,
+     "metricLabel": "收藏",
+     "momentum": 2.1
+    },
+    {
+     "rank": 17,
+     "title": "苟在初圣魔门当人材",
+     "author": "鹤守月满池",
+     "rankChange": 0,
+     "metric": 1836243,
+     "metricGrowth": 53746,
+     "metricLabel": "收藏",
+     "momentum": 2.1
+    },
+    {
+     "rank": 16,
+     "title": "青山",
+     "author": "会说话的肘子",
+     "rankChange": 0,
+     "metric": 1957487,
+     "metricGrowth": 54635,
+     "metricLabel": "收藏",
+     "momentum": 2.0
+    },
+    {
+     "rank": 18,
+     "title": "武动乾坤",
+     "author": "天蚕土豆",
+     "rankChange": 0,
+     "metric": 1813840,
+     "metricGrowth": 36472,
+     "metricLabel": "收藏",
+     "momentum": 1.5
+    },
+    {
+     "rank": 20,
+     "title": "一世之尊",
+     "author": "爱潜水的乌贼",
+     "rankChange": 0,
+     "metric": 1754960,
+     "metricGrowth": 20081,
+     "metricLabel": "收藏",
+     "momentum": 0.9
+    },
+    {
+     "rank": 6,
+     "title": "宿命之环",
+     "author": "爱潜水的乌贼",
+     "rankChange": 0,
+     "metric": 4553836,
+     "metricGrowth": 44373,
+     "metricLabel": "收藏",
+     "momentum": 0.7
+    }
+   ],
+   "metric_growth": [
+    {
+     "title": "诡秘之主",
+     "growth": 1190859
+    },
+    {
+     "title": "道诡异仙",
+     "growth": 188500
+    },
+    {
+     "title": "夜无疆",
+     "growth": 136869
+    },
+    {
+     "title": "斗破苍穹",
+     "growth": 60196
+    },
+    {
+     "title": "青山",
+     "growth": 54635
+    },
+    {
+     "title": "苟在初圣魔门当人材",
+     "growth": 53746
+    },
+    {
+     "title": "宿命之环",
+     "growth": 44373
+    },
+    {
+     "title": "武动乾坤",
+     "growth": 36472
+    }
+   ],
+   "first_day": false,
+   "summary": "【VIP收藏榜·玄幻】《诡秘之主》动能 3.4 分领跑；《诡秘之主》指标 +1190859。"
+  },
+  "奇幻": {
+   "new_books": [
+    {
+     "rank": 25,
+     "title": "谁把遗言落这了？",
+     "author": "南山予鹿",
+     "subCategory": "现代魔法"
+    },
+    {
+     "rank": 29,
+     "title": "修仙的我却来到了巫师世界",
+     "author": "食草凯门鳄",
+     "subCategory": "史诗奇幻"
+    }
+   ],
+   "new_count": 2,
+   "dropped_books": [
+    {
+     "title": "霍格沃茨万事皆三",
+     "subCategory": "现代魔法"
+    },
+    {
+     "title": "天道方程式",
+     "subCategory": "史诗奇幻"
+    }
+   ],
+   "dropped_count": 2,
+   "top_movers": [
+    {
+     "rank": 12,
+     "title": "我的魔法没有上限！",
+     "author": "瑟瑟发抖梨花猫",
+     "rankChange": 7,
+     "metric": 525799,
+     "metricGrowth": 112830,
+     "metricLabel": "收藏",
+     "momentum": 23.2
+    },
+    {
+     "rank": 20,
+     "title": "我加载了神秘学面板",
+     "author": "雨中有秋云",
+     "rankChange": 0,
+     "metric": 414777,
+     "metricGrowth": 16474,
+     "metricLabel": "收藏",
+     "momentum": 2.7
+    },
+    {
+     "rank": 10,
+     "title": "这个地下城长蘑菇了",
+     "author": "生吃菌子",
+     "rankChange": 0,
+     "metric": 635142,
+     "metricGrowth": 13403,
+     "metricLabel": "收藏",
+     "momentum": 1.5
+    },
+    {
+     "rank": 11,
+     "title": "诡秘地海",
+     "author": "狐尾的笔",
+     "rankChange": 0,
+     "metric": 599057,
+     "metricGrowth": 9225,
+     "metricLabel": "收藏",
+     "momentum": 1.1
+    },
+    {
+     "rank": 4,
+     "title": "放开那个女巫",
+     "author": "二目",
+     "rankChange": 0,
+     "metric": 3148808,
+     "metricGrowth": 20032,
+     "metricLabel": "收藏",
+     "momentum": 0.5
+    },
+    {
+     "rank": 3,
+     "title": "天启预报",
+     "author": "风月",
+     "rankChange": 0,
+     "metric": 3148984,
+     "metricGrowth": 17295,
+     "metricLabel": "收藏",
+     "momentum": 0.4
+    },
+    {
+     "rank": 7,
+     "title": "酒神",
+     "author": "唐家三少",
+     "rankChange": 0,
+     "metric": 855523,
+     "metricGrowth": 3871,
+     "metricLabel": "收藏",
+     "momentum": 0.4
+    },
+    {
+     "rank": 1,
+     "title": "盘龙",
+     "author": "我吃西红柿",
+     "rankChange": 0,
+     "metric": 3643966,
+     "metricGrowth": 11053,
+     "metricLabel": "收藏",
+     "momentum": 0.2
+    }
+   ],
+   "metric_growth": [
+    {
+     "title": "我的魔法没有上限！",
+     "growth": 112830
+    },
+    {
+     "title": "放开那个女巫",
+     "growth": 20032
+    },
+    {
+     "title": "天启预报",
+     "growth": 17295
+    },
+    {
+     "title": "我加载了神秘学面板",
+     "growth": 16474
+    },
+    {
+     "title": "哥布林重度依赖",
+     "growth": 16140
+    },
+    {
+     "title": "这个地下城长蘑菇了",
+     "growth": 13403
+    },
+    {
+     "title": "钢铁火药和施法者",
+     "growth": 11942
+    },
+    {
+     "title": "盘龙",
+     "growth": 11053
+    }
+   ],
+   "first_day": false,
+   "summary": "【VIP收藏榜·奇幻】2 本新上榜；2 本掉榜；《我的魔法没有上限！》动能 23.2 分领跑；《我的魔法没有上限！》指标 +112830。"
+  },
+  "武侠": {
+   "new_books": [],
+   "new_count": 0,
+   "dropped_books": [],
+   "dropped_count": 0,
+   "top_movers": [
+    {
+     "rank": 5,
+     "title": "死人经",
+     "author": "冰临神下",
+     "rankChange": 0,
+     "metric": 584023,
+     "metricGrowth": 9847,
+     "metricLabel": "收藏",
+     "momentum": 1.2
+    },
+    {
+     "rank": 9,
+     "title": "盖世双谐",
+     "author": "三天两觉",
+     "rankChange": 0,
+     "metric": 477891,
+     "metricGrowth": 6812,
+     "metricLabel": "收藏",
+     "momentum": 1.1
+    },
+    {
+     "rank": 19,
+     "title": "大宋为王十三年，方知是天龙",
+     "author": "幽燕倦客",
+     "rankChange": 0,
+     "metric": 235743,
+     "metricGrowth": 2460,
+     "metricLabel": "收藏",
+     "momentum": 0.8
+    },
+    {
+     "rank": 2,
+     "title": "九鼎记",
+     "author": "我吃西红柿",
+     "rankChange": 0,
+     "metric": 964880,
+     "metricGrowth": 7160,
+     "metricLabel": "收藏",
+     "momentum": 0.6
+    },
+    {
+     "rank": 6,
+     "title": "剑出大唐",
+     "author": "一片苏叶",
+     "rankChange": 0,
+     "metric": 553464,
+     "metricGrowth": 2398,
+     "metricLabel": "收藏",
+     "momentum": 0.3
+    },
+    {
+     "rank": 10,
+     "title": "最强boss系统",
+     "author": "封七月",
+     "rankChange": 0,
+     "metric": 469850,
+     "metricGrowth": 1637,
+     "metricLabel": "收藏",
+     "momentum": 0.3
+    },
+    {
+     "rank": 7,
+     "title": "拜见教主大人",
+     "author": "封七月",
+     "rankChange": 0,
+     "metric": 549886,
+     "metricGrowth": 1553,
+     "metricLabel": "收藏",
+     "momentum": 0.2
+    },
+    {
+     "rank": 1,
+     "title": "武侠：开局奖励满级神功",
+     "author": "落魄的小纯洁",
+     "rankChange": 0,
+     "metric": 2034930,
+     "metricGrowth": 2853,
+     "metricLabel": "收藏",
+     "momentum": 0.1
+    }
+   ],
+   "metric_growth": [
+    {
+     "title": "灭门夜，我易筋经大圆满！",
+     "growth": 21300
+    },
+    {
+     "title": "拳之下",
+     "growth": 12259
+    },
+    {
+     "title": "死人经",
+     "growth": 9847
+    },
+    {
+     "title": "九鼎记",
+     "growth": 7160
+    },
+    {
+     "title": "盖世双谐",
+     "growth": 6812
+    },
+    {
+     "title": "开局相亲女神捕，获独孤九剑",
+     "growth": 5927
+    },
+    {
+     "title": "武侠：开局奖励满级神功",
+     "growth": 2853
+    },
+    {
+     "title": "大宋为王十三年，方知是天龙",
+     "growth": 2460
+    }
+   ],
+   "first_day": false,
+   "summary": "【VIP收藏榜·武侠】《死人经》动能 1.2 分领跑；《灭门夜，我易筋经大圆满！》指标 +21300。"
+  },
+  "仙侠": {
+   "new_books": [],
+   "new_count": 0,
+   "dropped_books": [],
+   "dropped_count": 0,
+   "top_movers": [
+    {
+     "rank": 1,
+     "title": "玄鉴仙族",
+     "author": "季越人",
+     "rankChange": 0,
+     "metric": 13173158,
+     "metricGrowth": 1228243,
+     "metricLabel": "收藏",
+     "momentum": 5.3
+    },
+    {
+     "rank": 11,
+     "title": "没钱修什么仙？",
+     "author": "熊狼狗",
+     "rankChange": 0,
+     "metric": 3175103,
+     "metricGrowth": 253920,
+     "metricLabel": "收藏",
+     "momentum": 4.7
+    },
+    {
+     "rank": 13,
+     "title": "仙工开物",
+     "author": "蛊真人",
+     "rankChange": 1,
+     "metric": 2159731,
+     "metricGrowth": 6339,
+     "metricLabel": "收藏",
+     "momentum": 2.2
+    },
+    {
+     "rank": 3,
+     "title": "大奉打更人",
+     "author": "卖报小郎君",
+     "rankChange": 0,
+     "metric": 10634047,
+     "metricGrowth": 270294,
+     "metricLabel": "收藏",
+     "momentum": 1.8
+    },
+    {
+     "rank": 8,
+     "title": "凡人修仙传",
+     "author": "忘语",
+     "rankChange": 0,
+     "metric": 4168427,
+     "metricGrowth": 92173,
+     "metricLabel": "收藏",
+     "momentum": 1.6
+    },
+    {
+     "rank": 12,
+     "title": "仙逆",
+     "author": "耳根",
+     "rankChange": 0,
+     "metric": 2916422,
+     "metricGrowth": 43204,
+     "metricLabel": "收藏",
+     "momentum": 1.1
+    },
+    {
+     "rank": 10,
+     "title": "谁让他修仙的！",
+     "author": "最白的乌鸦",
+     "rankChange": 0,
+     "metric": 3328625,
+     "metricGrowth": 19622,
+     "metricLabel": "收藏",
+     "momentum": 0.5
+    },
+    {
+     "rank": 2,
+     "title": "遮天",
+     "author": "辰东",
+     "rankChange": 0,
+     "metric": 10870927,
+     "metricGrowth": 48659,
+     "metricLabel": "收藏",
+     "momentum": 0.4
+    }
+   ],
+   "metric_growth": [
+    {
+     "title": "玄鉴仙族",
+     "growth": 1228243
+    },
+    {
+     "title": "大奉打更人",
+     "growth": 270294
+    },
+    {
+     "title": "没钱修什么仙？",
+     "growth": 253920
+    },
+    {
+     "title": "凡人修仙传",
+     "growth": 92173
+    },
+    {
+     "title": "遮天",
+     "growth": 48659
+    },
+    {
+     "title": "仙逆",
+     "growth": 43204
+    },
+    {
+     "title": "苟在仙界成大佬",
+     "growth": 29551
+    },
+    {
+     "title": "光阴之外",
+     "growth": 26863
+    }
+   ],
+   "first_day": false,
+   "summary": "【VIP收藏榜·仙侠】《玄鉴仙族》动能 5.3 分领跑；《玄鉴仙族》指标 +1228243。"
+  },
+  "都市": {
+   "new_books": [
+    {
+     "rank": 30,
+     "title": "这个诅咒太棒了",
+     "author": "三行的书",
+     "subCategory": "都市生活"
+    }
+   ],
+   "new_count": 1,
+   "dropped_books": [
+    {
+     "title": "捞尸人",
+     "subCategory": "异术超能"
+    }
+   ],
+   "dropped_count": 1,
+   "top_movers": [
+    {
+     "rank": 5,
+     "title": "我真没想重生啊",
+     "author": "柳岸花又明",
+     "rankChange": 3,
+     "metric": 4064733,
+     "metricGrowth": 71823,
+     "metricLabel": "收藏",
+     "momentum": 7.3
+    },
+    {
+     "rank": 16,
+     "title": "重生高考前99天",
+     "author": "柳岸花又明",
+     "rankChange": 1,
+     "metric": 1624822,
+     "metricGrowth": 67939,
+     "metricLabel": "收藏",
+     "momentum": 4.8
+    },
+    {
+     "rank": 10,
+     "title": "大王饶命",
+     "author": "会说话的肘子",
+     "rankChange": 2,
+     "metric": 2268015,
+     "metricGrowth": 21299,
+     "metricLabel": "收藏",
+     "momentum": 4.7
+    },
+    {
+     "rank": 2,
+     "title": "夜的命名术",
+     "author": "会说话的肘子",
+     "rankChange": 1,
+     "metric": 7543566,
+     "metricGrowth": 228431,
+     "metricLabel": "收藏",
+     "momentum": 4.1
+    },
+    {
+     "rank": 4,
+     "title": "都重生了谁谈恋爱啊",
+     "author": "错哪儿了",
+     "rankChange": 1,
+     "metric": 5583193,
+     "metricGrowth": 138029,
+     "metricLabel": "收藏",
+     "momentum": 3.8
+    },
+    {
+     "rank": 17,
+     "title": "温暖的季风",
+     "author": "夜影恋姬",
+     "rankChange": 1,
+     "metric": 1473546,
+     "metricGrowth": 20082,
+     "metricLabel": "收藏",
+     "momentum": 3.0
+    },
+    {
+     "rank": 8,
+     "title": "第一序列",
+     "author": "会说话的肘子",
+     "rankChange": 1,
+     "metric": 3411216,
+     "metricGrowth": 14187,
+     "metricLabel": "收藏",
+     "momentum": 2.3
+    },
+    {
+     "rank": 13,
+     "title": "逼我重生是吧",
+     "author": "幼儿园一把手",
+     "rankChange": 1,
+     "metric": 1900257,
+     "metricGrowth": 7706,
+     "metricLabel": "收藏",
+     "momentum": 2.3
+    }
+   ],
+   "metric_growth": [
+    {
+     "title": "夜的命名术",
+     "growth": 228431
+    },
+    {
+     "title": "都重生了谁谈恋爱啊",
+     "growth": 138029
+    },
+    {
+     "title": "我真没想重生啊",
+     "growth": 71823
+    },
+    {
+     "title": "重生高考前99天",
+     "growth": 67939
+    },
+    {
+     "title": "以神通之名",
+     "growth": 37605
+    },
+    {
+     "title": "1979黄金时代",
+     "growth": 27043
+    },
+    {
+     "title": "大王饶命",
+     "growth": 21299
+    },
+    {
+     "title": "温暖的季风",
+     "growth": 20082
+    }
+   ],
+   "first_day": false,
+   "summary": "【VIP收藏榜·都市】1 本新上榜；1 本掉榜；《我真没想重生啊》动能 7.3 分领跑；《夜的命名术》指标 +228431。"
+  },
+  "现实": {
+   "new_books": [],
+   "new_count": 0,
+   "dropped_books": [],
+   "dropped_count": 0,
+   "top_movers": [
+    {
+     "rank": 19,
+     "title": "行商坐医",
+     "author": "山樵守护者",
+     "rankChange": 0,
+     "metric": 76874,
+     "metricGrowth": 1184,
+     "metricLabel": "收藏",
+     "momentum": 1.1
+    },
+    {
+     "rank": 2,
+     "title": "我的1979",
+     "author": "争斤论两花花帽",
+     "rankChange": 0,
+     "metric": 926298,
+     "metricGrowth": 5164,
+     "metricLabel": "收藏",
+     "momentum": 0.4
+    },
+    {
+     "rank": 14,
+     "title": "重返1999激昂年代",
+     "author": "渠凌",
+     "rankChange": 0,
+     "metric": 103148,
+     "metricGrowth": 231,
+     "metricLabel": "收藏",
+     "momentum": 0.2
+    },
+    {
+     "rank": 4,
+     "title": "大国机修",
+     "author": "渠凌",
+     "rankChange": 0,
+     "metric": 171861,
+     "metricGrowth": 158,
+     "metricLabel": "收藏",
+     "momentum": 0.1
+    },
+    {
+     "rank": 5,
+     "title": "我有一座山",
+     "author": "老街板面",
+     "rankChange": 0,
+     "metric": 152872,
+     "metricGrowth": 114,
+     "metricLabel": "收藏",
+     "momentum": 0.1
+    },
+    {
+     "rank": 9,
+     "title": "老兵新警",
+     "author": "卓牧闲",
+     "rankChange": 0,
+     "metric": 142845,
+     "metricGrowth": 255,
+     "metricLabel": "收藏",
+     "momentum": 0.1
+    },
+    {
+     "rank": 10,
+     "title": "秘战无声",
+     "author": "长风",
+     "rankChange": 0,
+     "metric": 128477,
+     "metricGrowth": 190,
+     "metricLabel": "收藏",
+     "momentum": 0.1
+    },
+    {
+     "rank": 12,
+     "title": "律师本色",
+     "author": "雪映红梅",
+     "rankChange": 0,
+     "metric": 109542,
+     "metricGrowth": 105,
+     "metricLabel": "收藏",
+     "momentum": 0.1
+    }
+   ],
+   "metric_growth": [
+    {
+     "title": "我的1979",
+     "growth": 5164
+    },
+    {
+     "title": "行商坐医",
+     "growth": 1184
+    },
+    {
+     "title": "警探长",
+     "growth": 429
+    },
+    {
+     "title": "奔腾年代——向南向北",
+     "growth": 405
+    },
+    {
+     "title": "万亿市值不是梦",
+     "growth": 393
+    },
+    {
+     "title": "老兵新警",
+     "growth": 255
+    },
+    {
+     "title": "重返1999激昂年代",
+     "growth": 231
+    },
+    {
+     "title": "秘战无声",
+     "growth": 190
+    }
+   ],
+   "first_day": false,
+   "summary": "【VIP收藏榜·现实】《行商坐医》动能 1.1 分领跑；《我的1979》指标 +5164。"
+  },
+  "军事": {
+   "new_books": [],
+   "new_count": 0,
+   "dropped_books": [],
+   "dropped_count": 0,
+   "top_movers": [
+    {
+     "rank": 13,
+     "title": "间谍的战争",
+     "author": "如水意",
+     "rankChange": 0,
+     "metric": 172639,
+     "metricGrowth": 896,
+     "metricLabel": "收藏",
+     "momentum": 0.4
+    },
+    {
+     "rank": 2,
+     "title": "谍影风云",
+     "author": "寻青藤",
+     "rankChange": 0,
+     "metric": 884884,
+     "metricGrowth": 2587,
+     "metricLabel": "收藏",
+     "momentum": 0.2
+    },
+    {
+     "rank": 17,
+     "title": "末日之最终战争",
+     "author": "如水意",
+     "rankChange": 0,
+     "metric": 156408,
+     "metricGrowth": 424,
+     "metricLabel": "收藏",
+     "momentum": 0.2
+    },
+    {
+     "rank": 1,
+     "title": "我的谍战岁月",
+     "author": "猪头七",
+     "rankChange": 0,
+     "metric": 1413568,
+     "metricGrowth": 2397,
+     "metricLabel": "收藏",
+     "momentum": 0.1
+    },
+    {
+     "rank": 6,
+     "title": "谍影凌云",
+     "author": "罗飞羽",
+     "rankChange": 0,
+     "metric": 293476,
+     "metricGrowth": 262,
+     "metricLabel": "收藏",
+     "momentum": 0.1
+    },
+    {
+     "rank": 12,
+     "title": "大国战隼",
+     "author": "步枪",
+     "rankChange": 0,
+     "metric": 178077,
+     "metricGrowth": 144,
+     "metricLabel": "收藏",
+     "momentum": 0.1
+    },
+    {
+     "rank": 4,
+     "title": "大国军舰",
+     "author": "华东之雄",
+     "rankChange": 0,
+     "metric": 328874,
+     "metricGrowth": 178,
+     "metricLabel": "收藏",
+     "momentum": 0.0
+    },
+    {
+     "rank": 5,
+     "title": "诡刺",
+     "author": "纷舞妖姬",
+     "rankChange": 0,
+     "metric": 318833,
+     "metricGrowth": 114,
+     "metricLabel": "收藏",
+     "momentum": 0.0
+    }
+   ],
+   "metric_growth": [
+    {
+     "title": "谍影风云",
+     "growth": 2587
+    },
+    {
+     "title": "我的谍战岁月",
+     "growth": 2397
+    },
+    {
+     "title": "间谍的战争",
+     "growth": 896
+    },
+    {
+     "title": "弹痕",
+     "growth": 605
+    },
+    {
+     "title": "末日之最终战争",
+     "growth": 424
+    },
+    {
+     "title": "交锋",
+     "growth": 355
+    },
+    {
+     "title": "谍影凌云",
+     "growth": 262
+    },
+    {
+     "title": "特种岁月",
+     "growth": 199
+    }
+   ],
+   "first_day": false,
+   "summary": "【VIP收藏榜·军事】《间谍的战争》动能 0.4 分领跑；《谍影风云》指标 +2587。"
+  },
+  "历史": {
+   "new_books": [],
+   "new_count": 0,
+   "dropped_books": [],
+   "dropped_count": 0,
+   "top_movers": [
+    {
+     "rank": 1,
+     "title": "绍宋",
+     "author": "榴弹怕水",
+     "rankChange": 0,
+     "metric": 13862480,
+     "metricGrowth": 1486066,
+     "metricLabel": "收藏",
+     "momentum": 5.8
+    },
+    {
+     "rank": 18,
+     "title": "世子很凶",
+     "author": "关关公子",
+     "rankChange": 1,
+     "metric": 889955,
+     "metricGrowth": 13789,
+     "metricLabel": "收藏",
+     "momentum": 3.2
+    },
+    {
+     "rank": 12,
+     "title": "神话版三国",
+     "author": "坟土荒草",
+     "rankChange": 0,
+     "metric": 1167851,
+     "metricGrowth": 12510,
+     "metricLabel": "收藏",
+     "momentum": 0.8
+    },
+    {
+     "rank": 8,
+     "title": "家父汉高祖",
+     "author": "历史系之狼",
+     "rankChange": 0,
+     "metric": 1728497,
+     "metricGrowth": 13913,
+     "metricLabel": "收藏",
+     "momentum": 0.6
+    },
+    {
+     "rank": 15,
+     "title": "终宋",
+     "author": "怪诞的表哥",
+     "rankChange": 0,
+     "metric": 978330,
+     "metricGrowth": 7459,
+     "metricLabel": "收藏",
+     "momentum": 0.6
+    },
+    {
+     "rank": 3,
+     "title": "庆余年",
+     "author": "猫腻",
+     "rankChange": 0,
+     "metric": 3049911,
+     "metricGrowth": 16324,
+     "metricLabel": "收藏",
+     "momentum": 0.4
+    },
+    {
+     "rank": 5,
+     "title": "赘婿",
+     "author": "愤怒的香蕉",
+     "rankChange": 0,
+     "metric": 2248421,
+     "metricGrowth": 7634,
+     "metricLabel": "收藏",
+     "momentum": 0.3
+    },
+    {
+     "rank": 11,
+     "title": "回到明朝当王爷",
+     "author": "月关",
+     "rankChange": 0,
+     "metric": 1332599,
+     "metricGrowth": 5179,
+     "metricLabel": "收藏",
+     "momentum": 0.3
+    }
+   ],
+   "metric_growth": [
+    {
+     "title": "绍宋",
+     "growth": 1486066
+    },
+    {
+     "title": "庆余年",
+     "growth": 16324
+    },
+    {
+     "title": "家父汉高祖",
+     "growth": 13913
+    },
+    {
+     "title": "世子很凶",
+     "growth": 13789
+    },
+    {
+     "title": "神话版三国",
+     "growth": 12510
+    },
+    {
+     "title": "秦吏",
+     "growth": 9262
+    },
+    {
+     "title": "赘婿",
+     "growth": 7634
+    },
+    {
+     "title": "终宋",
+     "growth": 7459
+    }
+   ],
+   "first_day": false,
+   "summary": "【VIP收藏榜·历史】《绍宋》动能 5.8 分领跑；《绍宋》指标 +1486066。"
+  },
+  "游戏": {
+   "new_books": [],
+   "new_count": 0,
+   "dropped_books": [],
+   "dropped_count": 0,
+   "top_movers": [
+    {
+     "rank": 1,
+     "title": "亏成首富从游戏开始-《年少有为》电视剧原著",
+     "author": "青衫取醉",
+     "rankChange": 0,
+     "metric": 6558198,
+     "metricGrowth": 1262628,
+     "metricLabel": "收藏",
+     "momentum": 8.6
+    },
+    {
+     "rank": 16,
+     "title": "调教玩家：谨慎NPC的职业素养",
+     "author": "紫岚or蓝",
+     "rankChange": 1,
+     "metric": 521229,
+     "metricGrowth": 14011,
+     "metricLabel": "收藏",
+     "momentum": 3.9
+    },
+    {
+     "rank": 2,
+     "title": "超神机械师",
+     "author": "齐佩甲",
+     "rankChange": 0,
+     "metric": 2610832,
+     "metricGrowth": 138972,
+     "metricLabel": "收藏",
+     "momentum": 3.4
+    },
+    {
+     "rank": 4,
+     "title": "惊悚乐园",
+     "author": "三天两觉",
+     "rankChange": 0,
+     "metric": 1589167,
+     "metricGrowth": 25594,
+     "metricLabel": "收藏",
+     "momentum": 1.2
+    },
+    {
+     "rank": 3,
+     "title": "全职高手",
+     "author": "蝴蝶蓝",
+     "rankChange": 0,
+     "metric": 2394755,
+     "metricGrowth": 26126,
+     "metricLabel": "收藏",
+     "momentum": 0.8
+    },
+    {
+     "rank": 15,
+     "title": "网游之近战法师",
+     "author": "蝴蝶蓝",
+     "rankChange": 0,
+     "metric": 576711,
+     "metricGrowth": 4195,
+     "metricLabel": "收藏",
+     "momentum": 0.6
+    },
+    {
+     "rank": 10,
+     "title": "从零开始",
+     "author": "雷云风暴",
+     "rankChange": 0,
+     "metric": 672052,
+     "metricGrowth": 3906,
+     "metricLabel": "收藏",
+     "momentum": 0.5
+    },
+    {
+     "rank": 5,
+     "title": "第一玩家",
+     "author": "流泪猫安头",
+     "rankChange": 0,
+     "metric": 1157891,
+     "metricGrowth": 6055,
+     "metricLabel": "收藏",
+     "momentum": 0.4
+    }
+   ],
+   "metric_growth": [
+    {
+     "title": "亏成首富从游戏开始-《年少有为》电视剧原著",
+     "growth": 1262628
+    },
+    {
+     "title": "超神机械师",
+     "growth": 138972
+    },
+    {
+     "title": "万朝之劫",
+     "growth": 48732
+    },
+    {
+     "title": "全职高手",
+     "growth": 26126
+    },
+    {
+     "title": "惊悚乐园",
+     "growth": 25594
+    },
+    {
+     "title": "调教玩家：谨慎NPC的职业素养",
+     "growth": 14011
+    },
+    {
+     "title": "第一玩家",
+     "growth": 6055
+    },
+    {
+     "title": "网游之近战法师",
+     "growth": 4195
+    }
+   ],
+   "first_day": false,
+   "summary": "【VIP收藏榜·游戏】《亏成首富从游戏开始-《年少有为》电视剧原著》动能 8.6 分领跑；《亏成首富从游戏开始-《年少有为》电视剧原著》指标 +1262628。"
+  },
+  "体育": {
+   "new_books": [
+    {
+     "rank": 30,
+     "title": "喧嚣未及之处",
+     "author": "沉默的爱",
+     "subCategory": "篮球运动"
+    }
+   ],
+   "new_count": 1,
+   "dropped_books": [
+    {
+     "title": "篮坛第一外挂",
+     "subCategory": "篮球运动"
+    }
+   ],
+   "dropped_count": 1,
+   "top_movers": [
+    {
+     "rank": 4,
+     "title": "足球：我的AI系统提供满级预判",
+     "author": "松园314",
+     "rankChange": 0,
+     "metric": 313482,
+     "metricGrowth": 7876,
+     "metricLabel": "收藏",
+     "momentum": 1.8
+    },
+    {
+     "rank": 7,
+     "title": "被巴萨甩卖国米后的那些事儿",
+     "author": "臊子拌面",
+     "rankChange": 0,
+     "metric": 289483,
+     "metricGrowth": 2496,
+     "metricLabel": "收藏",
+     "momentum": 0.7
+    },
+    {
+     "rank": 12,
+     "title": "足球：才16岁，让我退役复出？",
+     "author": "懒惰的咕噜大王",
+     "rankChange": 0,
+     "metric": 228296,
+     "metricGrowth": 1014,
+     "metricLabel": "收藏",
+     "momentum": 0.3
+    },
+    {
+     "rank": 13,
+     "title": "我真的只是想打铁",
+     "author": "静悄悄地写",
+     "rankChange": 0,
+     "metric": 212393,
+     "metricGrowth": 471,
+     "metricLabel": "收藏",
+     "momentum": 0.2
+    },
+    {
+     "rank": 5,
+     "title": "冠军教父",
+     "author": "林海听涛",
+     "rankChange": 0,
+     "metric": 299092,
+     "metricGrowth": 237,
+     "metricLabel": "收藏",
+     "momentum": 0.1
+    },
+    {
+     "rank": 6,
+     "title": "加一个，我不太会打",
+     "author": "葛洛夫街兄弟",
+     "rankChange": 0,
+     "metric": 290101,
+     "metricGrowth": 502,
+     "metricLabel": "收藏",
+     "momentum": 0.1
+    },
+    {
+     "rank": 10,
+     "title": "禁区之狐",
+     "author": "林海听涛",
+     "rankChange": 0,
+     "metric": 236317,
+     "metricGrowth": 401,
+     "metricLabel": "收藏",
+     "momentum": 0.1
+    },
+    {
+     "rank": 14,
+     "title": "冠军之心",
+     "author": "林海听涛",
+     "rankChange": 0,
+     "metric": 161794,
+     "metricGrowth": 147,
+     "metricLabel": "收藏",
+     "momentum": 0.1
+    }
+   ],
+   "metric_growth": [
+    {
+     "title": "足球：我的AI系统提供满级预判",
+     "growth": 7876
+    },
+    {
+     "title": "被巴萨甩卖国米后的那些事儿",
+     "growth": 2496
+    },
+    {
+     "title": "足球：才16岁，让我退役复出？",
+     "growth": 1014
+    },
+    {
+     "title": "我真的是个内线",
+     "growth": 579
+    },
+    {
+     "title": "篮球之黄金时代",
+     "growth": 552
+    },
+    {
+     "title": "加一个，我不太会打",
+     "growth": 502
+    },
+    {
+     "title": "我真的只是想打铁",
+     "growth": 471
+    },
+    {
+     "title": "禁区之狐",
+     "growth": 401
+    }
+   ],
+   "first_day": false,
+   "summary": "【VIP收藏榜·体育】1 本新上榜；1 本掉榜；《足球：我的AI系统提供满级预判》动能 1.8 分领跑；《足球：我的AI系统提供满级预判》指标 +7876。"
+  },
+  "科幻": {
+   "new_books": [],
+   "new_count": 0,
+   "dropped_books": [],
+   "dropped_count": 0,
+   "top_movers": [
+    {
+     "rank": 2,
+     "title": "深海余烬",
+     "author": "远瞳",
+     "rankChange": 0,
+     "metric": 9877613,
+     "metricGrowth": 402473,
+     "metricLabel": "收藏",
+     "momentum": 2.7
+    },
+    {
+     "rank": 14,
+     "title": "异度旅社",
+     "author": "远瞳",
+     "rankChange": 0,
+     "metric": 1128935,
+     "metricGrowth": 41913,
+     "metricLabel": "收藏",
+     "momentum": 2.5
+    },
+    {
+     "rank": 8,
+     "title": "黎明之剑",
+     "author": "远瞳",
+     "rankChange": 0,
+     "metric": 1667055,
+     "metricGrowth": 19501,
+     "metricLabel": "收藏",
+     "momentum": 0.9
+    },
+    {
+     "rank": 6,
+     "title": "吞噬星空2起源大陆",
+     "author": "我吃西红柿",
+     "rankChange": 0,
+     "metric": 2031160,
+     "metricGrowth": 17273,
+     "metricLabel": "收藏",
+     "momentum": 0.7
+    },
+    {
+     "rank": 11,
+     "title": "异常生物见闻录",
+     "author": "远瞳",
+     "rankChange": 0,
+     "metric": 1267475,
+     "metricGrowth": 11260,
+     "metricLabel": "收藏",
+     "momentum": 0.7
+    },
+    {
+     "rank": 13,
+     "title": "学霸的黑科技系统",
+     "author": "晨星LL",
+     "rankChange": 0,
+     "metric": 1245119,
+     "metricGrowth": 7678,
+     "metricLabel": "收藏",
+     "momentum": 0.5
+    },
+    {
+     "rank": 3,
+     "title": "吞噬星空",
+     "author": "我吃西红柿",
+     "rankChange": 0,
+     "metric": 6334540,
+     "metricGrowth": 30833,
+     "metricLabel": "收藏",
+     "momentum": 0.4
+    },
+    {
+     "rank": 7,
+     "title": "天才俱乐部",
+     "author": "城城与蝉",
+     "rankChange": 0,
+     "metric": 1949221,
+     "metricGrowth": 8170,
+     "metricLabel": "收藏",
+     "momentum": 0.3
+    }
+   ],
+   "metric_growth": [
+    {
+     "title": "深海余烬",
+     "growth": 402473
+    },
+    {
+     "title": "异度旅社",
+     "growth": 41913
+    },
+    {
+     "title": "灵境行者",
+     "growth": 38407
+    },
+    {
+     "title": "吞噬星空",
+     "growth": 30833
+    },
+    {
+     "title": "黎明之剑",
+     "growth": 19501
+    },
+    {
+     "title": "吞噬星空2起源大陆",
+     "growth": 17273
+    },
+    {
+     "title": "这游戏也太真实了",
+     "growth": 14854
+    },
+    {
+     "title": "异常生物见闻录",
+     "growth": 11260
+    }
+   ],
+   "first_day": false,
+   "summary": "【VIP收藏榜·科幻】《深海余烬》动能 2.7 分领跑；《深海余烬》指标 +402473。"
+  },
+  "诸天无限": {
+   "new_books": [
+    {
+     "rank": 27,
+     "title": "我名黄天，苍天已死什么鬼？",
+     "author": "玉庭君",
+     "subCategory": "诸天"
+    }
+   ],
+   "new_count": 1,
+   "dropped_books": [
+    {
+     "title": "从修改呼吸法开始变强",
+     "subCategory": "诸天"
+    }
+   ],
+   "dropped_count": 1,
+   "top_movers": [
+    {
+     "rank": 5,
+     "title": "无限恐怖",
+     "author": "zhttty",
+     "rankChange": 1,
+     "metric": 749978,
+     "metricGrowth": 13529,
+     "metricLabel": "收藏",
+     "momentum": 3.3
+    },
+    {
+     "rank": 14,
+     "title": "万界圆梦师",
+     "author": "棉衣卫",
+     "rankChange": 1,
+     "metric": 391401,
+     "metricGrowth": 3571,
+     "metricLabel": "收藏",
+     "momentum": 2.7
+    },
+    {
+     "rank": 1,
+     "title": "从姑获鸟开始",
+     "author": "活儿该",
+     "rankChange": 0,
+     "metric": 1103080,
+     "metricGrowth": 8962,
+     "metricLabel": "收藏",
+     "momentum": 0.6
+    },
+    {
+     "rank": 8,
+     "title": "诸天尽头",
+     "author": "凤嘲凰",
+     "rankChange": 0,
+     "metric": 623880,
+     "metricGrowth": 4757,
+     "metricLabel": "收藏",
+     "momentum": 0.6
+    },
+    {
+     "rank": 4,
+     "title": "诸界末日在线",
+     "author": "烟火成城",
+     "rankChange": 0,
+     "metric": 756713,
+     "metricGrowth": 4677,
+     "metricLabel": "收藏",
+     "momentum": 0.5
+    },
+    {
+     "rank": 13,
+     "title": "我在末世有套房",
+     "author": "晨星LL",
+     "rankChange": 0,
+     "metric": 397661,
+     "metricGrowth": 2349,
+     "metricLabel": "收藏",
+     "momentum": 0.5
+    },
+    {
+     "rank": 3,
+     "title": "玩家凶猛",
+     "author": "黑灯夏火",
+     "rankChange": 0,
+     "metric": 839909,
+     "metricGrowth": 3884,
+     "metricLabel": "收藏",
+     "momentum": 0.4
+    },
+    {
+     "rank": 10,
+     "title": "小世界其乐无穷",
+     "author": "听日",
+     "rankChange": 0,
+     "metric": 469458,
+     "metricGrowth": 1605,
+     "metricLabel": "收藏",
+     "momentum": 0.3
+    }
+   ],
+   "metric_growth": [
+    {
+     "title": "无限恐怖",
+     "growth": 13529
+    },
+    {
+     "title": "从姑获鸟开始",
+     "growth": 8962
+    },
+    {
+     "title": "诸天尽头",
+     "growth": 4757
+    },
+    {
+     "title": "诸界末日在线",
+     "growth": 4677
+    },
+    {
+     "title": "玩家凶猛",
+     "growth": 3884
+    },
+    {
+     "title": "万界圆梦师",
+     "growth": 3571
+    },
+    {
+     "title": "我在末世有套房",
+     "growth": 2349
+    },
+    {
+     "title": "系统流主角的我加入聊天群",
+     "growth": 2326
+    }
+   ],
+   "first_day": false,
+   "summary": "【VIP收藏榜·诸天无限】1 本新上榜；1 本掉榜；《无限恐怖》动能 3.3 分领跑；《无限恐怖》指标 +13529。"
+  },
+  "悬疑灵异": {
+   "new_books": [
+    {
+     "rank": 1,
+     "title": "捞尸人",
+     "author": "纯洁滴小龙",
+     "subCategory": "灵异民俗"
+    }
+   ],
+   "new_count": 1,
+   "dropped_books": [
+    {
+     "title": "名侦探修炼手册",
+     "subCategory": "侦探推理"
+    }
+   ],
+   "dropped_count": 1,
+   "top_movers": [
+    {
+     "rank": 16,
+     "title": "噩梦使徒",
+     "author": "温柔劝睡师",
+     "rankChange": 1,
+     "metric": 468391,
+     "metricGrowth": 31068,
+     "metricLabel": "收藏",
+     "momentum": 6.1
+    },
+    {
+     "rank": 2,
+     "title": "神秘复苏",
+     "author": "佛前献花",
+     "rankChange": -1,
+     "metric": 4760733,
+     "metricGrowth": 353766,
+     "metricLabel": "收藏",
+     "momentum": 2.4
+    },
+    {
+     "rank": 5,
+     "title": "我有一座冒险屋",
+     "author": "我会修空调",
+     "rankChange": -1,
+     "metric": 2212875,
+     "metricGrowth": 58392,
+     "metricLabel": "收藏",
+     "momentum": -0.1
+    },
+    {
+     "rank": 13,
+     "title": "玩家请上车",
+     "author": "海晏山",
+     "rankChange": -1,
+     "metric": 527774,
+     "metricGrowth": 13978,
+     "metricLabel": "收藏",
+     "momentum": -0.1
+    },
+    {
+     "rank": 19,
+     "title": "噩梦惊袭",
+     "author": "温柔劝睡师",
+     "rankChange": -1,
+     "metric": 431950,
+     "metricGrowth": 7816,
+     "metricLabel": "收藏",
+     "momentum": -0.7
+    },
+    {
+     "rank": 9,
+     "title": "鬼吹灯（盗墓者的经历）",
+     "author": "本物天下霸唱",
+     "rankChange": -1,
+     "metric": 895674,
+     "metricGrowth": 11964,
+     "metricLabel": "收藏",
+     "momentum": -1.0
+    },
+    {
+     "rank": 12,
+     "title": "我的细胞监狱",
+     "author": "穿黄衣的阿肥",
+     "rankChange": -1,
+     "metric": 545444,
+     "metricGrowth": 7215,
+     "metricLabel": "收藏",
+     "momentum": -1.0
+    },
+    {
+     "rank": 6,
+     "title": "盗墓笔记",
+     "author": "南派三叔",
+     "rankChange": -1,
+     "metric": 2030399,
+     "metricGrowth": 21512,
+     "metricLabel": "收藏",
+     "momentum": -1.2
+    }
+   ],
+   "metric_growth": [
+    {
+     "title": "神秘复苏",
+     "growth": 353766
+    },
+    {
+     "title": "我有一座冒险屋",
+     "growth": 58392
+    },
+    {
+     "title": "噩梦使徒",
+     "growth": 31068
+    },
+    {
+     "title": "盗墓笔记",
+     "growth": 21512
+    },
+    {
+     "title": "玩家请上车",
+     "growth": 13978
+    },
+    {
+     "title": "鬼吹灯（盗墓者的经历）",
+     "growth": 11964
+    },
+    {
+     "title": "我的治愈系游戏",
+     "growth": 9181
+    },
+    {
+     "title": "噩梦惊袭",
+     "growth": 7816
+    }
+   ],
+   "first_day": false,
+   "summary": "【VIP收藏榜·悬疑灵异】1 本新上榜；1 本掉榜；《噩梦使徒》动能 6.1 分领跑；《神秘复苏》指标 +353766。"
+  },
+  "轻小说": {
+   "new_books": [],
+   "new_count": 0,
+   "dropped_books": [],
+   "dropped_count": 0,
+   "top_movers": [
+    {
+     "rank": 2,
+     "title": "我本无意成仙",
+     "author": "金色茉莉花",
+     "rankChange": 1,
+     "metric": 2091010,
+     "metricGrowth": 65324,
+     "metricLabel": "收藏",
+     "momentum": 4.2
+    },
+    {
+     "rank": 18,
+     "title": "天命之上",
+     "author": "风月",
+     "rankChange": 0,
+     "metric": 766269,
+     "metricGrowth": 21105,
+     "metricLabel": "收藏",
+     "momentum": 1.9
+    },
+    {
+     "rank": 16,
+     "title": "我家老婆来自一千年前",
+     "author": "花还没开",
+     "rankChange": 0,
+     "metric": 900923,
+     "metricGrowth": 22096,
+     "metricLabel": "收藏",
+     "momentum": 1.8
+    },
+    {
+     "rank": 11,
+     "title": "我的女友是恶劣大小姐",
+     "author": "掠过的乌鸦",
+     "rankChange": 0,
+     "metric": 1066385,
+     "metricGrowth": 10360,
+     "metricLabel": "收藏",
+     "momentum": 0.7
+    },
+    {
+     "rank": 1,
+     "title": "轮回乐园",
+     "author": "那一只蚊子",
+     "rankChange": 0,
+     "metric": 3594442,
+     "metricGrowth": 30082,
+     "metricLabel": "收藏",
+     "momentum": 0.6
+    },
+    {
+     "rank": 5,
+     "title": "术师手册",
+     "author": "听日",
+     "rankChange": 0,
+     "metric": 1284991,
+     "metricGrowth": 7511,
+     "metricLabel": "收藏",
+     "momentum": 0.5
+    },
+    {
+     "rank": 15,
+     "title": "不许没收我的人籍",
+     "author": "可怜的夕夕",
+     "rankChange": 0,
+     "metric": 922754,
+     "metricGrowth": 5615,
+     "metricLabel": "收藏",
+     "momentum": 0.5
+    },
+    {
+     "rank": 19,
+     "title": "没钱上大学的我只能去屠龙了",
+     "author": "宇宙无敌水哥",
+     "rankChange": 0,
+     "metric": 722801,
+     "metricGrowth": 4953,
+     "metricLabel": "收藏",
+     "momentum": 0.5
+    }
+   ],
+   "metric_growth": [
+    {
+     "title": "我本无意成仙",
+     "growth": 65324
+    },
+    {
+     "title": "轮回乐园",
+     "growth": 30082
+    },
+    {
+     "title": "我家老婆来自一千年前",
+     "growth": 22096
+    },
+    {
+     "title": "呢喃诗章",
+     "growth": 21489
+    },
+    {
+     "title": "天命之上",
+     "growth": 21105
+    },
+    {
+     "title": "以一龙之力打倒整个世界！",
+     "growth": 19593
+    },
+    {
+     "title": "冬日重现",
+     "growth": 19447
+    },
+    {
+     "title": "我家娘子，不对劲",
+     "growth": 14813
+    }
+   ],
+   "first_day": false,
+   "summary": "【VIP收藏榜·轻小说】《我本无意成仙》动能 4.2 分领跑；《我本无意成仙》指标 +65324。"
+  }
+ },
+ "category_heat": [
+  {
+   "name": "全部",
+   "count": 30,
+   "metric_total": 244942200,
+   "heat": 244942200
+  },
+  {
+   "name": "玄幻",
+   "count": 30,
+   "metric_total": 117483209,
+   "heat": 117483209
+  },
+  {
+   "name": "仙侠",
+   "count": 30,
+   "metric_total": 101503150,
+   "heat": 101503150
+  },
+  {
+   "name": "都市",
+   "count": 30,
+   "metric_total": 74928909,
+   "heat": 74928909
+  },
+  {
+   "name": "科幻",
+   "count": 30,
+   "metric_total": 63491298,
+   "heat": 63491298
+  },
+  {
+   "name": "历史",
+   "count": 30,
+   "metric_total": 51917682,
+   "heat": 51917682
+  },
+  {
+   "name": "悬疑灵异",
+   "count": 30,
+   "metric_total": 41948600,
+   "heat": 41948600
+  },
+  {
+   "name": "轻小说",
+   "count": 30,
+   "metric_total": 31336064,
+   "heat": 31336064
+  },
+  {
+   "name": "游戏",
+   "count": 30,
+   "metric_total": 27780159,
+   "heat": 27780159
+  },
+  {
+   "name": "奇幻",
+   "count": 30,
+   "metric_total": 27425105,
+   "heat": 27425105
+  },
+  {
+   "name": "诸天无限",
+   "count": 30,
+   "metric_total": 14206172,
+   "heat": 14206172
+  },
+  {
+   "name": "武侠",
+   "count": 30,
+   "metric_total": 12636374,
+   "heat": 12636374
+  },
+  {
+   "name": "军事",
+   "count": 30,
+   "metric_total": 7854805,
+   "heat": 7854805
+  },
+  {
+   "name": "体育",
+   "count": 30,
+   "metric_total": 6066896,
+   "heat": 6066896
+  },
+  {
+   "name": "现实",
+   "count": 30,
+   "metric_total": 4860702,
+   "heat": 4860702
+  }
+ ],
+ "keyword_heat": [
+  {
+   "keyword": "穿越",
+   "count": 53
+  },
+  {
+   "keyword": "系统",
+   "count": 25
+  },
+  {
+   "keyword": "修仙",
+   "count": 13
+  },
+  {
+   "keyword": "重生",
+   "count": 11
+  },
+  {
+   "keyword": "历史",
+   "count": 10
+  },
+  {
+   "keyword": "诡异",
+   "count": 9
+  },
+  {
+   "keyword": "诸天",
+   "count": 9
+  },
+  {
+   "keyword": "无敌",
+   "count": 8
+  },
+  {
+   "keyword": "天才",
+   "count": 6
+  },
+  {
+   "keyword": "科技",
+   "count": 5
+  },
+  {
+   "keyword": "万界",
+   "count": 5
+  },
+  {
+   "keyword": "大明",
+   "count": 5
+  }
+ ],
+ "author_power": [
+  {
+   "author": "我吃西红柿",
+   "books": 8,
+   "top10": 5,
+   "bestRank": 1,
+   "titles": [
+    "吞噬星空",
+    "雪鹰领主",
+    "盘龙"
+   ]
+  },
+  {
+   "author": "辰东",
+   "books": 7,
+   "top10": 7,
+   "bestRank": 7,
+   "titles": [
+    "圣墟",
+    "遮天",
+    "深空彼岸"
+   ]
+  },
+  {
+   "author": "唐家三少",
+   "books": 6,
+   "top10": 3,
+   "bestRank": 3,
+   "titles": [
+    "斗罗大陆III龙王传说",
+    "斗罗大陆",
+    "斗罗大陆II绝世唐门"
+   ]
+  },
+  {
+   "author": "林海听涛",
+   "books": 5,
+   "top10": 3,
+   "bestRank": 5,
+   "titles": [
+    "冠军教父",
+    "我们是冠军",
+    "禁区之狐"
+   ]
+  },
+  {
+   "author": "远瞳",
+   "books": 5,
+   "top10": 3,
+   "bestRank": 8,
+   "titles": [
+    "深海余烬",
+    "黎明之剑",
+    "异常生物见闻录"
+   ]
+  },
+  {
+   "author": "纯洁滴小龙",
+   "books": 4,
+   "top10": 4,
+   "bestRank": 4,
+   "titles": [
+    "捞尸人",
+    "明克街13号",
+    "魔临"
+   ]
+  },
+  {
+   "author": "爱潜水的乌贼",
+   "books": 4,
+   "top10": 3,
+   "bestRank": 1,
+   "titles": [
+    "诡秘之主",
+    "宿命之环",
+    "一世之尊"
+   ]
+  },
+  {
+   "author": "耳根",
+   "books": 4,
+   "top10": 2,
+   "bestRank": 1,
+   "titles": [
+    "光阴之外",
+    "一念永恒",
+    "仙逆"
+   ]
+  },
+  {
+   "author": "孑与2",
+   "books": 4,
+   "top10": 2,
+   "bestRank": 1,
+   "titles": [
+    "汉乡",
+    "唐人的餐桌",
+    "明天下"
+   ]
+  },
+  {
+   "author": "晨星LL",
+   "books": 4,
+   "top10": 2,
+   "bestRank": 2,
+   "titles": [
+    "这游戏也太真实了",
+    "学霸的黑科技系统",
+    "我在末世有套房"
+   ]
+  },
+  {
+   "author": "会说话的肘子",
+   "books": 4,
+   "top10": 2,
+   "bestRank": 8,
+   "titles": [
+    "夜的命名术",
+    "青山",
+    "第一序列"
+   ]
+  },
+  {
+   "author": "zhttty",
+   "books": 4,
+   "top10": 1,
+   "bestRank": 5,
+   "titles": [
+    "洪荒历",
+    "侠行天下",
+    "无限恐怖"
+   ]
+  },
+  {
+   "author": "言归正传",
+   "books": 3,
+   "top10": 3,
+   "bestRank": 2,
+   "titles": [
+    "我师兄实在太稳健了",
+    "这个人仙太过正经",
+    "深渊独行"
+   ]
+  },
+  {
+   "author": "我会修空调",
+   "books": 3,
+   "top10": 3,
+   "bestRank": 4,
+   "titles": [
+    "我的治愈系游戏",
+    "我有一座冒险屋",
+    "怪谈游戏设计师"
+   ]
+  },
+  {
+   "author": "封七月",
+   "books": 3,
+   "top10": 3,
+   "bestRank": 7,
+   "titles": [
+    "拜见教主大人",
+    "最强boss系统",
+    "通幽大圣"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-08-19",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 20663742
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14473178
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12612857
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-08-20",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 20690923
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14473394
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12613536
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-08-21",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 20703621
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14473462
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12613836
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-08-22",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 20723864
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14473684
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12614513
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-08-23",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 20743032
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14473897
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12615132
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-08-24",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 20762125
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14474080
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12615671
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-08-25",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 20783102
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14474295
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12616215
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-08-26",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 20804285
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14474543
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12616727
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-08-27",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 20824715
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14474764
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12617199
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-08-28",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 20845805
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14475052
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12617650
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-08-29",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 20863011
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14475281
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12618166
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-08-30",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 20879027
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14475475
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12618627
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-08-31",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 20894720
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14475625
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12619085
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-01",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 20909408
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14475742
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12619500
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-02",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 20922461
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14475969
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12619822
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-03",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 20935590
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14476162
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12620097
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-04",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 20950186
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14483266
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12620425
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-05",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 20964212
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14488486
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12620787
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-06",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 20979441
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14492037
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12621301
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-07",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 20994015
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14495615
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12621967
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-08",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21006493
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14498257
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12622411
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-09",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21019214
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14500309
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12622824
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-10",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21031416
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14502191
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12623184
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-11",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21042720
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14504333
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12623550
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-12",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21054307
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14505979
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12623953
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-13",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21069353
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14507347
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12624461
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-14",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21084761
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14508865
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12624979
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-15",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21096973
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14510024
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12625343
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-16",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21109077
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14511373
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12625673
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-17",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21120390
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14512966
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12626018
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-18",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21133119
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14514643
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12626313
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-19",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21145530
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14515933
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12626683
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-20",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21159479
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14517129
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12627375
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-21",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21171623
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14518221
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12627776
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-22",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21184177
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14519190
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12628146
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-23",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21196631
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14520042
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12628561
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-24",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21207792
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14520728
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12628841
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-25",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21219069
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14521491
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12629171
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-26",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21233005
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14522362
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12629621
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-27",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21246996
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14523178
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12630048
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-28",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21260574
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14523909
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12630448
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-09-29",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21271905
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14524662
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12630792
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-10-01",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21295171
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14525995
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12631532
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-10-02",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21309051
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14526880
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12631984
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-10-03",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21325568
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14527671
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12632419
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-10-04",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21338507
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14528427
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12632939
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-10-05",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21352174
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14529133
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12633468
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-10-06",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21366009
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14529808
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12633999
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-10-07",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21380241
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14530500
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12634443
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-10-08",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21394262
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14531376
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12634984
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-10-09",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21406250
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14532586
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12635244
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-10-10",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21418175
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14533451
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12635525
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-10-11",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21430972
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14534098
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12635920
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-10-12",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21444882
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14534822
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12636567
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-10-13",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 21458131
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14535461
+    },
+    {
+     "title": "斗破苍穹",
+     "author": "天蚕土豆",
+     "metric": 12636973
+    }
+   ],
+   "total_books": 450
+  },
+  {
+   "date": "2026-12-30",
+   "top3": [
+    {
+     "title": "诡秘之主",
+     "author": "爱潜水的乌贼",
+     "metric": 22648990
+    },
+    {
+     "title": "灵境行者",
+     "author": "卖报小郎君",
+     "metric": 14573868
+    },
+    {
+     "title": "绍宋",
+     "author": "榴弹怕水",
+     "metric": 13862480
+    }
+   ],
+   "total_books": 450
+  }
+ ]
+}

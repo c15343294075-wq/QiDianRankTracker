@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-10-13T10:40:30",
+ "updated_at": "2026-12-30T16:07:41",
  "boards": [
   {
    "slug": "yuepiao",
@@ -8,7 +8,7 @@
    "group": "paid",
    "group_label": "付费价值盘",
    "metric": "月票",
-   "date": "2026-10-13",
+   "date": "2026-12-30",
    "url": "api/yuepiao/latest/all.json"
   },
   {
@@ -18,7 +18,7 @@
    "group": "paid",
    "group_label": "付费价值盘",
    "metric": "畅销指数",
-   "date": "2026-10-13",
+   "date": "2026-12-30",
    "url": "api/hotsales/latest/all.json"
   },
   {
@@ -28,7 +28,7 @@
    "group": "paid",
    "group_label": "付费价值盘",
    "metric": "VIP收藏",
-   "date": "2026-10-13",
+   "date": "2026-12-30",
    "url": "api/vipcollect/latest/all.json"
   },
   {
@@ -38,7 +38,7 @@
    "group": "paid",
    "group_label": "付费价值盘",
    "metric": "更新",
-   "date": "2026-10-13",
+   "date": "2026-12-30",
    "url": "api/vipup/latest/all.json"
   },
   {
@@ -48,7 +48,7 @@
    "group": "traffic",
    "group_label": "流量热度盘",
    "metric": "阅读指数",
-   "date": "2026-10-13",
+   "date": "2026-12-30",
    "url": "api/readindex/latest/all.json"
   },
   {
@@ -58,7 +58,7 @@
    "group": "traffic",
    "group_label": "流量热度盘",
    "metric": "追读",
-   "date": "2026-10-13",
+   "date": "2026-12-30",
    "url": "api/followreading/latest/all.json"
   },
   {
@@ -68,7 +68,7 @@
    "group": "traffic",
    "group_label": "流量热度盘",
    "metric": "收藏",
-   "date": "2026-10-13",
+   "date": "2026-12-30",
    "url": "api/collect/latest/all.json"
   },
   {

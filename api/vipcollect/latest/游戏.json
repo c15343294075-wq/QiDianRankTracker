@@ -1,5 +1,5 @@
 {
- "date": "2026-10-13",
+ "date": "2026-12-30",
  "board": {
   "slug": "vipcollect",
   "name": "VIP收藏榜",
@@ -24,8 +24,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1016150754/150",
    "bookUrl": "https://www.qidian.com/book/1016150754/",
    "metricLabel": "收藏",
-   "metric": 5295570,
-   "metricText": "5295570"
+   "metric": 6558198,
+   "metricText": "6558198"
   },
   {
    "rank": 2,
@@ -41,8 +41,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1009480992/150",
    "bookUrl": "https://www.qidian.com/book/1009480992/",
    "metricLabel": "收藏",
-   "metric": 2471860,
-   "metricText": "2471860"
+   "metric": 2610832,
+   "metricText": "2610832"
   },
   {
    "rank": 3,
@@ -58,8 +58,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1887208/150",
    "bookUrl": "https://www.qidian.com/book/1887208/",
    "metricLabel": "收藏",
-   "metric": 2368629,
-   "metricText": "2368629"
+   "metric": 2394755,
+   "metricText": "2394755"
   },
   {
    "rank": 4,
@@ -70,13 +70,13 @@
    "subCategory": "虚拟网游",
    "status": "完本",
    "intro": "这是超越维度的游戏。亦是追寻真理的竞逐。未知的封印，鬼神的赌局……数据的抗争，人类的救赎……在那个连接着现实的虚拟世界—...",
-   "latestChapter": "番外预告",
-   "updateTime": "2022-11-25 16:03",
+   "latestChapter": "完本感言",
+   "updateTime": "2017-11-28 02:38",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/2597043/150",
    "bookUrl": "https://www.qidian.com/book/2597043/",
    "metricLabel": "收藏",
-   "metric": 1563573,
-   "metricText": "1563573"
+   "metric": 1589167,
+   "metricText": "1589167"
   },
   {
    "rank": 5,
@@ -92,8 +92,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1024813370/150",
    "bookUrl": "https://www.qidian.com/book/1024813370/",
    "metricLabel": "收藏",
-   "metric": 1151836,
-   "metricText": "1151836"
+   "metric": 1157891,
+   "metricText": "1157891"
   },
   {
    "rank": 6,
@@ -109,8 +109,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1036978607/150",
    "bookUrl": "https://www.qidian.com/book/1036978607/",
    "metricLabel": "收藏",
-   "metric": 1015655,
-   "metricText": "1015655"
+   "metric": 1014766,
+   "metricText": "1014766"
   },
   {
    "rank": 7,
@@ -126,8 +126,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1023812355/150",
    "bookUrl": "https://www.qidian.com/book/1023812355/",
    "metricLabel": "收藏",
-   "metric": 751974,
-   "metricText": "751974"
+   "metric": 754229,
+   "metricText": "754229"
   },
   {
    "rank": 8,
@@ -143,8 +143,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1024108609/150",
    "bookUrl": "https://www.qidian.com/book/1024108609/",
    "metricLabel": "收藏",
-   "metric": 717139,
-   "metricText": "717139"
+   "metric": 716748,
+   "metricText": "716748"
   },
   {
    "rank": 9,
@@ -160,8 +160,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1030925549/150",
    "bookUrl": "https://www.qidian.com/book/1030925549/",
    "metricLabel": "收藏",
-   "metric": 685661,
-   "metricText": "685661"
+   "metric": 685768,
+   "metricText": "685768"
   },
   {
    "rank": 10,
@@ -177,8 +177,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/22919/150",
    "bookUrl": "https://www.qidian.com/book/22919/",
    "metricLabel": "收藏",
-   "metric": 668146,
-   "metricText": "668146"
+   "metric": 672052,
+   "metricText": "672052"
   },
   {
    "rank": 11,
@@ -194,8 +194,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1031260171/150",
    "bookUrl": "https://www.qidian.com/book/1031260171/",
    "metricLabel": "收藏",
-   "metric": 625967,
-   "metricText": "625967"
+   "metric": 626023,
+   "metricText": "626023"
   },
   {
    "rank": 12,
@@ -211,8 +211,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1031785579/150",
    "bookUrl": "https://www.qidian.com/book/1031785579/",
    "metricLabel": "收藏",
-   "metric": 621287,
-   "metricText": "621287"
+   "metric": 621939,
+   "metricText": "621939"
   },
   {
    "rank": 13,
@@ -228,8 +228,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1036939820/150",
    "bookUrl": "https://www.qidian.com/book/1036939820/",
    "metricLabel": "收藏",
-   "metric": 609887,
-   "metricText": "609887"
+   "metric": 608174,
+   "metricText": "608174"
   },
   {
    "rank": 14,
@@ -245,8 +245,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1043599413/150",
    "bookUrl": "https://www.qidian.com/book/1043599413/",
    "metricLabel": "收藏",
-   "metric": 591988,
-   "metricText": "591988"
+   "metric": 594098,
+   "metricText": "594098"
   },
   {
    "rank": 15,
@@ -262,28 +262,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1039430/150",
    "bookUrl": "https://www.qidian.com/book/1039430/",
    "metricLabel": "收藏",
-   "metric": 572516,
-   "metricText": "572516"
+   "metric": 576711,
+   "metricText": "576711"
   },
   {
    "rank": 16,
-   "bid": "3471716",
-   "title": "重生之最强剑神",
-   "author": "天运老猫",
-   "category": "游戏",
-   "subCategory": "虚拟网游",
-   "status": "完本",
-   "intro": "重头再来，为了掌控命运，再次进入了这款“活着的游戏”。这一次，他不会在受人所制。身为200级剑王，这一世他要攀向更高峰。...",
-   "latestChapter": "紧急通知，新书【第四天灾：人在高武，游戏成神】已开",
-   "updateTime": "2025-01-17 10:16",
-   "cover": "https://bookcover.yuewen.com/qdbimg/349573/3471716/150",
-   "bookUrl": "https://www.qidian.com/book/3471716/",
-   "metricLabel": "收藏",
-   "metric": 517983,
-   "metricText": "517983"
-  },
-  {
-   "rank": 17,
    "bid": "1029288960",
    "title": "调教玩家：谨慎NPC的职业素养",
    "author": "紫岚or蓝",
@@ -296,8 +279,25 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1029288960/150",
    "bookUrl": "https://www.qidian.com/book/1029288960/",
    "metricLabel": "收藏",
-   "metric": 507218,
-   "metricText": "507218"
+   "metric": 521229,
+   "metricText": "521229"
+  },
+  {
+   "rank": 17,
+   "bid": "3471716",
+   "title": "重生之最强剑神",
+   "author": "天运老猫",
+   "category": "游戏",
+   "subCategory": "虚拟网游",
+   "status": "完本",
+   "intro": "重头再来，为了掌控命运，再次进入了这款“活着的游戏”。这一次，他不会在受人所制。身为200级剑王，这一世他要攀向更高峰。...",
+   "latestChapter": "紧急通知，新书【第四天灾：人在高武，游戏成神】已开",
+   "updateTime": "2025-01-17 10:16",
+   "cover": "https://bookcover.yuewen.com/qdbimg/349573/3471716/150",
+   "bookUrl": "https://www.qidian.com/book/3471716/",
+   "metricLabel": "收藏",
+   "metric": 518241,
+   "metricText": "518241"
   },
   {
    "rank": 18,
@@ -313,8 +313,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1030011567/150",
    "bookUrl": "https://www.qidian.com/book/1030011567/",
    "metricLabel": "收藏",
-   "metric": 494622,
-   "metricText": "494622"
+   "metric": 495152,
+   "metricText": "495152"
   },
   {
    "rank": 19,
@@ -330,8 +330,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1012912018/150",
    "bookUrl": "https://www.qidian.com/book/1012912018/",
    "metricLabel": "收藏",
-   "metric": 490905,
-   "metricText": "490905"
+   "metric": 490847,
+   "metricText": "490847"
   },
   {
    "rank": 20,
@@ -347,8 +347,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1693876/150",
    "bookUrl": "https://www.qidian.com/book/1693876/",
    "metricLabel": "收藏",
-   "metric": 475088,
-   "metricText": "475088"
+   "metric": 477331,
+   "metricText": "477331"
   },
   {
    "rank": 1,
@@ -364,8 +364,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1029169548/150",
    "bookUrl": "https://www.qidian.com/book/1029169548/",
    "metricLabel": "收藏",
-   "metric": 466785,
-   "metricText": "466785"
+   "metric": 468814,
+   "metricText": "468814"
   },
   {
    "rank": 2,
@@ -381,8 +381,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/3313422/150",
    "bookUrl": "https://www.qidian.com/book/3313422/",
    "metricLabel": "收藏",
-   "metric": 430194,
-   "metricText": "430194"
+   "metric": 431353,
+   "metricText": "431353"
   },
   {
    "rank": 3,
@@ -398,8 +398,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1016049749/150",
    "bookUrl": "https://www.qidian.com/book/1016049749/",
    "metricLabel": "收藏",
-   "metric": 423886,
-   "metricText": "423886"
+   "metric": 424295,
+   "metricText": "424295"
   },
   {
    "rank": 4,
@@ -415,8 +415,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1036777227/150",
    "bookUrl": "https://www.qidian.com/book/1036777227/",
    "metricLabel": "收藏",
-   "metric": 420116,
-   "metricText": "420116"
+   "metric": 420246,
+   "metricText": "420246"
   },
   {
    "rank": 5,
@@ -432,11 +432,28 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1037188069/150",
    "bookUrl": "https://www.qidian.com/book/1037188069/",
    "metricLabel": "收藏",
-   "metric": 405771,
-   "metricText": "405771"
+   "metric": 406385,
+   "metricText": "406385"
   },
   {
    "rank": 6,
+   "bid": "1046770618",
+   "title": "万朝之劫",
+   "author": "余弦公式",
+   "category": "游戏",
+   "subCategory": "游戏异界",
+   "status": "连载",
+   "intro": "【高订87000，均订34000的万订作品！品质保证，放心阅读！】（原名：真实历史游戏只有我知道剧情）“那个叫马谡的思路...",
+   "latestChapter": "【双倍求月票】第二百八十四章 夜哭到明，明哭到夜，能哭死他董卓否？",
+   "updateTime": "2026-12-30 12:03",
+   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1046770618/150",
+   "bookUrl": "https://www.qidian.com/book/1046770618/",
+   "metricLabel": "收藏",
+   "metric": 401304,
+   "metricText": "401304"
+  },
+  {
+   "rank": 7,
    "bid": "1027194315",
    "title": "领主求生：从残破小院开始攻略",
    "author": "中华小铁匠",
@@ -444,16 +461,16 @@
    "subCategory": "游戏异界",
    "status": "连载",
    "intro": "一觉醒来，全民穿越异界。这是一个恐怖的世界，几乎不可度量。这里有巨龙、狮鹫、哥布林、地精、矮人、兽人。也有丧尸、亡灵巢穴...",
-   "latestChapter": "第一千九百三十四章 浮空城堡里的特里斯坦大公",
-   "updateTime": "2026-10-08 18:06",
+   "latestChapter": "第一千九百四十章 局势与珍妮",
+   "updateTime": "2026-12-21 23:16",
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1027194315/150",
    "bookUrl": "https://www.qidian.com/book/1027194315/",
    "metricLabel": "收藏",
-   "metric": 395202,
-   "metricText": "395202"
+   "metric": 395179,
+   "metricText": "395179"
   },
   {
-   "rank": 7,
+   "rank": 8,
    "bid": "1041377890",
    "title": "怪物世界",
    "author": "一刀斩斩斩",
@@ -466,11 +483,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1041377890/150",
    "bookUrl": "https://www.qidian.com/book/1041377890/",
    "metricLabel": "收藏",
-   "metric": 394790,
-   "metricText": "394790"
+   "metric": 391204,
+   "metricText": "391204"
   },
   {
-   "rank": 8,
+   "rank": 9,
    "bid": "1028756851",
    "title": "众神世界从虫族开始崛起",
    "author": "神凰争渡",
@@ -483,11 +500,11 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/1028756851/150",
    "bookUrl": "https://www.qidian.com/book/1028756851/",
    "metricLabel": "收藏",
-   "metric": 388468,
-   "metricText": "388468"
+   "metric": 388113,
+   "metricText": "388113"
   },
   {
-   "rank": 9,
+   "rank": 10,
    "bid": "37954",
    "title": "高手寂寞",
    "author": "兰帝魅晨",
@@ -500,25 +517,8 @@
    "cover": "https://bookcover.yuewen.com/qdbimg/349573/37954/150",
    "bookUrl": "https://www.qidian.com/book/37954/",
    "metricLabel": "收藏",
-   "metric": 368655,
-   "metricText": "368655"
-  },
-  {
-   "rank": 10,
-   "bid": "1046770618",
-   "title": "万朝之劫",
-   "author": "余弦公式",
-   "category": "游戏",
-   "subCategory": "游戏异界",
-   "status": "连载",
-   "intro": "【高订87000，均订34000的万订作品！品质保证，放心阅读！】（原名：真实历史游戏只有我知道剧情）“那个叫马谡的思路...",
-   "latestChapter": "又开会，延迟两小时",
-   "updateTime": "2026-10-13 06:51",
-   "cover": "https://bookcover.yuewen.com/qdbimg/349573/1046770618/150",
-   "bookUrl": "https://www.qidian.com/book/1046770618/",
-   "metricLabel": "收藏",
-   "metric": 352572,
-   "metricText": "352572"
+   "metric": 369115,
+   "metricText": "369115"
   }
  ],
  "trend": {
@@ -532,117 +532,117 @@
     "title": "亏成首富从游戏开始-《年少有为》电视剧原著",
     "author": "青衫取醉",
     "rankChange": 0,
-    "metric": 5295570,
-    "metricGrowth": 14137,
+    "metric": 6558198,
+    "metricGrowth": 1262628,
     "metricLabel": "收藏",
-    "momentum": 0.2
+    "momentum": 8.6
+   },
+   {
+    "rank": 16,
+    "title": "调教玩家：谨慎NPC的职业素养",
+    "author": "紫岚or蓝",
+    "rankChange": 1,
+    "metric": 521229,
+    "metricGrowth": 14011,
+    "metricLabel": "收藏",
+    "momentum": 3.9
    },
    {
     "rank": 2,
     "title": "超神机械师",
     "author": "齐佩甲",
     "rankChange": 0,
-    "metric": 2471860,
-    "metricGrowth": 1581,
+    "metric": 2610832,
+    "metricGrowth": 138972,
     "metricLabel": "收藏",
-    "momentum": 0.1
-   },
-   {
-    "rank": 3,
-    "title": "全职高手",
-    "author": "蝴蝶蓝",
-    "rankChange": 0,
-    "metric": 2368629,
-    "metricGrowth": 287,
-    "metricLabel": "收藏",
-    "momentum": 0.0
+    "momentum": 3.4
    },
    {
     "rank": 4,
     "title": "惊悚乐园",
     "author": "三天两觉",
     "rankChange": 0,
-    "metric": 1563573,
-    "metricGrowth": 280,
+    "metric": 1589167,
+    "metricGrowth": 25594,
     "metricLabel": "收藏",
-    "momentum": 0.0
+    "momentum": 1.2
+   },
+   {
+    "rank": 3,
+    "title": "全职高手",
+    "author": "蝴蝶蓝",
+    "rankChange": 0,
+    "metric": 2394755,
+    "metricGrowth": 26126,
+    "metricLabel": "收藏",
+    "momentum": 0.8
+   },
+   {
+    "rank": 15,
+    "title": "网游之近战法师",
+    "author": "蝴蝶蓝",
+    "rankChange": 0,
+    "metric": 576711,
+    "metricGrowth": 4195,
+    "metricLabel": "收藏",
+    "momentum": 0.6
+   },
+   {
+    "rank": 10,
+    "title": "从零开始",
+    "author": "雷云风暴",
+    "rankChange": 0,
+    "metric": 672052,
+    "metricGrowth": 3906,
+    "metricLabel": "收藏",
+    "momentum": 0.5
    },
    {
     "rank": 5,
     "title": "第一玩家",
     "author": "流泪猫安头",
     "rankChange": 0,
-    "metric": 1151836,
-    "metricGrowth": 80,
+    "metric": 1157891,
+    "metricGrowth": 6055,
     "metricLabel": "收藏",
-    "momentum": 0.0
-   },
-   {
-    "rank": 6,
-    "title": "末世：我能选择3个LOL技能",
-    "author": "作者君无限进化",
-    "rankChange": 0,
-    "metric": 1015655,
-    "metricGrowth": -2,
-    "metricLabel": "收藏",
-    "momentum": -0.0
-   },
-   {
-    "rank": 7,
-    "title": "末日拼图游戏",
-    "author": "更从心",
-    "rankChange": 0,
-    "metric": 751974,
-    "metricGrowth": 44,
-    "metricLabel": "收藏",
-    "momentum": 0.0
-   },
-   {
-    "rank": 8,
-    "title": "我真没针对法爷",
-    "author": "十年一键",
-    "rankChange": 0,
-    "metric": 717139,
-    "metricGrowth": -4,
-    "metricLabel": "收藏",
-    "momentum": -0.0
+    "momentum": 0.4
    }
   ],
   "metric_growth": [
    {
     "title": "亏成首富从游戏开始-《年少有为》电视剧原著",
-    "growth": 14137
+    "growth": 1262628
    },
    {
     "title": "超神机械师",
-    "growth": 1581
+    "growth": 138972
    },
    {
     "title": "万朝之劫",
-    "growth": 476
+    "growth": 48732
    },
    {
     "title": "全职高手",
-    "growth": 287
+    "growth": 26126
    },
    {
     "title": "惊悚乐园",
-    "growth": 280
+    "growth": 25594
    },
    {
-    "title": "说好开发消消乐，地球战争什么鬼",
-    "growth": 152
-   },
-   {
-    "title": "从零开始",
-    "growth": 93
+    "title": "调教玩家：谨慎NPC的职业素养",
+    "growth": 14011
    },
    {
     "title": "第一玩家",
-    "growth": 80
+    "growth": 6055
+   },
+   {
+    "title": "网游之近战法师",
+    "growth": 4195
    }
   ],
   "first_day": false,
-  "summary": "【VIP收藏榜·游戏】《亏成首富从游戏开始-《年少有为》电视剧原著》动能 0.2 分领跑；《亏成首富从游戏开始-《年少有为》电视剧原著》指标 +14137。"
+  "summary": "【VIP收藏榜·游戏】《亏成首富从游戏开始-《年少有为》电视剧原著》动能 8.6 分领跑；《亏成首富从游戏开始-《年少有为》电视剧原著》指标 +1262628。"
  }
 }
